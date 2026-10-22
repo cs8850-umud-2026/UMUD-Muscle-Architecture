@@ -1,0 +1,12 @@
+{
+  "frozen_at_utc": "2026-10-22T02:22:13.474749+00:00",
+  "config_sha256": "236c29c081952426ff5286c7263528434f1c3a231f87b710e6fb3b46da3200fc",
+  "source_sha256": {
+    "__init__.py": "91447944015cec709e8aa7655f7e9d64e1e4508e7023a57fe3746911c0fc6fed",
+    "cli.py": "97e84e6e007de30bded6bf4f0c96ad6cb33ceca2414d6697ae4cc8954c571100",
+    "pipeline.py": "fdc4e82dea658c2a411e4a38bfb0223731696ef84cebe5bcaa3021cd028f1833",
+    "enhanced.py": "57b65001aebf8e62760b9cf4aeb8af04b7472231fc5c2743e5905f8701dfd185",
+    "data.py": "1ced6f7eda44b191eb09812e3a78bc5d9a7d16a63612688039ff444c1c9859e0"
+  },
+  "protocol": "No further algorithm/config changes based on new validation/test results. Historical v1 validation was previously observed; this is a development comparison, not an untouched final holdout."
+}
