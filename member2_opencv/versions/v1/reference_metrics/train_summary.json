@@ -1,0 +1,40 @@
+{
+  "run_type": "parallel_real_data_baseline",
+  "split": "train",
+  "workers": 4,
+  "images_requested": 3083,
+  "status_counts": {
+    "ok_candidates": 3080,
+    "no_fascicle": 3
+  },
+  "evaluation_status_counts": {
+    "skipped:alignment_or_foreground_unverified": 3059,
+    "evaluated_verified_alignment": 24
+  },
+  "wall_seconds": 81.68074433295988,
+  "wall_seconds_per_record": 0.02649391642327599,
+  "median_worker_seconds_per_record": 0.09582941699773073,
+  "configuration_tuned_on_real_data": true,
+  "metrics": {
+    "Aponeurosis": {
+      "evaluated_images": 12,
+      "requested_images": 835,
+      "dice_mean_per_record": 0.10843013302753896,
+      "dice_mean_per_unique_image_hash": 0.10843013302753896,
+      "iou_mean_per_record": 0.06131429565564212
+    },
+    "Fascicle": {
+      "evaluated_images": 12,
+      "requested_images": 2248,
+      "dice_mean_per_record": 0.026413891358253627,
+      "dice_mean_per_unique_image_hash": 0.026413891358253627,
+      "iou_mean_per_record": 0.013510173021633778
+    }
+  },
+  "limitations": [
+    "Returned candidates are not guaranteed correct.",
+    "Only explicitly verified alignment/foreground is scored.",
+    "Candidate-line masks are not dense segmentations.",
+    "No official UMUD Score; no mm values without verified calibration."
+  ]
+}

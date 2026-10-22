@@ -1,0 +1,12 @@
+{
+  "manifest_sha256": "75cce23cfc8be4f2bb1bc10b76ff6f1043688d7f205f99f6a81561606ff194f2",
+  "config_sha256": "29cd94d58d97167f2991049a8089f01db258cf2f9b7a95cf1599b419ba6ccef0",
+  "reviews_sha256": "5965dd2fbc0b1d8abec8b2e4fab5d562d3c83aeafeb1b754f98e7438db1dccb6",
+  "workers": 4,
+  "worker_provenance_files": [
+    "workers/run_0/provenance.json",
+    "workers/run_1/provenance.json",
+    "workers/run_2/provenance.json",
+    "workers/run_3/provenance.json"
+  ]
+}

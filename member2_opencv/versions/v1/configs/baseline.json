@@ -1,0 +1,27 @@
+{
+  "max_dimension": 768,
+  "roi": [
+    0.04,
+    0.06,
+    0.96,
+    0.94
+  ],
+  "clahe_clip": 2.0,
+  "median_kernel": 5,
+  "canny_low": 40,
+  "canny_high": 110,
+  "apo_max_angle_deg": 22,
+  "apo_min_length_fraction": 0.23,
+  "apo_gap_fraction": 0.07,
+  "apo_pair_min_separation": 0.14,
+  "apo_pair_max_separation": 0.75,
+  "apo_max_angle_difference": 12,
+  "fasc_min_length_fraction": 0.055,
+  "fasc_gap_fraction": 0.025,
+  "fasc_relative_angle_min": 5,
+  "fasc_relative_angle_max": 50,
+  "fasc_angle_bandwidth": 6,
+  "line_thickness_work_px": 3,
+  "max_fascicles": 40,
+  "seed": 8850
+}
