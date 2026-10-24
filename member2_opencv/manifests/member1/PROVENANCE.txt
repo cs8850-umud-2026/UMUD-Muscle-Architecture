@@ -1,0 +1,4 @@
+Source: https://github.com/cs8850-umud-2026/UMUD-Muscle-Architecture/tree/member1/dataset-eda
+Commit: 9b295742eccd779e3b34dadfc1a56292a21cb9c1
+Author: Luciana081
+Original files preserved unchanged. Split is provisional. pixel_hash algorithm and candidate_group construction were not supplied. Alignment and foreground candidates are not independently verified.

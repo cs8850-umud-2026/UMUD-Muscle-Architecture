@@ -1,0 +1,4 @@
+-r requirements.txt
+pytest>=8,<10
+kaggle>=1.7,<3
+Markdown>=3.7,<4
