@@ -117,3 +117,42 @@ subset. It does not measure generalization or official UMUD performance.
 
 Settings, filenames, scores, and predictions are stored in
 results/overfit_check/. The diagnostic checkpoint remains outside Git.
+
+## Full baseline: baseline_v1
+
+Train from the repository root:
+```powershell
+python member4_aponeurosis/train_baseline.py --workspace-root "PATH_TO_WORKSPACE" --epochs 20 --run-name baseline_v1
+```
+
+Review the best checkpoint:
+```powershell
+python member4_aponeurosis/review_baseline.py --workspace-root "PATH_TO_WORKSPACE" --run-name baseline_v1
+```
+
+Configuration:
+- Fresh SmallUNet, 16 base channels
+- 835 training pairs and 213 validation pairs
+- Shared provisional similarity-grouped split
+- 512 × 512 inputs, batch size 2
+- Adam, learning rate 0.001
+- BCE + soft Dice loss
+- No augmentation; prediction threshold 0.5
+- Best checkpoint selected by mean validation Dice
+
+Completed 20 epochs. Best checkpoint: epoch 18.
+- Mean validation Dice: 0.769175
+- Mean validation IoU: 0.640114
+- Validation loss: 0.297585
+
+Metrics are per-image foreground averages on the processed model grid,
+excluding added padding. Validation was used for checkpoint selection;
+these are not independent test results or an official UMUD Score.
+
+Evidence is stored in results/baseline_v1/.
+Model checkpoints remain outside Git and must be shared separately.
+
+Visual review found missed boundaries, fragmented predictions, and
+possible annotation-alignment issues in image_1044 and image_0925.
+See ALIGNMENT_NOTES.md. All validation cases remain included, and
+reported baseline scores are unchanged.

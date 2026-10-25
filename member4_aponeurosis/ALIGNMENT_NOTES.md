@@ -31,3 +31,24 @@ A subset of the generated overlays was visually reviewed.
 This is an exploratory visual check, not confirmation of pixel-perfect
 alignment across all 1,048 pairs. Original annotation transformations
 have not been independently verified. No model results are reported.
+
+## Baseline validation follow-up
+
+The lowest-scoring validation examples included image_1044 and image_0925.
+
+Original TIFF inspection found:
+- image_1044: image and mask are both 556 × 660. A direct overlay,
+  without resizing or padding, shows apparent annotation displacement.
+- image_0925: image is 800 × 1200 and mask is 556 × 660. Simple mask
+  resizing leaves apparent displacement; intended mapping is unverified.
+
+Cause remains unresolved. Data-owner review is needed before changing
+pairing, annotations, coordinate mapping, or inclusion criteria.
+
+Baseline results remain unchanged:
+- 213 validation images
+- Best epoch: 18
+- Mean Dice: 0.769175
+- Mean IoU: 0.640114
+
+These findings do not establish that all low scores are annotation errors.
