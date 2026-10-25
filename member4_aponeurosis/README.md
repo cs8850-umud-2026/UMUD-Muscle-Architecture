@@ -156,3 +156,51 @@ Visual review found missed boundaries, fragmented predictions, and
 possible annotation-alignment issues in image_1044 and image_0925.
 See ALIGNMENT_NOTES.md. All validation cases remain included, and
 reported baseline scores are unchanged.
+
+## Original-resolution inference
+
+Load the model once, then predict multiple images:
+
+```python
+from member4_aponeurosis.predict_aponeurosis import (
+    AponeurosisPredictor,
+    read_image,
+)
+
+predictor = AponeurosisPredictor("PATH_TO/best_model.pth")
+image = read_image("PATH_TO/ultrasound.tif")
+probabilities, mask = predictor.predict(image)
+```
+
+
+Outputs:
+- probabilities: float32 array, shape (original height, original width),
+  with values between 0 and 1.
+- mask: uint8 array of the same shape, with values 0 and 1.
+- Foreground represents combined aponeurosis annotations.
+- Coordinates use row=y, column=x, with origin at the top left.
+- No anatomical boundary selection or pixel-to-mm conversion is performed.
+- Input must be a uint8 grayscale or RGB image. RGB channel order is
+  expected; OpenCV BGR inputs must be converted first.
+
+Command-line usage from the repository root:
+
+```powershell
+python member4_aponeurosis/predict_aponeurosis.py --checkpoint "PATH_TO/best_model.pth" --image "PATH_TO/image.tif" --output-dir "PATH_TO/outputs"
+```
+
+The CLI saves probabilities as NPY, a viewable mask as PNG using 0/255,
+an overlay, and metadata identifying the checkpoint and coordinates.
+
+Verification:
+- Original-resolution output checked on image_0000.
+- Training/inference preprocessing matched exactly on image_0000,
+  image_0428, image_0455, and image_1044.
+- These checks verify implementation consistency, not geometry accuracy.
+
+Baseline checkpoint: epoch 18.
+SHA-256:
+8eca70dfdcffc6a049db2f66985f0ac15e01c4bfa522554855125e37ab0b43bc
+
+Checkpoint sharing location: to be agreed with the integration owner.
+See ALIGNMENT_NOTES.md for unresolved annotation concerns.

@@ -1,0 +1,26 @@
+{
+  "image_filename": "image_0000.tif",
+  "original_hw": [
+    800,
+    1200
+  ],
+  "output_hw": [
+    800,
+    1200
+  ],
+  "threshold": 0.5,
+  "checkpoint_epoch": 18,
+  "checkpoint_sha256": "8eca70dfdcffc6a049db2f66985f0ac15e01c4bfa522554855125e37ab0b43bc",
+  "probability_dtype": "float32",
+  "api_mask_values": [
+    0,
+    1
+  ],
+  "png_mask_values": [
+    0,
+    255
+  ],
+  "coordinates": "Original image pixels: row=y, column=x; origin at top left.",
+  "meaning": "Combined aponeurosis foreground; boundaries are not assigned anatomical identities.",
+  "physical_units": "No pixel-to-mm conversion performed."
+}
