@@ -1,0 +1,109 @@
+{
+  "purpose": "training_subset_overfit_diagnostic",
+  "filenames": [
+    "image_0023.tif",
+    "image_0671.tif",
+    "image_0013.tif",
+    "image_0829.tif"
+  ],
+  "seed": 42,
+  "steps": 300,
+  "batch_size": 2,
+  "input_size": 512,
+  "base_channels": 16,
+  "learning_rate": 0.001,
+  "threshold": 0.5,
+  "torch_version": "2.11.0+cu128",
+  "per_image_dice": [
+    0.8401857018470764,
+    0.8850441575050354,
+    0.8545671105384827,
+    0.8999999761581421
+  ],
+  "per_image_iou": [
+    0.7244139313697815,
+    0.7937930226325989,
+    0.7460647225379944,
+    0.8181818127632141
+  ],
+  "history": [
+    {
+      "step": 1,
+      "subset_loss": 1.5827981233596802,
+      "subset_dice": 2.437133550525772e-10,
+      "subset_iou": 2.437133550525772e-10
+    },
+    {
+      "step": 25,
+      "subset_loss": 1.095496416091919,
+      "subset_dice": 2.437133550525772e-10,
+      "subset_iou": 2.437133550525772e-10
+    },
+    {
+      "step": 50,
+      "subset_loss": 0.9407364130020142,
+      "subset_dice": 2.437133550525772e-10,
+      "subset_iou": 2.437133550525772e-10
+    },
+    {
+      "step": 75,
+      "subset_loss": 0.6887249946594238,
+      "subset_dice": 0.5131416320800781,
+      "subset_iou": 0.3636936843395233
+    },
+    {
+      "step": 100,
+      "subset_loss": 0.47542351484298706,
+      "subset_dice": 0.6217257976531982,
+      "subset_iou": 0.46042653918266296
+    },
+    {
+      "step": 125,
+      "subset_loss": 0.4651871621608734,
+      "subset_dice": 0.6244845390319824,
+      "subset_iou": 0.4654093384742737
+    },
+    {
+      "step": 150,
+      "subset_loss": 0.43786606192588806,
+      "subset_dice": 0.6443412899971008,
+      "subset_iou": 0.48681870102882385
+    },
+    {
+      "step": 175,
+      "subset_loss": 0.3305121660232544,
+      "subset_dice": 0.7348653078079224,
+      "subset_iou": 0.5877987146377563
+    },
+    {
+      "step": 200,
+      "subset_loss": 0.3535788655281067,
+      "subset_dice": 0.7120665311813354,
+      "subset_iou": 0.5608991384506226
+    },
+    {
+      "step": 225,
+      "subset_loss": 0.28562790155410767,
+      "subset_dice": 0.7688965201377869,
+      "subset_iou": 0.6269177794456482
+    },
+    {
+      "step": 250,
+      "subset_loss": 0.22763106226921082,
+      "subset_dice": 0.8179067969322205,
+      "subset_iou": 0.6927309036254883
+    },
+    {
+      "step": 275,
+      "subset_loss": 0.20236656069755554,
+      "subset_dice": 0.8352146148681641,
+      "subset_iou": 0.7174403667449951
+    },
+    {
+      "step": 300,
+      "subset_loss": 0.1654580533504486,
+      "subset_dice": 0.869949221611023,
+      "subset_iou": 0.7706133723258972
+    }
+  ]
+}

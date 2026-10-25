@@ -1,0 +1,24 @@
+{
+  "run_name": "baseline_v1",
+  "seed": 42,
+  "input_size": 512,
+  "base_channels": 16,
+  "batch_size": 2,
+  "learning_rate": 0.001,
+  "maximum_epochs": 20,
+  "patience": 6,
+  "threshold": 0.5,
+  "augmentation": false,
+  "train_pairs": 835,
+  "validation_pairs": 213,
+  "split_status": [
+    "provisional_similarity_grouped_v2"
+  ],
+  "manifest_sha256": "de7dc91a824efff50d3a57972544544346fdb274655fcc7480cd2c2c258dd71c",
+  "torch_version": "2.11.0+cu128",
+  "gpu": "NVIDIA GeForce RTX 3050 Ti Laptop GPU",
+  "metric_space": "512x512 model grid, added padding excluded",
+  "metric_average": "mean of per-image foreground scores",
+  "alignment": "provisional nearest-neighbor mask resizing",
+  "initialization": "fresh random weights"
+}
