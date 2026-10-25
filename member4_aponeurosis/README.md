@@ -90,3 +90,30 @@ python member4_aponeurosis/aponeurosis_data.py --workspace-root "PATH_TO_WORKSPA
 ```
 
 Output: WORKSPACE/outputs/training_batch_check.png
+
+## Four-image learning diagnostic
+
+Run from the repository root:
+```powershell
+python member4_aponeurosis/overfit_check.py --workspace-root "PATH_TO_WORKSPACE" --steps 300
+```
+
+Configuration:
+- Four training images, seed 42
+- Small U-Net with 16 base channels
+- 512 × 512 inputs; batch size 2
+- Adam, learning rate 0.001
+- BCE + soft Dice loss; added padding excluded
+- Binary prediction threshold 0.5
+
+After 300 updates:
+- Mean training-subset Dice: 0.8699
+- Mean training-subset IoU: 0.7706
+- Training-subset loss: 0.1655
+
+Predictions recover the main annotated boundaries, with some small
+false-positive regions. This demonstrates learning on a tiny training
+subset. It does not measure generalization or official UMUD performance.
+
+Settings, filenames, scores, and predictions are stored in
+results/overfit_check/. The diagnostic checkpoint remains outside Git.
