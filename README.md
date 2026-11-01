@@ -1,4 +1,5 @@
 UMUD Fascicle Segmentation with U-Net
+
 A PyTorch baseline for segmenting muscle fascicle annotations in ultrasound images from the UMUD Challenge. The workflow runs in Google Colab and includes data auditing, U-Net training, validation, threshold selection, and prediction visualization.
 
 Status: Baseline experiments completed. Segmentation quality remains limited, and data alignment issues are still under investigation. Results below are validation results used for model and threshold selection, not independent test performance.
