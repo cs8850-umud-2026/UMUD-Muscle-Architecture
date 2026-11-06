@@ -15,7 +15,10 @@ The inspection script:
 Local check: all 1,048 pairs were found. The inspected example was
 image_0428.tif. Its annotation appeared aligned on visual inspection.
 
-This is data inspection only. No model has been trained.
+Data inspection and baseline U-Net training are complete.
+The baseline completed 20 epochs; epoch 18 achieved the best mean
+validation Dice of 0.769175 and IoU of 0.640114.
+Trained-model handoff and geometry integration remain pending.
 
 ## Inputs
 
@@ -44,10 +47,13 @@ Output: WORKSPACE/outputs/first_pair_inspection.png
 
 ## Next steps and limitations
 
-- Verify both candidate foreground conventions visually.
-- Investigate image/mask dimension mismatches before training.
-- Continue using the provisional shared split, documenting its limitations.
-- Build and evaluate a baseline U-Net.
+- Share the trained checkpoint with the integration owner.
+- Independently reproduce validation using the shared trained checkpoint.
+- Generate original-resolution predictions for geometry integration.
+- Resolve provisional mask-resizing and annotation-alignment concerns
+  with Member 1; see ALIGNMENT_NOTES.md.
+- Continue documenting the limitations of the provisional shared split.
+- Compare improvement experiments against the recorded baseline.
 
 ## Training data loader
 
@@ -66,11 +72,16 @@ Preprocessing:
 
 The two-example batch check passed and transferred to CUDA.
 Processed overlays were visually inspected. This does not validate
-alignment for the entire dataset. No model has been trained.
+alignment for the entire dataset. Baseline training results are
+documented in the Full baseline section below.
 
 ### Environment
 
 Locally checked with Python 3.13 and PyTorch 2.11.0+cu128.
+
+The current training and review scripts require CUDA.
+The inference API supports CPU and CUDA. MPS support has not been
+implemented or tested.
 
 Install GPU-enabled PyTorch using:
 ```powershell
