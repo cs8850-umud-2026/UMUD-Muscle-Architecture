@@ -1,118 +1,50 @@
-UMUD Fascicle Segmentation with U-Net
+# UMUD Fascicle Segmentation
 
-A PyTorch baseline for segmenting muscle fascicle annotations in ultrasound images from the UMUD Challenge. The workflow runs in Google Colab and includes data auditing, U-Net training, validation, threshold selection, and prediction visualization.
+This project uses a PyTorch U-Net to segment muscle fascicles in ultrasound images for the UMUD Muscle Architecture project. It exports binary masks at the original image dimensions for downstream measurements.
 
-Status: Baseline experiments completed. Segmentation quality remains limited, and data alignment issues are still under investigation. Results below are validation results used for model and threshold selection, not independent test performance.
-Objective
-Predict a binary fascicle mask from an ultrasound image. The current scope is fascicle segmentation; aponeurosis segmentation, muscle architecture measurements, and competition submission generation are not implemented in this workflow.
-Technology
-- Python and PyTorch
-- NumPy and pandas
-- Pillow, tifffile, and imagecodecs
-- Matplotlib and tqdm
-- Google Colab with CUDA GPU
-- Google Drive for datasets, checkpoints, and experiment outputs
-- Kaggle CLI for optional dataset download
-Dataset and audit
-Dataset: UMUD Challenge: Muscle Architecture in Ultrasound Data
+## Dataset and training
 
-The notebook uses the team's baseline_segmentation_manifest_v2.csv to resolve image–mask pairs and preserve the supplied split.
-Audit item	Count
-Fascicle pairs selected by the manifest	2,756
-Pairs with matching image/mask dimensions	1,045
-Training pairs currently used	806
-Validation pairs currently used	239
-Pairs excluded for different dimensions	1,711
+The dataset audit resolved 2,756 fascicle image–mask pairs. Of those, 1,045 had matching dimensions and were included in the experiments. The remaining 1,711 pairs were excluded pending alignment verification.
 
+| Split | Image–mask pairs |
+|---|---:|
+| Training | 806 |
+| Validation | 239 |
 
-The included subset has no manifest pixel hashes or candidate groups spanning training and validation. The split is marked provisional_similarity_grouped_v2; patient/video independence has not been established.
+The selected model uses uncropped grayscale images resized to 512 × 512 and nearest-neighbor resizing for training masks. It was trained with `0.5 × BCEWithLogitsLoss + soft Dice loss`. The selected checkpoint is from **epoch 25**.
 
-Matching dimensions do not guarantee anatomical alignment. Image/mask overlays must be reviewed. Excluded pairs are not automatically resized into alignment because their geometric relationship has not been verified.
+## Validation results
 
-TIFF requirement: Some files use LZW compression and require imagecodecs. Missing this package previously caused readable pairs to be excluded as loading errors.
-Model and training
-- U-Net with encoder channels 32 → 64 → 128 → 256
-- Skip connections and transposed-convolution upsampling
-- Two convolution/BatchNorm/ReLU operations per block
-- One grayscale input channel and one output logit channel
-- Approximately 1.93 million parameters
-- Adam optimizer, learning rate 1e-4
-- Binary cross-entropy with logits plus soft Dice loss, with equal weights
-- Per-image intensity normalization using the 1st and 99th percentiles
-- Bilinear image resizing and nearest-neighbor mask resizing
-- Random horizontal flips applied jointly to training images and masks
-The best checkpoint is selected by mean per-image validation Dice at the monitoring threshold. A validation threshold sweep is then applied to that checkpoint. Changing the threshold affects binary evaluation and inference, not the training loss.
-Preliminary results
-Experiment	Training details	Best epoch	Validation Dice	Validation IoU	Threshold
-256 × 256 baseline	50-epoch logged run after an earlier interrupted training phase	28*	0.2806	0.1658	0.40
-Intended 512 × 512 experiment	30 epochs; configured batch size 4	22	0.2848	0.1684	0.30 monitoring threshold
+Both checkpoints were evaluated on the same 239 original-size validation masks. Dice and IoU are averaged across images. Foreground precision and recall pool pixel counts across images. Each model's threshold was selected by mean Dice on this validation set.
 
+| Model | Checkpoint epoch | Threshold | Mean Dice | Mean IoU | Foreground precision | Foreground recall |
+|---|---:|---:|---:|---:|---:|---:|
+| U-Net with BCE + Dice | 22 | 0.40 | 0.2830 | 0.1672 | 19.67% | 48.87% |
+| **U-Net with 0.5 × BCE + Dice (selected)** | **25** | **0.45** | **0.2838** | **0.1679** | **19.77%** | **48.63%** |
 
-* Epoch 28 refers to the restarted loop counter, not the total number of epochs since initial model creation. The optimizer and history were reset when that loop restarted.
+The half-BCE checkpoint was selected for its slightly higher validation Dice (+0.0008). Foreground recall was 0.24 percentage points lower. These results are from the validation set used for model and threshold selection.
 
-For the 256 baseline, the checkpoint-selection Dice at threshold 0.30 was 0.2803. The reported 0.2806 is the subsequent threshold-tuned score at 0.40.
+## Other experiments
 
-The intended 512 experiment still requires confirmation of actual DataLoader tensor dimensions and a final threshold sweep. Scores computed against masks resized to different resolutions are not a controlled resolution comparison. Both models should be evaluated against the same original-size ground-truth masks before drawing conclusions.
+- **Cropping.** At a common threshold of 0.30, cropping changed overall Dice from 0.2801 to 0.2806. On the 13 images where cropping removed at least 20% of the frame, Dice increased from 0.1943 to 0.2221.
+- **Thinning.** For the original BCE + Dice model at threshold 0.40, one thinning pass reduced mean Dice from 0.2830 to 0.2405. Full skeletonization reduced it to 0.2084.
+- **Mask resizing.** Max pooling increased foreground coverage but lowered round-trip Dice on all five inspected masks. The selected model uses nearest-neighbor resizing for training masks.
 
-The model detects some fascicle-like structures, but predictions can include displaced, missing, or extra line segments. Thin annotations and resizing may affect pixel-level overlap. Longer training did not consistently improve validation Dice.
-Setup
-Open UMUD_UNet_Complete.ipynb in Google Colab and select a GPU runtime.
+## Run in Google Colab
 
-Install the dependencies in a notebook cell:
+1. Open `UMUD_UNet_Complete.ipynb` and enable a GPU runtime.
+2. Mount Google Drive. Set `DATA_ROOT` to the extracted dataset and `MANIFEST` to the team's split CSV.
+3. Install `imagecodecs` alongside `tifffile` to read LZW-compressed TIFFs.
+4. Run the data audit and review the image–mask alignment overlays.
+5. Set `SIZE = 512`, use the uncropped `FascicleDataset`, and set `RUN_TRAINING = False` to load the selected checkpoint.
+6. Point `EXISTING_CHECKPOINT` to the path below and set the export threshold to **0.45**.
 
-%pip install tifffile imagecodecs pandas pillow matplotlib tqdm
-The notebook also requires PyTorch, which must be available in the runtime. Kaggle is needed only when downloading the dataset:
+## Checkpoint and mask export
 
-%pip install kaggle
-Store credentials in Colab Secrets under KAGGLE_API_TOKEN. Do not commit credentials, tokens, or kaggle.json to GitHub.
-Expected dataset layout
-umud_data/
+Selected checkpoint, relative to the `unet_runs` directory:
 
-├── fasc_imgs_v1/fasc_images_new_model_v1/
+`unet512_half_bce_20261108_220830/best_fascicle_unet.pt`
 
-├── fasc_masks_v1/fasc_masks_new_model_v1/
+Load each image as grayscale, normalize intensities using the 1st and 99th percentiles, and resize to 512 × 512 with bilinear interpolation. Apply sigmoid to the model logits, resize the probability map back to the original image dimensions with bilinear interpolation, and threshold at **0.45**. Export the binary mask with **0** for background and **255** for fascicle foreground.
 
-├── apo_imgs_v1/apo_images_new_model_v1/
-
-├── apo_masks_v1/apo_masks_new_model_v1/
-
-└── test_images_v2/test_set_v2/
-The manifest is a separate CSV supplied by the data-preparation workflow. It is not generated by this notebook.
-Run the workflow
-1. Run setup and mount Google Drive.
-2. Set DATA_ROOT, MANIFEST, and the output/checkpoint paths.
-3. Reuse an existing dataset or download and fully extract its ZIP.
-4. Load the manifest and audit paths, decoding, dimensions, and split overlap.
-5. Review overlays before setting ALIGNMENT_CONFIRMED=True.
-6. Rebuild datasets and DataLoaders using the intended SIZE and BATCH_SIZE.
-7. Set RUN_TRAINING=True and initialize model = UNet().to(device) for a fresh model, or use RUN_TRAINING=False with an existing compatible checkpoint.
-8. Train, load the best checkpoint, and run curves, threshold selection, and prediction previews.
-9. Optionally export test fascicle masks at their original image dimensions.
-Use a separate output directory for each experiment. Verify the model device is CUDA before training:
-print(next(model.parameters()).device)
-x, y = next(iter(val_loader))
-print(x.shape, y.shape)
-Known dataset-check limitation: Finding some images does not prove extraction is complete. Check fascicle image and mask counts and verify manifest resolution. A partially extracted folder can otherwise cause the optional download step to be skipped.
-Important outputs
-File	Purpose
-best_fascicle_unet.pt	Best selected model checkpoint
-fascicle_threshold.json	Selected threshold and validation metrics
-run_config.json	Paths, input size, checkpoint, and sample counts
-training_history.csv	Epoch-level loss and validation scores
-threshold_results.csv	Validation threshold sweep
-validation_per_image.csv	Individual validation-image scores
-pair_audit.csv	Loading, mask, and dimension audit
-training_curves.png	Training and validation curves
-threshold_curve.png	Dice versus threshold
-validation_predictions.png	Ground truth, predictions, and overlays
-
-
-Audit files may be in an earlier setup directory if the output directory was changed before training. Test-mask export produces binary PNGs with background 0 and foreground 255; it is not a competition submission file.
-Next steps
-- [ ] Verify the actual input dimensions for the intended 512 experiment.
-- [ ] Compare original masks with resized masks to quantify lost line detail.
-- [ ] Investigate and correctly align the 1,711 excluded pairs.
-- [ ] Evaluate both resolutions against original-size validation masks.
-- [ ] Compare loss weights while holding other settings fixed.
-- [ ] Establish patient/video-separated evaluation when identifiers are available.
-- [ ] Reserve an independent labeled holdout for final evaluation.
+The masks can miss entire fascicle segments or include pixels alongside annotated lines. For the handoff, share the checkpoint, split manifest, validation metrics, and prediction overlays that show both strong and weak cases.
