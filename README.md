@@ -25,10 +25,6 @@ Both checkpoints were evaluated on the same 239 original-size validation masks. 
 4. **When ready for review:** link the PR, reproduction instructions, configuration and results; move the card to **Review**. A commit pushed to a branch is not the same as an accepted delivery.
 5. **After acceptance:** the reviewer records what was checked, links the accepted commit/PR or final artifact, and moves the card to **Done**. Keep issues and the board consistent.
 
-
-Progress update format:
-The half-BCE checkpoint was selected for its slightly higher validation Dice (+0.0008). Foreground recall was 0.24 percentage points lower. These results are from the validation set used for model and threshold selection.
-
 > Completed: …  
 > Evidence (PR/commit/results): …  
 > Next step: …  
