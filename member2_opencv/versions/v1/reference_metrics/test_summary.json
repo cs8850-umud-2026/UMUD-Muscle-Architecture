@@ -1,0 +1,31 @@
+{
+  "run_type": "parallel_real_data_baseline",
+  "split": "test",
+  "workers": 4,
+  "images_requested": 309,
+  "status_counts": {
+    "ok_candidates": 309
+  },
+  "evaluation_status_counts": {
+    "skipped:no_test_labels": 309
+  },
+  "wall_seconds": 7.5570049590896815,
+  "wall_seconds_per_record": 0.02445632672844557,
+  "median_worker_seconds_per_record": 0.09610575018450618,
+  "configuration_tuned_on_real_data": true,
+  "metrics": {
+    "Test": {
+      "evaluated_images": 0,
+      "requested_images": 309,
+      "dice_mean_per_record": null,
+      "dice_mean_per_unique_image_hash": null,
+      "iou_mean_per_record": null
+    }
+  },
+  "limitations": [
+    "Returned candidates are not guaranteed correct.",
+    "Only explicitly verified alignment/foreground is scored.",
+    "Candidate-line masks are not dense segmentations.",
+    "No official UMUD Score; no mm values without verified calibration."
+  ]
+}

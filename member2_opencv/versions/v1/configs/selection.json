@@ -1,0 +1,138 @@
+{
+  "selection_split": "train",
+  "objective": "Mean across available datasets of unique-image-hash mean Dice; rasterized lines, NOT UMUD Score",
+  "trials": [
+    {
+      "trial": 0,
+      "score_macro_dataset_dice": 0.043717876105881126,
+      "config": {
+        "max_dimension": 768,
+        "roi": [
+          0.04,
+          0.06,
+          0.96,
+          0.94
+        ],
+        "clahe_clip": 2.0,
+        "median_kernel": 5,
+        "canny_low": 30,
+        "canny_high": 90,
+        "apo_max_angle_deg": 22,
+        "apo_min_length_fraction": 0.23,
+        "apo_gap_fraction": 0.07,
+        "apo_pair_min_separation": 0.14,
+        "apo_pair_max_separation": 0.75,
+        "apo_max_angle_difference": 12,
+        "fasc_min_length_fraction": 0.055,
+        "fasc_gap_fraction": 0.025,
+        "fasc_relative_angle_min": 5,
+        "fasc_relative_angle_max": 50,
+        "fasc_angle_bandwidth": 6,
+        "line_thickness_work_px": 3,
+        "max_fascicles": 40,
+        "seed": 8850
+      }
+    },
+    {
+      "trial": 1,
+      "score_macro_dataset_dice": 0.06742201219289629,
+      "config": {
+        "max_dimension": 768,
+        "roi": [
+          0.04,
+          0.06,
+          0.96,
+          0.94
+        ],
+        "clahe_clip": 2.0,
+        "median_kernel": 5,
+        "canny_low": 40,
+        "canny_high": 110,
+        "apo_max_angle_deg": 22,
+        "apo_min_length_fraction": 0.23,
+        "apo_gap_fraction": 0.07,
+        "apo_pair_min_separation": 0.14,
+        "apo_pair_max_separation": 0.75,
+        "apo_max_angle_difference": 12,
+        "fasc_min_length_fraction": 0.055,
+        "fasc_gap_fraction": 0.025,
+        "fasc_relative_angle_min": 5,
+        "fasc_relative_angle_max": 50,
+        "fasc_angle_bandwidth": 6,
+        "line_thickness_work_px": 3,
+        "max_fascicles": 40,
+        "seed": 8850,
+        "_selection": {
+          "split": "train",
+          "verified_train_samples": 24,
+          "review_file_sha256": "7f6372f0542ae0f7382aee70c9051a3c8cf04dce9ae3b32c332fe4b7587de487",
+          "selection_record": "selection.json"
+        }
+      }
+    },
+    {
+      "trial": 2,
+      "score_macro_dataset_dice": 0.04018945323547759,
+      "config": {
+        "max_dimension": 768,
+        "roi": [
+          0.04,
+          0.06,
+          0.96,
+          0.94
+        ],
+        "clahe_clip": 2.0,
+        "median_kernel": 5,
+        "canny_low": 55,
+        "canny_high": 140,
+        "apo_max_angle_deg": 22,
+        "apo_min_length_fraction": 0.23,
+        "apo_gap_fraction": 0.07,
+        "apo_pair_min_separation": 0.14,
+        "apo_pair_max_separation": 0.75,
+        "apo_max_angle_difference": 12,
+        "fasc_min_length_fraction": 0.055,
+        "fasc_gap_fraction": 0.025,
+        "fasc_relative_angle_min": 5,
+        "fasc_relative_angle_max": 50,
+        "fasc_angle_bandwidth": 6,
+        "line_thickness_work_px": 3,
+        "max_fascicles": 40,
+        "seed": 8850
+      }
+    },
+    {
+      "trial": 3,
+      "score_macro_dataset_dice": 0.05250304064420341,
+      "config": {
+        "max_dimension": 768,
+        "roi": [
+          0.04,
+          0.06,
+          0.96,
+          0.94
+        ],
+        "clahe_clip": 3.0,
+        "median_kernel": 5,
+        "canny_low": 40,
+        "canny_high": 110,
+        "apo_max_angle_deg": 22,
+        "apo_min_length_fraction": 0.23,
+        "apo_gap_fraction": 0.07,
+        "apo_pair_min_separation": 0.14,
+        "apo_pair_max_separation": 0.75,
+        "apo_max_angle_difference": 12,
+        "fasc_min_length_fraction": 0.055,
+        "fasc_gap_fraction": 0.025,
+        "fasc_relative_angle_min": 5,
+        "fasc_relative_angle_max": 50,
+        "fasc_angle_bandwidth": 6,
+        "line_thickness_work_px": 3,
+        "max_fascicles": 40,
+        "seed": 8850
+      }
+    }
+  ],
+  "selected_trial": 1,
+  "validation_used": false
+}

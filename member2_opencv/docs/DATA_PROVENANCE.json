@@ -1,0 +1,29 @@
+{
+  "source": "https://www.kaggle.com/competitions/umud-challenge-muscle-architecture-in-ultrasound-data/data",
+  "archive_filename": "umud-challenge-muscle-architecture-in-ultrasound-data.zip",
+  "archive_sha256": "a201392938190f7929edffa51eea4f83d950848a809544a35d78b3bd4594b522",
+  "archive_bytes": 2750237150,
+  "zip_entries": 7930,
+  "uncompressed_bytes": 6055265157,
+  "training_pairs": 3809,
+  "baseline_records": 3804,
+  "test_images": 309,
+  "sample_submission_delimiter": ";",
+  "sample_submission_values_are_not_ground_truth": true,
+  "member1_commit": "9b295742eccd779e3b34dadfc1a56292a21cb9c1",
+  "member1_files_sha256": {
+    "training_inventory.csv": "00031877752b104e950ce06637b2424bbf04c457ebbe054facb0354846e919ed",
+    "training_audit.csv": "39e742b79cf9cabb9ae2dc5bea8b9001b272e3dae7fc2df4e3f0ae97f3a4bbe4",
+    "empty_masks_for_review.csv": "33658318d6ea6c6eb9bac8f57f09c7984327eff6d5ea51b10ae655467658e25d",
+    "PROVENANCE.txt": "a12f923dc2fb1f118836c6fe594eb7b0d90da16e3f71e15bac0698b5bc9a8e71",
+    "baseline_segmentation_manifest_v2.csv": "de7dc91a824efff50d3a57972544544346fdb274655fcc7480cd2c2c258dd71c",
+    "alignment_review.csv": "943d974972b6b14aea2c9c77df787bb462462290b3772e19447c7ab44121a5b9",
+    "eda_summary.png": "208e08c31a806905a354c80cf63280b2dedbc9497524d835added3c10c3db8f9",
+    "provisional_similarity_split_v2.csv": "836253d9bbb5e0333c78406f8f9baee4ece745345d45d71079674f1f9d1622a5"
+  },
+  "mask_decoder": "Pillow np.array(Image.open(path)); palette indices preserved",
+  "raw_data_location": "data/raw/",
+  "download_method": "User signed in and accepted rules; browser download; no credentials stored",
+  "sample_submission_rows": 2,
+  "sample_submission_is_complete_test_id_list": false
+}

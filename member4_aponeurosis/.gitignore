@@ -1,0 +1,8 @@
+# Local data and generated outputs
+data/
+outputs/
+
+# Model checkpoints
+*.pt
+*.pth
+*.ckpt

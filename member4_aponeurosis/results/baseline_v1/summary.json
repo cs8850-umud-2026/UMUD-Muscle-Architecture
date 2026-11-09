@@ -1,0 +1,11 @@
+{
+  "status": "completed_requested_epochs",
+  "last_completed_epoch": 20,
+  "best_epoch": 18,
+  "best_validation": {
+    "loss": 0.2975846828429352,
+    "dice": 0.7691751966524012,
+    "iou": 0.640114145659505
+  },
+  "note": "Validation used for model selection; not an independent test or official UMUD result."
+}
