@@ -1,10 +1,10 @@
 # UMUD-Muscle-Architecture
 
 **CS 8850: Automatic Muscle Architecture Estimation from Ultrasound Images**
-This project uses a PyTorch U-Net to segment muscle fascicles in ultrasound images for the UMUD Muscle Architecture project. It exports binary masks at the original image dimensions for downstream measurements.
 
 Ultrasound image → fascicle/aponeurosis segmentation → geometry → pennation angle, fascicle length and muscle thickness.
 
+## Start here
 
 | What you need | Where to go |
 |---|---|
@@ -15,9 +15,11 @@ Ultrasound image → fascicle/aponeurosis segmentation → geometry → pennatio
 | Delivered OpenCV baseline | [Member 2 module](member2_opencv/) · [merged PR #2](https://github.com/cs8850-umud-2026/UMUD-Muscle-Architecture/pull/2) |
 | Bonus requirements and evidence | [Course bonus evidence](#course-bonus-evidence) below |
 
+**Before starting work:** read your issue, check dependencies, agree the next deliverable and update the board. Keep one task record: Projects displays the same issues; do not create a second tracker with competing statuses.
+
+## GitHub working agreement
 
 ### What every member updates
-Both checkpoints were evaluated on the same 239 original-size validation masks. Dice and IoU are averaged across images. Foreground precision and recall pool pixel counts across images. Each model's threshold was selected by mean Dice on this validation set.
 
 1. **Before work:** use an existing issue or create a clearly scoped one. Record one coordination lead, contributors, inputs/dependencies, deliverables, acceptance checks and an agreed target date. Add it to the existing Project. Do not invent course deadlines.
 2. **When work starts:** move the card to **In Progress**. Use a task branch for code/model changes; identify the branch in the issue.
@@ -25,13 +27,15 @@ Both checkpoints were evaluated on the same 239 original-size validation masks. 
 4. **When ready for review:** link the PR, reproduction instructions, configuration and results; move the card to **Review**. A commit pushed to a branch is not the same as an accepted delivery.
 5. **After acceptance:** the reviewer records what was checked, links the accepted commit/PR or final artifact, and moves the card to **Done**. Keep issues and the board consistent.
 
+Progress update format:
+
 > Completed: …  
 > Evidence (PR/commit/results): …  
 > Next step: …  
 > Blocked by / help needed: …  
 > Target date or revised estimate: …
 
-## Other experiments
+### Status definitions
 
 | Status | Meaning | Required evidence |
 |---|---|---|
@@ -40,12 +44,9 @@ Both checkpoints were evaluated on the same 239 original-size validation masks. 
 | Review | Delivery ready; validation or merge pending | PR/artifact, run instructions and results |
 | Done | Agreed scope accepted and handed off | Acceptance note and final links |
 
-
 **Blocked work:** keep its real progress state and state the blocker, dependency and person needed in the issue; do not move it to Done. When a dependency becomes ready, record the next action.
 
-
 **Existing closed issues:** #3–#7 were already marked completed before the 2026-10-24 cleanup. Their historical status is retained. Their new evidence checklists do not certify acceptance and unchecked boxes do not prove missing work. Owners should link existing evidence and reopen only if substantive work remains. Future completion follows the criteria above.
-
 
 ### Delivery and review rules
 
@@ -55,7 +56,6 @@ Both checkpoints were evaluated on the same 239 original-size validation masks. 
 - Agree shared split, file naming, mask encoding, coordinate and unit changes with affected owners before integration.
 - Keep research decisions in Discussions, task updates in their issue, and code review in its PR. Put final decisions and artifact links back into the relevant issue.
 - Zybreo coordinates integration and final acceptance; component owners review affected interfaces. Small coordination/documentation updates may be maintained directly by the coordinator; code/model changes use task branches and review.
-
 
 ## Team responsibilities and evidence entry points
 
