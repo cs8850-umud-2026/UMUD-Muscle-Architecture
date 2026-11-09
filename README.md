@@ -16,11 +16,6 @@ Ultrasound image → fascicle/aponeurosis segmentation → geometry → pennatio
 | Bonus requirements and evidence | [Course bonus evidence](#course-bonus-evidence) below |
 
 
-**Before starting work:** read your issue, check dependencies, agree the next deliverable and update the board. Keep one task record: Projects displays the same issues; do not create a second tracker with competing statuses.
-The selected model uses uncropped grayscale images resized to 512 × 512 and nearest-neighbor resizing for training masks. It was trained with `0.5 × BCEWithLogitsLoss + soft Dice loss`. The selected checkpoint is from **epoch 25**.
-
-
-
 ### What every member updates
 Both checkpoints were evaluated on the same 239 original-size validation masks. Dice and IoU are averaged across images. Foreground precision and recall pool pixel counts across images. Each model's threshold was selected by mean Dice on this validation set.
 
