@@ -55,7 +55,7 @@ Both checkpoints were evaluated on the same 239 original-size validation masks. 
 - Agree shared split, file naming, mask encoding, coordinate and unit changes with affected owners before integration.
 - Keep research decisions in Discussions, task updates in their issue, and code review in its PR. Put final decisions and artifact links back into the relevant issue.
 - Zybreo coordinates integration and final acceptance; component owners review affected interfaces. Small coordination/documentation updates may be maintained directly by the coordinator; code/model changes use task branches and review.
-`unet512_half_bce_20261108_220830/best_fascicle_unet.pt`
+
 
 ## Team responsibilities and evidence entry points
 
