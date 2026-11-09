@@ -30,6 +30,7 @@ Both checkpoints were evaluated on the same 239 original-size validation masks. 
 > Next step: …  
 > Blocked by / help needed: …  
 > Target date or revised estimate: …
+
 ## Other experiments
 
 | Status | Meaning | Required evidence |
@@ -41,18 +42,12 @@ Both checkpoints were evaluated on the same 239 original-size validation masks. 
 
 
 **Blocked work:** keep its real progress state and state the blocker, dependency and person needed in the issue; do not move it to Done. When a dependency becomes ready, record the next action.
-1. Open `UMUD_UNet_Complete.ipynb` and enable a GPU runtime.
-2. Mount Google Drive. Set `DATA_ROOT` to the extracted dataset and `MANIFEST` to the team's split CSV.
-3. Install `imagecodecs` alongside `tifffile` to read LZW-compressed TIFFs.
-4. Run the data audit and review the image–mask alignment overlays.
-5. Set `SIZE = 512`, use the uncropped `FascicleDataset`, and set `RUN_TRAINING = False` to load the selected checkpoint.
-6. Point `EXISTING_CHECKPOINT` to the path below and set the export threshold to **0.45**.
+
 
 **Existing closed issues:** #3–#7 were already marked completed before the 2026-10-24 cleanup. Their historical status is retained. Their new evidence checklists do not certify acceptance and unchecked boxes do not prove missing work. Owners should link existing evidence and reopen only if substantive work remains. Future completion follows the criteria above.
 
 
 ### Delivery and review rules
-Selected checkpoint, relative to the `unet_runs` directory:
 
 - Link the issue in the PR. Use a descriptive title and state the behavior changed, how it was checked, and limitations. Use an automatic closing reference only when the PR actually completes the issue's scope; otherwise use a normal related-issue link.
 - Include reproducible commands, dependency/configuration information and the exact evaluation split/cohort. Link checkpoints through the agreed storage location when needed.
@@ -63,7 +58,6 @@ Selected checkpoint, relative to the `unet_runs` directory:
 `unet512_half_bce_20261108_220830/best_fascicle_unet.pt`
 
 ## Team responsibilities and evidence entry points
-Load each image as grayscale, normalize intensities using the 1st and 99th percentiles, and resize to 512 × 512 with bilinear interpolation. Apply sigmoid to the model logits, resize the probability map back to the original image dimensions with bilinear interpolation, and threshold at **0.45**. Export the binary mask with **0** for background and **255** for fascicle foreground.
 
 | Member / owner | Primary responsibility | Initial task | Current evidence location |
 |---|---|---|---|
