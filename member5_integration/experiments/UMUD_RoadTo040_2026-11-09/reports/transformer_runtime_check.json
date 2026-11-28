@@ -1,0 +1,24 @@
+{
+  "passed": true,
+  "device": "Apple MPS",
+  "batch": 4,
+  "input": [
+    4,
+    1,
+    512,
+    512
+  ],
+  "output": [
+    4,
+    3,
+    512,
+    512
+  ],
+  "loss": "same topology and direction objective as planned",
+  "models": [
+    "segformer_b0_topology_direction",
+    "segformer_pvtv2_b0_topology_direction"
+  ],
+  "finite_loss_backward": true,
+  "note": "Runtime compatibility check only, not model training completion or quality evidence"
+}

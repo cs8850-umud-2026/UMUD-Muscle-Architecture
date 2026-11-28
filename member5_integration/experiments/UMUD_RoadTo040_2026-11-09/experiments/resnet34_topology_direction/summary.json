@@ -1,0 +1,15 @@
+{
+  "spec": {
+    "name": "resnet34_topology_direction",
+    "kind": "resnet",
+    "enhanced": true,
+    "seed": 42,
+    "epochs": 30
+  },
+  "actual_epochs": 20,
+  "seconds": 1108.936433291994,
+  "best_checkpoint_metric": 0.22721534352966802,
+  "checkpoint_sha256": "2b5ff84b1837d50b10e831584730017f7e670383faf726ee14f31c000f820bec",
+  "device": "mps",
+  "audit_used_for_training_selection": false
+}

@@ -1,0 +1,51 @@
+{
+  "created_date": "2026-11-13",
+  "goal": "One bounded final measurement experiment; preserve both selected Kaggle submissions; user submits",
+  "frozen": "Tam weights, aponeurosis ensemble, physical scale, physiological bounds; all new candidates keep frozen 0.51346 MT exactly",
+  "controls": [
+    "reference_0.51346",
+    "prior_threshold015_free",
+    "prior_threshold015_locked"
+  ],
+  "new_methods": {
+    "threshold_consensus": {
+      "thresholds": [
+        0.1,
+        0.15,
+        0.25,
+        0.35
+      ],
+      "agreement_degrees": 8,
+      "min_agreeing_thresholds": 3,
+      "aggregation": "median signed angle; keep threshold .15 fascicle centers; recompute intersections"
+    },
+    "image_tensor": {
+      "derivative_sigma": 1.2,
+      "tensor_sigma": 4,
+      "max_dimension": 768,
+      "coherence_min": 0.35,
+      "histogram_bin_degrees": 1,
+      "min_peak_mass": 0.2,
+      "roi": "common overlap, inner 80 percent width, inner 70 percent thickness",
+      "measurement": "3 mid-muscle anchors; straight-line intersections; independent of Tam orientation when valid"
+    },
+    "guarded_tensor_hybrid": {
+      "tensor_weight": 0.25,
+      "max_angle_disagreement_deg": 6,
+      "min_peak_mass": 0.3,
+      "required_agreeing_spatial_bins": 2,
+      "measurement": "threshold .15 centers with blended direction"
+    }
+  },
+  "validation": "Fixed reused all34 and screened14; not independent; no hidden test labels or score-based tuning",
+  "selection_gate": "New method must improve both cohorts vs .51346 and improve balanced local score by >=2 percent vs prior .15 locked; never change constants after looking at diagnostic outcomes",
+  "fallback": "Keep prior .15 locked when new estimate unavailable; keep .51346 MT throughout",
+  "selected_submissions_limit": 2,
+  "no_kaggle_upload": true,
+  "not_attempted": [
+    "new neural training",
+    "manual test-specific edits",
+    "label-free subject assumptions",
+    "test-order smoothing"
+  ]
+}

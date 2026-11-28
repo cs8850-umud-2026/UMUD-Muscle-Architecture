@@ -1,0 +1,10 @@
+{
+  "seed": 42,
+  "size": 512,
+  "data_root": "/content/umud_data",
+  "manifest": "/content/drive/MyDrive/UMUD/baseline_segmentation_manifest_v2.csv",
+  "checkpoint": "/content/drive/MyDrive/UMUD/unet_runs/unet512_20261101_211947/best_fascicle_unet.pt",
+  "train_count": 806,
+  "validation_count": 239,
+  "fresh_training": true
+}

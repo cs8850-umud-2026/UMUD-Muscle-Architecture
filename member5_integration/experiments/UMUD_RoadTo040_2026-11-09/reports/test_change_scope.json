@@ -1,0 +1,6 @@
+{
+  "selection": "largest normalized absolute changes in first preselected candidate, not known errors",
+  "test_labels_used": false,
+  "candidate_values_modified": false,
+  "interpretation": "Visual risk inspection only. Large change is neither proof of improvement nor proof of error."
+}

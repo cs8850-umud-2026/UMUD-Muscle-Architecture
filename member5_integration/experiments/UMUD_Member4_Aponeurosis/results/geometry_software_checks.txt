@@ -1,0 +1,1 @@
+PASS: known angle/length/thickness, parallel lines, empty mask, excessive extrapolation

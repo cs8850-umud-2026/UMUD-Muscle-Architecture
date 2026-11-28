@@ -1,0 +1,98 @@
+[
+  {
+    "variant": "consensus",
+    "image_id": "IMG_00307.png",
+    "fallback_chain": "current -> A2 consensus -> A -> initial OpenCV",
+    "direction": "vertical column difference, three locations, mean",
+    "initial_raw_mt_mm": 9.100471223053823,
+    "unchanged_final_mt_mm": 10.0,
+    "bounds_mm": [
+      10,
+      50
+    ],
+    "opencv_lines": [
+      [
+        370.3125,
+        125.36305729521551,
+        822.65625,
+        126.763798223725
+      ],
+      [
+        370.3125,
+        260.88311422531575,
+        822.65625,
+        270.6282078413771
+      ]
+    ],
+    "upper_supported_inner_points": 0,
+    "lower_supported_inner_points": 17,
+    "upper_inner_refit_supported": false,
+    "lower_inner_refit_supported": true,
+    "supported_inner_border_candidate_raw_mm": null,
+    "decision": "No supported two-border replacement; retain original and flag uncertainty"
+  },
+  {
+    "variant": "ensemble",
+    "image_id": "IMG_00307.png",
+    "fallback_chain": "current -> A2 consensus -> A -> initial OpenCV",
+    "direction": "vertical column difference, three locations, mean",
+    "initial_raw_mt_mm": 9.100471223053823,
+    "unchanged_final_mt_mm": 10.0,
+    "bounds_mm": [
+      10,
+      50
+    ],
+    "opencv_lines": [
+      [
+        370.3125,
+        125.36305729521551,
+        822.65625,
+        126.763798223725
+      ],
+      [
+        370.3125,
+        260.88311422531575,
+        822.65625,
+        270.6282078413771
+      ]
+    ],
+    "upper_supported_inner_points": 0,
+    "lower_supported_inner_points": 22,
+    "upper_inner_refit_supported": false,
+    "lower_inner_refit_supported": true,
+    "supported_inner_border_candidate_raw_mm": null,
+    "decision": "No supported two-border replacement; retain original and flag uncertainty"
+  },
+  {
+    "variant": "tta",
+    "image_id": "IMG_00307.png",
+    "fallback_chain": "current -> A2 consensus -> A -> initial OpenCV",
+    "direction": "vertical column difference, three locations, mean",
+    "initial_raw_mt_mm": 9.100471223053823,
+    "unchanged_final_mt_mm": 10.0,
+    "bounds_mm": [
+      10,
+      50
+    ],
+    "opencv_lines": [
+      [
+        370.3125,
+        125.36305729521551,
+        822.65625,
+        126.763798223725
+      ],
+      [
+        370.3125,
+        260.88311422531575,
+        822.65625,
+        270.6282078413771
+      ]
+    ],
+    "upper_supported_inner_points": 0,
+    "lower_supported_inner_points": 9,
+    "upper_inner_refit_supported": false,
+    "lower_inner_refit_supported": true,
+    "supported_inner_border_candidate_raw_mm": null,
+    "decision": "No supported two-border replacement; retain original and flag uncertainty"
+  }
+]

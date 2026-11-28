@@ -1,0 +1,140 @@
+Kaggle uses cookies from Google to deliver and enhance the quality of its services and to analyze traffic.
+Learn more
+OK, Got it.
+Paul Ritsche · Community Prediction Competition · 8 days to go
+Submit Prediction
+more_horiz
+UMUD Challenge: Muscle Architecture in Ultrasound Data
+
+Retrieve information of muscle thickness, pennation angle and fascicle from ultrasound (video) frames using fully automated approaches.
+
+Overview
+Data
+Code
+Models
+Discussion
+Leaderboard
+Rules
+Team
+Submissions
+AmbrosM · 497th in this Competition · Posted 7 months ago
+arrow_drop_up
+6
+more_vert
+Tick mark question
+
+Hi @paulritsche, most test images have tick marks spaced at 2, 5 or 10 mm and corresponding labels. Some test images have only tick marks at the bottom but no tick labels. What is their tick spacing?
+
+test/IMG00036.tif
+
+test/IMG00040.tif
+
+And what is the meaning of the dashed line in IMG00040.tif, and why are its tick marks spaced differently from the tick marks at the bottom?
+
+What about the following image? Is it correct that x and y axis have different scales? How can we measure the pennation angles without knowing the aspect ratios of the images?
+
+fasc_imgs/IMG0000.tif 
+
+add_reaction
+React
+
+Please verify your phone number to reply to this topic.
+
+comment
+4 Comments
+Hotness
+Paul Ritsche
+
+Competition Host
+
+Posted 7 months ago
+
+arrow_drop_up
+1
+more_vert
+
+Hi, The tickmarks at the bottom can be assumed to be spaced 1 cm apart in both images. The dashed line you can ignore (or it has no relevance for you). This happens in images/videos of some devices and displays the tissue gain compensation (how much gain adjustments in which depth to account for “deepness” and loss of power).
+
+AmbrosM
+
+Topic Author
+
+Posted 7 months ago
+
+· 497th in this Competition
+
+arrow_drop_up
+0
+more_vert
+
+Thanks, @paulritsche! What about fasc_imgs/IMG0000.tif above, which has different horizontal and vertical resolutions, i.e., non-square pixels? Are there any images with non-square pixels in test?
+
+Paul Ritsche
+
+Competition Host
+
+Posted 7 months ago
+
+arrow_drop_up
+1
+more_vert
+
+Sorry @ambrosm, I overlooked the part of the question earlier. Thanks for the reminder. In the test as well as in the train set, there are no images with different vertical and horizontal resolution. At fasc_imgs/IMG0000.tif, please use the vertical bar with the millimetres indicated as the overall pix/cm resolution. In some of the training images, there is no information about the scale available, but there never are any non-square pixels. Some of the test images used are from past studies (i.e., the examples you posted) that have already been analysed by other raters than those of the current challenge (Gerardo and me). We (Gerardo and me) re-analysed the test images. But, as you have observed, the vertical scaling was missing. Since we did not have this information in the images, we assumed the horizontal ticks to be spaced 1 cm apart (this is not formally the case). But, since we care about comparability and not validity, we decided to keep the few images where this is the case. For simplicity, as I mentioned before, you can assume that they are spaced 1 cm apart. To avoid confusion and in the sense of transparency, I updated my previous comment. If you have any questions or issues with this methodology, don't hesitate to let us know. As far as I am concerns, this also answers the issue concerning the pennation angle.
+
+Franklin Gois
+
+Posted 3 months ago
+
+arrow_drop_up
+0
+more_vert
+
+Hi Paul,
+
+I would like to ask about the scale for measuring some of the other images, such as image_0506, image_0548, image_2148, image_2116, image_2172, and others:
+
+None of these images have a lateral ruler or any other reference marker.
+
+For angle estimation, this is not an issue. However, it does affect measurements of fascicle length and muscle thickness.
+
+Would you happen to have the DICOM metadata containing the Pixel Spacing information, or perhaps a table with the corresponding scale/reference for these images?
+
+I noticed that the images without the ruler all have the same resolution of 512 × 512 pixels. I assume they may have been acquired using a different ultrasound system.
+
+How should I estimate distances in these images?
+
+Best regards.
+
+Paul Ritsche
+
+Competition Host
+
+Posted 3 months ago
+
+arrow_drop_up
+0
+more_vert
+
+Hi @franklingois,
+
+Unfortunately, I don't. Since these are in the training set, we wanted to introduce some variability by also including images without any participant/scale/device information. Some of these images come from a public dataset, the training set of DLTrack. While we are part of the author team, the images came from a wide variety of studies and participants. I don't remember working with DICOMs at any point, so I also don't have much hope in tracing back the images back to their origin.
+
+The resolution of 512x512 is because they have been rescaled to that specific size for training.
+
+Ultimately, there is no "valid" way of estimating distance in these images. What I would recommend is to estimate thickness and fascicle length in pixels and then compare the performance of your algorithm in pixel scale, or derive a scaling factor to get physiological estimates of fascicle length and pennation angle.
+
+Hope that helps. Otherwise let me know.
+
+BW, Paul
+
+TheOneTheOnly
+
+Posted 7 months ago
+
+· 465th in this Competition
+
+arrow_drop_up
+0
+more_vert
+
+what are you doing here? champ 😆

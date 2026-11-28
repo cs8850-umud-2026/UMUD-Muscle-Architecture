@@ -1,0 +1,6 @@
+{
+  "probability_ridge_refinement_improves_angle": true,
+  "zero_support_unchanged": true,
+  "anisotropic_direction_inverse_verified": true,
+  "hflip_direction_target_verified": true
+}

@@ -1,0 +1,13 @@
+{
+  "spec": {
+    "name": "local_aug_boundary",
+    "kind": "local",
+    "initialize": "aponeurosis_best.pt",
+    "lr": 0.0001,
+    "seed": 2026
+  },
+  "best_grid_dice": 0.7862058641195533,
+  "epochs": 40,
+  "elapsed_seconds": 438.5004404580686,
+  "checkpoint_sha256": "433b1e20c2823ad40a4180c4abbda055fa46b5fbc0571f6b74484a0b87cba242"
+}

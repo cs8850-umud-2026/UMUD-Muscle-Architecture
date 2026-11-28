@@ -1,0 +1,25 @@
+{
+  "best_validation_dice": 0.28498629814161913,
+  "elapsed_seconds": 627.5989660000014,
+  "epochs_completed": 40,
+  "config": {
+    "task": "fascicle",
+    "epochs": 40,
+    "lr": 0.0003,
+    "batch": 8,
+    "seed": 2026,
+    "pos_weight": 20.0,
+    "device": "mps",
+    "torch": "2.14.1",
+    "size": 256,
+    "architecture": "UNet_32_64_128_256",
+    "loss": "BCE + soft Dice",
+    "augmentation": "horizontal flip p=0.5",
+    "threshold": 0.5,
+    "selection": "maximum validation mean per-image Dice@0.5",
+    "train_n": 806,
+    "validation_n": 239,
+    "source_manifest_sha256": "de7dc91a824efff50d3a57972544544346fdb274655fcc7480cd2c2c258dd71c",
+    "validation_scope": "dimension-matched preliminary cohort, used for checkpoint selection; not untouched test"
+  }
+}

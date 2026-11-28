@@ -1,0 +1,33 @@
+{
+  "date": "2026-11-28",
+  "scope": "Curated delivery verification, not new model training or leaderboard evaluation.",
+  "artifact_verification": {
+    "snapshot_files_verified": 606,
+    "python_files_parsed": 167,
+    "scored_csvs_verified": 8,
+    "unique_images_per_csv": 309,
+    "scope": "Artifact integrity and format, not accuracy verification."
+  },
+  "final_feature_replay": {
+    "analytic_geometry_checks": "passed",
+    "benchmark_images": 34,
+    "test_images": 309,
+    "selected_csvs": [
+      {
+        "file": "threshold015_free_0.50739.csv",
+        "sha256": "282092b4c5131b169dce0f342f3dafdd6506e399af1a6d32c4bbafa3c2628feb",
+        "exact_match": true
+      },
+      {
+        "file": "threshold015_locked_BEST_PUBLIC_0.49749.csv",
+        "sha256": "53dfa5435b257892561b1d8a70497ab69de72d964a97103140ff9097afb2e02d",
+        "exact_match": true
+      }
+    ],
+    "scope": "Saved-feature replay only; no training, image inference, or Kaggle submission."
+  },
+  "backup_unet_geometry_checks": "passed: known angle/length/thickness, parallel lines, empty mask, excessive extrapolation",
+  "privacy_scan": "No home-directory paths, personal email patterns, GitHub token patterns or private-key headers found in uploaded text. No raw image, mask, checkpoint or cache binaries included.",
+  "excluded": "Standalone OpenCV module; raw images/masks; checkpoints; environments; credentials; bulk intermediate outputs",
+  "limitations": "Feature replay only. Full training/image inference needs separately authorized data and exact checkpoint files. Historical subpackage checksums refer to original full packages."
+}

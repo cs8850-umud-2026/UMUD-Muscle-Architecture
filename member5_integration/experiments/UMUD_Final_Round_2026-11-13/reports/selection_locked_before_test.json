@@ -1,0 +1,12 @@
+{
+  "selected": [
+    "prior_threshold015_free",
+    "prior_threshold015_locked"
+  ],
+  "new_methods_passing_gate": [],
+  "benchmark_data_reused": true,
+  "test_not_used_for_selection": true,
+  "ranking_sha256": "6dd040b70f31d91689b576d67b936cee15db8e861ec4df34c3c0dfade119b8e1",
+  "plan_sha256": "15acc3dac4ca90f770579b08d9d7354bb301c97c60458dacd1a3c2de5ea92f5a",
+  "orientation_code_sha256": "5701768c8e7a931688a3d00231c29ec961e04ad93131c4e6ce2f5001e1164697"
+}

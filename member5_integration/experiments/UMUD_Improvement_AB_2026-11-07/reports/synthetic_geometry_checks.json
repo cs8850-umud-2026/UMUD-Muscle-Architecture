@@ -1,0 +1,12 @@
+{
+  "passed": true,
+  "known_pa_deg": 18,
+  "predicted_pa_deg": 17.96977942998296,
+  "known_mt_px": 135,
+  "predicted_mt_px": 135.00000003817317,
+  "known_fl_px": 436.86917696247167,
+  "predicted_fl_px": 437.5865728385242,
+  "decoy_band_pair_test_passed": true,
+  "empty_mask_test_passed": true,
+  "meaning": "Implementation checks only, not real-data anatomical validation"
+}

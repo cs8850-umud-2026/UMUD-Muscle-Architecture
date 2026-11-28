@@ -1,0 +1,34 @@
+{
+  "date": "2026-11-13",
+  "passed": true,
+  "original_files_and_frozen_copies_hash_verified": 1589,
+  "primary_mt_direction_mismatch_found": false,
+  "actual_inner_refit_successes_per_best_variant": 308,
+  "mt_fallbacks_per_best_variant": 1,
+  "unsupported_inner_border_case": "IMG_00307.png",
+  "fallback_fix_applied": false,
+  "fallback_reason": "Zero supported upper inner-edge samples in all three frozen aponeurosis masks; no reliable replacement",
+  "prediction_algorithm_changed": false,
+  "synthetic_tests_passed": true,
+  "rows_in_per_image_audit": 927,
+  "files": [
+    {
+      "file": "submissions/reproduced_submission_02_A2_aponeurosis_ensemble.csv",
+      "rows": 309,
+      "sha256": "010de4c7aca0d0c57a640e80525352ff0ffd0bc09651423c76e1f7c7391dde7a",
+      "byte_identical_to_original": true,
+      "historical_public_score": 0.51346,
+      "new_submission_performed": false
+    },
+    {
+      "file": "submissions/reproduced_submission_03_A2_flip_TTA.csv",
+      "rows": 309,
+      "sha256": "2e3c2a4e00848744751fe41a7a41f630e9c3a9a6678b49ff1d7fda8860cd2218",
+      "byte_identical_to_original": true,
+      "historical_public_score": 0.51675,
+      "new_submission_performed": false
+    }
+  ],
+  "kaggle_selection_changed_by_this_task": false,
+  "csv_upload_performed": false
+}

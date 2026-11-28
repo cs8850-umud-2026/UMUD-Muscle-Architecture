@@ -1,0 +1,50 @@
+{
+  "rows": 309,
+  "columns": [
+    "image_id",
+    "pa_deg",
+    "fl_mm",
+    "mt_mm"
+  ],
+  "image_ids_exactly_match_test_files": true,
+  "all_numeric_finite": true,
+  "all_length_units": "mm derived from detected image rulers and official convention",
+  "submission_sha256": "d6ae63d1229cfa2c4f4eefb9aefc810a32e8d33263488185e691c10a306b9866",
+  "sources": {
+    "tam_512_threshold_0.25": 290,
+    "opencv_legacy": 9,
+    "local_backup": 9,
+    "opencv_common": 1
+  },
+  "flags": {
+    "unet_fascicle_geometry_failed_opencv_fallback": 10,
+    "fl_mm_bounded": 5,
+    "mt_mm_bounded": 5,
+    "pa_deg_bounded": 3,
+    "opencv_boundary_mt_fallback_without_inner_band_correction": 1
+  },
+  "ambiguous_boundary_images": 162,
+  "ranges": {
+    "pa_deg": {
+      "min": 5.0,
+      "median": 14.575168634999766,
+      "max": 35.15112598987918
+    },
+    "fl_mm": {
+      "min": 31.20708606535097,
+      "median": 91.34582016773948,
+      "max": 200.0
+    },
+    "mt_mm": {
+      "min": 10.0,
+      "median": 22.249861802100607,
+      "max": 46.28626163108922
+    }
+  },
+  "status": "ready_for_user_submission",
+  "leaderboard_tuning": false,
+  "kaggle_observed_status": "No submissions found",
+  "user_requested_manual_submission": true,
+  "official_score": null,
+  "leaderboard_rank": null
+}

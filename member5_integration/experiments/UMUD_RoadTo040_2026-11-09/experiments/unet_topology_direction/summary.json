@@ -1,0 +1,15 @@
+{
+  "spec": {
+    "name": "unet_topology_direction",
+    "kind": "tam",
+    "enhanced": true,
+    "seed": 42,
+    "epochs": 30
+  },
+  "actual_epochs": 20,
+  "seconds": 1257.1129777909955,
+  "best_checkpoint_metric": 0.1747089004658095,
+  "checkpoint_sha256": "50229435eff81ac57edc34dc2746ac8df2797eb1856d5d42eae91d656e2e7f55",
+  "device": "mps",
+  "audit_used_for_training_selection": false
+}

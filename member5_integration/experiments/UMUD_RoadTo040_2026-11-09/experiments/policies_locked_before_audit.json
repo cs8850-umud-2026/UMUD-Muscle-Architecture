@@ -1,0 +1,625 @@
+[
+  {
+    "name": "frozen_tam25",
+    "components": [
+      [
+        "tam_frozen",
+        false,
+        1.0
+      ]
+    ],
+    "fixed_threshold": 0.25,
+    "threshold": 0.25,
+    "development": {
+      "policy": "frozen_tam25",
+      "threshold": 0.25,
+      "n": 145,
+      "mean_dice": 0.38278807436481577,
+      "angle_proxy_n": 145,
+      "angle_proxy_error_with_failure_penalty": 1.2608889420267069,
+      "selection_objective": 4.346948570202628,
+      "missing_predictions": 2
+    }
+  },
+  {
+    "name": "tam_half45",
+    "components": [
+      [
+        "tam_half_bce",
+        false,
+        1.0
+      ]
+    ],
+    "fixed_threshold": 0.45,
+    "threshold": 0.45,
+    "development": {
+      "policy": "tam_half45",
+      "threshold": 0.45,
+      "n": 145,
+      "mean_dice": 0.43247291739918087,
+      "angle_proxy_n": 145,
+      "angle_proxy_error_with_failure_penalty": 1.3480696102477931,
+      "selection_objective": 4.185705023251889,
+      "missing_predictions": 1
+    }
+  },
+  {
+    "name": "frozen_tam_tta",
+    "components": [
+      [
+        "tam_frozen",
+        true,
+        1.0
+      ]
+    ],
+    "threshold": 0.55,
+    "development": {
+      "policy": "frozen_tam_tta",
+      "threshold": 0.55,
+      "n": 145,
+      "mean_dice": 0.4136716575556438,
+      "angle_proxy_n": 145,
+      "angle_proxy_error_with_failure_penalty": 1.2863039500587998,
+      "selection_objective": 4.217945662280581,
+      "missing_predictions": 2
+    }
+  },
+  {
+    "name": "unet_control",
+    "components": [
+      [
+        "unet_control",
+        false,
+        1.0
+      ]
+    ],
+    "threshold": 0.05,
+    "development": {
+      "policy": "unet_control",
+      "threshold": 0.05,
+      "n": 145,
+      "mean_dice": 0.2001427273028716,
+      "angle_proxy_n": 145,
+      "angle_proxy_error_with_failure_penalty": 8.882691659542285,
+      "selection_objective": 12.881978023027926,
+      "missing_predictions": 29
+    }
+  },
+  {
+    "name": "unet_control_tta",
+    "components": [
+      [
+        "unet_control",
+        true,
+        1.0
+      ]
+    ],
+    "threshold": 0.05,
+    "development": {
+      "policy": "unet_control_tta",
+      "threshold": 0.05,
+      "n": 145,
+      "mean_dice": 0.195500440399514,
+      "angle_proxy_n": 145,
+      "angle_proxy_error_with_failure_penalty": 9.19508163769711,
+      "selection_objective": 13.21757943569954,
+      "missing_predictions": 27
+    }
+  },
+  {
+    "name": "unet_topology_direction",
+    "components": [
+      [
+        "unet_topology_direction",
+        false,
+        1.0
+      ]
+    ],
+    "threshold": 0.05,
+    "development": {
+      "policy": "unet_topology_direction",
+      "threshold": 0.05,
+      "n": 145,
+      "mean_dice": 0.18511998918646125,
+      "angle_proxy_n": 145,
+      "angle_proxy_error_with_failure_penalty": 13.31257023933857,
+      "selection_objective": 17.386970293406264,
+      "missing_predictions": 51
+    }
+  },
+  {
+    "name": "unet_topology_direction_tta",
+    "components": [
+      [
+        "unet_topology_direction",
+        true,
+        1.0
+      ]
+    ],
+    "threshold": 0.05,
+    "development": {
+      "policy": "unet_topology_direction_tta",
+      "threshold": 0.05,
+      "n": 145,
+      "mean_dice": 0.18491933319393875,
+      "angle_proxy_n": 145,
+      "angle_proxy_error_with_failure_penalty": 11.435364173187237,
+      "selection_objective": 15.510767507217544,
+      "missing_predictions": 42
+    }
+  },
+  {
+    "name": "resnet34_topology_direction",
+    "components": [
+      [
+        "resnet34_topology_direction",
+        false,
+        1.0
+      ]
+    ],
+    "threshold": 0.05,
+    "development": {
+      "policy": "resnet34_topology_direction",
+      "threshold": 0.05,
+      "n": 145,
+      "mean_dice": 0.23018197069217058,
+      "angle_proxy_n": 145,
+      "angle_proxy_error_with_failure_penalty": 5.805268637246332,
+      "selection_objective": 9.65435878378548,
+      "missing_predictions": 16
+    }
+  },
+  {
+    "name": "resnet34_topology_direction_tta",
+    "components": [
+      [
+        "resnet34_topology_direction",
+        true,
+        1.0
+      ]
+    ],
+    "threshold": 0.1,
+    "development": {
+      "policy": "resnet34_topology_direction_tta",
+      "threshold": 0.1,
+      "n": 145,
+      "mean_dice": 0.23206064752088196,
+      "angle_proxy_n": 145,
+      "angle_proxy_error_with_failure_penalty": 6.840161102301157,
+      "selection_objective": 10.679857864696746,
+      "missing_predictions": 17
+    }
+  },
+  {
+    "name": "segformer_b0_topology_direction",
+    "components": [
+      [
+        "segformer_b0_topology_direction",
+        false,
+        1.0
+      ]
+    ],
+    "threshold": 0.05,
+    "development": {
+      "policy": "segformer_b0_topology_direction",
+      "threshold": 0.05,
+      "n": 145,
+      "mean_dice": 0.14387390471441877,
+      "angle_proxy_n": 145,
+      "angle_proxy_error_with_failure_penalty": 15.326322567222993,
+      "selection_objective": 19.6069530436509,
+      "missing_predictions": 71
+    }
+  },
+  {
+    "name": "segformer_b0_topology_direction_tta",
+    "components": [
+      [
+        "segformer_b0_topology_direction",
+        true,
+        1.0
+      ]
+    ],
+    "threshold": 0.05,
+    "development": {
+      "policy": "segformer_b0_topology_direction_tta",
+      "threshold": 0.05,
+      "n": 145,
+      "mean_dice": 0.14643290395643432,
+      "angle_proxy_n": 145,
+      "angle_proxy_error_with_failure_penalty": 15.056562435268292,
+      "selection_objective": 19.32439791548612,
+      "missing_predictions": 70
+    }
+  },
+  {
+    "name": "segformer_pvtv2_b0_topology_direction",
+    "components": [
+      [
+        "segformer_pvtv2_b0_topology_direction",
+        false,
+        1.0
+      ]
+    ],
+    "threshold": 0.05,
+    "development": {
+      "policy": "segformer_pvtv2_b0_topology_direction",
+      "threshold": 0.05,
+      "n": 145,
+      "mean_dice": 0.2108721249886699,
+      "angle_proxy_n": 145,
+      "angle_proxy_error_with_failure_penalty": 4.97086117505525,
+      "selection_objective": 8.9165005501119,
+      "missing_predictions": 10
+    }
+  },
+  {
+    "name": "segformer_pvtv2_b0_topology_direction_tta",
+    "components": [
+      [
+        "segformer_pvtv2_b0_topology_direction",
+        true,
+        1.0
+      ]
+    ],
+    "threshold": 0.1,
+    "development": {
+      "policy": "segformer_pvtv2_b0_topology_direction_tta",
+      "threshold": 0.1,
+      "n": 145,
+      "mean_dice": 0.2083519449204964,
+      "angle_proxy_n": 145,
+      "angle_proxy_error_with_failure_penalty": 5.402541985393218,
+      "selection_objective": 9.360782260790735,
+      "missing_predictions": 9
+    }
+  },
+  {
+    "name": "resnet34_imagebalanced_topology_direction",
+    "components": [
+      [
+        "resnet34_imagebalanced_topology_direction",
+        false,
+        1.0
+      ]
+    ],
+    "threshold": 0.15,
+    "development": {
+      "policy": "resnet34_imagebalanced_topology_direction",
+      "threshold": 0.15,
+      "n": 145,
+      "mean_dice": 0.2377386447085262,
+      "angle_proxy_n": 145,
+      "angle_proxy_error_with_failure_penalty": 5.854491089059361,
+      "selection_objective": 9.66579786551673,
+      "missing_predictions": 10
+    }
+  },
+  {
+    "name": "resnet34_imagebalanced_topology_direction_tta",
+    "components": [
+      [
+        "resnet34_imagebalanced_topology_direction",
+        true,
+        1.0
+      ]
+    ],
+    "threshold": 0.05,
+    "development": {
+      "policy": "resnet34_imagebalanced_topology_direction_tta",
+      "threshold": 0.05,
+      "n": 145,
+      "mean_dice": 0.23003460403881706,
+      "angle_proxy_n": 145,
+      "angle_proxy_error_with_failure_penalty": 5.887801661920115,
+      "selection_objective": 9.73762864172603,
+      "missing_predictions": 3
+    }
+  },
+  {
+    "name": "blend_old75_new25",
+    "components": [
+      [
+        "tam_frozen",
+        false,
+        0.75
+      ],
+      [
+        "segformer_pvtv2_b0_topology_direction",
+        false,
+        0.25
+      ]
+    ],
+    "threshold": 0.45,
+    "development": {
+      "policy": "blend_old75_new25",
+      "threshold": 0.45,
+      "n": 145,
+      "mean_dice": 0.40708282923756134,
+      "angle_proxy_n": 145,
+      "angle_proxy_error_with_failure_penalty": 1.274976047749788,
+      "selection_objective": 4.239561901561982,
+      "missing_predictions": 2
+    }
+  },
+  {
+    "name": "blend_old50_new50",
+    "components": [
+      [
+        "tam_frozen",
+        false,
+        0.5
+      ],
+      [
+        "segformer_pvtv2_b0_topology_direction",
+        false,
+        0.5
+      ]
+    ],
+    "threshold": 0.25,
+    "development": {
+      "policy": "blend_old50_new50",
+      "threshold": 0.25,
+      "n": 145,
+      "mean_dice": 0.3545616095946844,
+      "angle_proxy_n": 145,
+      "angle_proxy_error_with_failure_penalty": 1.6205997398604428,
+      "selection_objective": 4.8477916918870205,
+      "missing_predictions": 2
+    }
+  },
+  {
+    "name": "ensemble_all_new",
+    "components": [
+      [
+        "unet_control",
+        true,
+        0.16666666666666666
+      ],
+      [
+        "unet_topology_direction",
+        true,
+        0.16666666666666666
+      ],
+      [
+        "resnet34_topology_direction",
+        true,
+        0.16666666666666666
+      ],
+      [
+        "segformer_b0_topology_direction",
+        true,
+        0.16666666666666666
+      ],
+      [
+        "segformer_pvtv2_b0_topology_direction",
+        true,
+        0.16666666666666666
+      ],
+      [
+        "resnet34_imagebalanced_topology_direction",
+        true,
+        0.16666666666666666
+      ]
+    ],
+    "threshold": 0.1,
+    "development": {
+      "policy": "ensemble_all_new",
+      "threshold": 0.1,
+      "n": 145,
+      "mean_dice": 0.22652595866397865,
+      "angle_proxy_n": 145,
+      "angle_proxy_error_with_failure_penalty": 5.860099755925308,
+      "selection_objective": 9.727469962605415,
+      "missing_predictions": 8
+    }
+  },
+  {
+    "name": "blend_old50_all_new",
+    "components": [
+      [
+        "tam_frozen",
+        false,
+        0.5
+      ],
+      [
+        "unet_control",
+        true,
+        0.08333333333333333
+      ],
+      [
+        "unet_topology_direction",
+        true,
+        0.08333333333333333
+      ],
+      [
+        "resnet34_topology_direction",
+        true,
+        0.08333333333333333
+      ],
+      [
+        "segformer_b0_topology_direction",
+        true,
+        0.08333333333333333
+      ],
+      [
+        "segformer_pvtv2_b0_topology_direction",
+        true,
+        0.08333333333333333
+      ],
+      [
+        "resnet34_imagebalanced_topology_direction",
+        true,
+        0.08333333333333333
+      ]
+    ],
+    "threshold": 0.25,
+    "development": {
+      "policy": "blend_old50_all_new",
+      "threshold": 0.25,
+      "n": 145,
+      "mean_dice": 0.3941660751694292,
+      "angle_proxy_n": 145,
+      "angle_proxy_error_with_failure_penalty": 1.3922209062800603,
+      "selection_objective": 4.421390530432914,
+      "missing_predictions": 2
+    }
+  },
+  {
+    "name": "ensemble_best2",
+    "components": [
+      [
+        "segformer_pvtv2_b0_topology_direction",
+        false,
+        0.5
+      ],
+      [
+        "resnet34_topology_direction",
+        false,
+        0.5
+      ]
+    ],
+    "threshold": 0.05,
+    "development": {
+      "policy": "ensemble_best2",
+      "threshold": 0.05,
+      "n": 145,
+      "mean_dice": 0.2209291841066069,
+      "angle_proxy_n": 145,
+      "angle_proxy_error_with_failure_penalty": 4.6775080382060334,
+      "selection_objective": 8.572862117672999,
+      "missing_predictions": 7
+    }
+  },
+  {
+    "name": "ensemble_best3",
+    "components": [
+      [
+        "segformer_pvtv2_b0_topology_direction",
+        false,
+        0.3333333333333333
+      ],
+      [
+        "resnet34_topology_direction",
+        false,
+        0.3333333333333333
+      ],
+      [
+        "resnet34_imagebalanced_topology_direction",
+        false,
+        0.3333333333333333
+      ]
+    ],
+    "threshold": 0.05,
+    "development": {
+      "policy": "ensemble_best3",
+      "threshold": 0.05,
+      "n": 145,
+      "mean_dice": 0.2247667080478618,
+      "angle_proxy_n": 145,
+      "angle_proxy_error_with_failure_penalty": 4.371981961762017,
+      "selection_objective": 8.248148421522707,
+      "missing_predictions": 3
+    }
+  },
+  {
+    "name": "blend_old50_best2",
+    "components": [
+      [
+        "tam_frozen",
+        false,
+        0.5
+      ],
+      [
+        "segformer_pvtv2_b0_topology_direction",
+        false,
+        0.25
+      ],
+      [
+        "resnet34_topology_direction",
+        false,
+        0.25
+      ]
+    ],
+    "threshold": 0.35,
+    "development": {
+      "policy": "blend_old50_best2",
+      "threshold": 0.35,
+      "n": 145,
+      "mean_dice": 0.39468047828884306,
+      "angle_proxy_n": 145,
+      "angle_proxy_error_with_failure_penalty": 1.2920387143888363,
+      "selection_objective": 4.31863632294462,
+      "missing_predictions": 2
+    }
+  },
+  {
+    "name": "multiscale_segformer_pvtv2_b0_topology_direction",
+    "components": [
+      [
+        "multiscale_segformer_pvtv2_b0_topology_direction",
+        false,
+        1.0
+      ]
+    ],
+    "source_parent": "segformer_pvtv2_b0_topology_direction",
+    "sizes": [
+      512,
+      768
+    ],
+    "threshold": 0.05,
+    "development": {
+      "policy": "multiscale_segformer_pvtv2_b0_topology_direction",
+      "threshold": 0.05,
+      "n": 145,
+      "mean_dice": 0.22878871441432747,
+      "angle_proxy_n": 145,
+      "angle_proxy_error_with_failure_penalty": 4.049275605576092,
+      "selection_objective": 7.905332033504455,
+      "missing_predictions": 7
+    }
+  },
+  {
+    "name": "frozen_tam_threshold",
+    "components": [
+      [
+        "tam_frozen",
+        false,
+        1.0
+      ]
+    ],
+    "threshold": 0.15,
+    "development": {
+      "policy": "frozen_tam_threshold",
+      "threshold": 0.15,
+      "n": 145,
+      "mean_dice": 0.36737258795417055,
+      "angle_proxy_n": 145,
+      "angle_proxy_error_with_failure_penalty": 1.1262824369785656,
+      "selection_objective": 4.289419497207714,
+      "missing_predictions": 1
+    }
+  },
+  {
+    "name": "frozen_tam_tta25",
+    "components": [
+      [
+        "tam_frozen",
+        true,
+        1.0
+      ]
+    ],
+    "fixed_threshold": 0.25,
+    "threshold": 0.25,
+    "development": {
+      "policy": "frozen_tam_tta25",
+      "threshold": 0.25,
+      "n": 145,
+      "mean_dice": 0.3852453359632874,
+      "angle_proxy_n": 145,
+      "angle_proxy_error_with_failure_penalty": 1.4365043989693775,
+      "selection_objective": 4.51027771915294,
+      "missing_predictions": 2
+    }
+  }
+]

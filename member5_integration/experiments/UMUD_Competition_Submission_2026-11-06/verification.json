@@ -1,0 +1,62 @@
+{
+  "test_export_reproduction": [
+    {
+      "image_id": "IMG_00001.tif",
+      "mask_dice_vs_tam_export": 0.9998055609566455,
+      "pixel_agreement": 0.9999927083333333
+    },
+    {
+      "image_id": "IMG_00041.tif",
+      "mask_dice_vs_tam_export": 0.9993373094769137,
+      "pixel_agreement": 0.9999957715450352
+    },
+    {
+      "image_id": "IMG_00081.tif",
+      "mask_dice_vs_tam_export": 0.9998581198036418,
+      "pixel_agreement": 0.9999947916666667
+    },
+    {
+      "image_id": "IMG_00121.tif",
+      "mask_dice_vs_tam_export": 0.9999281144418138,
+      "pixel_agreement": 0.9999985727986846
+    },
+    {
+      "image_id": "IMG_00161.tif",
+      "mask_dice_vs_tam_export": 0.9998883388543608,
+      "pixel_agreement": 0.999996875
+    },
+    {
+      "image_id": "IMG_00201.tif",
+      "mask_dice_vs_tam_export": 0.9998432847516083,
+      "pixel_agreement": 0.9999875
+    },
+    {
+      "image_id": "IMG_00241.tif",
+      "mask_dice_vs_tam_export": 0.9998498498498536,
+      "pixel_agreement": 0.99999375
+    },
+    {
+      "image_id": "IMG_00281.png",
+      "mask_dice_vs_tam_export": 0.9995211186668402,
+      "pixel_agreement": 0.9999947916666667
+    }
+  ],
+  "training_validation_counts": {
+    "train": 806,
+    "validation": 239
+  },
+  "cross_split_overlap_counts": {
+    "pixel_hash": 0,
+    "candidate_group": 0
+  },
+  "patient_independence_confirmed": false,
+  "reported_validation_ids_match": true,
+  "validation_grid_mean_absolute_dice_difference": 0.00014638439965762167,
+  "better_than_local_images": 200,
+  "artifact_sha256": {
+    "UMUD_Competition_Submission_2026-11-06/tam_original/unet512_20261101_211947/best_fascicle_unet.pt": "9a4945ab89fbd8c2575d96bb6ecd091d5b3cea6f5783c2759a55827c97df941f",
+    "UMUD_Member4_Aponeurosis/checkpoints/aponeurosis_best.pt": "a069a2c2a4f15d74def9874a4d5ffe759334e28ce1dd721ab9c805e8abc60001",
+    "UMUD_Member4_Aponeurosis/checkpoints/fascicle_best.pt": "1d02da9630ab3d1f92bce877c28719e475ad3813a8eb1dcdd15ea0ea662664eb",
+    "UMUD_Competition_Submission_2026-11-06/submission.csv": "d6ae63d1229cfa2c4f4eefb9aefc810a32e8d33263488185e691c10a306b9866"
+  }
+}

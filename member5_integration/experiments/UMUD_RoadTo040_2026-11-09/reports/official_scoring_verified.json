@@ -1,0 +1,24 @@
+{
+  "url": "https://www.kaggle.com/code/paulritsche/umud-score",
+  "version": 9,
+  "kernel_version_id": "307798454",
+  "date_viewed": "2026-11-09",
+  "tolerances": {
+    "pa_deg": 6,
+    "fl_mm": 12,
+    "mt_mm": 3
+  },
+  "weights": [
+    1,
+    1,
+    1
+  ],
+  "eval_unit": "image",
+  "secondary": 1e-06,
+  "tertiary": 1e-09,
+  "source_license_displayed": "Apache 2.0",
+  "rules_url": "https://www.kaggle.com/competitions/umud-challenge-muscle-architecture-in-ultrasound-data/rules",
+  "daily_submission_limit": 5,
+  "final_selection_limit": 2,
+  "external_data_and_models": "Allowed subject to publicly accessible/reasonable access and compatible licensing requirements; host additional restrictions apply."
+}

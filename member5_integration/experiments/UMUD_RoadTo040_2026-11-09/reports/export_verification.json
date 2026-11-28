@@ -1,0 +1,8 @@
+{
+  "reference_reproduced_all309": true,
+  "reference_sha256": "010de4c7aca0d0c57a640e80525352ff0ffd0bc09651423c76e1f7c7391dde7a",
+  "candidate_count": 10,
+  "all_unique_ids_match": true,
+  "all_finite_bounded": true,
+  "submitted_to_kaggle": false
+}

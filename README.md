@@ -12,6 +12,7 @@ Ultrasound image → fascicle/aponeurosis segmentation → geometry → pennatio
 | Scope, inputs, deliverables and acceptance checks | [Task issues](https://github.com/cs8850-umud-2026/UMUD-Muscle-Architecture/issues) — open the card assigned to you |
 | How to keep GitHub up to date | [GitHub working agreement](#github-working-agreement) below |
 | Original project rationale and responsibility discussion | [Discussion #1](https://github.com/orgs/cs8850-umud-2026/discussions/1) |
+| Han / Member 5: integration, local models, results (Nov 28 archive) | [Code, reproduction guide and best known public score **0.49749**](member5_integration/) |
 | Delivered OpenCV baseline | [Member 2 module](member2_opencv/) · [merged PR #2](https://github.com/cs8850-umud-2026/UMUD-Muscle-Architecture/pull/2) |
 | Bonus requirements and evidence | [Course bonus evidence](#course-bonus-evidence) below |
 

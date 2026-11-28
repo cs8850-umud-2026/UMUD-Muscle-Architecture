@@ -1,0 +1,61 @@
+[
+  {
+    "variant": "consensus",
+    "rows": 309,
+    "byte_identical": true,
+    "sha256": "3df4565af5a3afe48a4e45a2ce17fffa480961417c012ebeb8ffe027a8f47ece",
+    "column_measurements": 308,
+    "mt_fallbacks": [
+      "IMG_00307.png"
+    ],
+    "mt_bounded": [
+      "IMG_00076.tif",
+      "IMG_00077.tif",
+      "IMG_00078.tif"
+    ],
+    "refit_not_accepted": [],
+    "max_abs_change": {
+      "pa_deg": 0.0,
+      "fl_mm": 0.0,
+      "mt_mm": 0.0
+    }
+  },
+  {
+    "variant": "ensemble",
+    "rows": 309,
+    "byte_identical": true,
+    "sha256": "010de4c7aca0d0c57a640e80525352ff0ffd0bc09651423c76e1f7c7391dde7a",
+    "column_measurements": 308,
+    "mt_fallbacks": [
+      "IMG_00307.png"
+    ],
+    "mt_bounded": [],
+    "refit_not_accepted": [],
+    "max_abs_change": {
+      "pa_deg": 0.0,
+      "fl_mm": 0.0,
+      "mt_mm": 0.0
+    }
+  },
+  {
+    "variant": "tta",
+    "rows": 309,
+    "byte_identical": true,
+    "sha256": "2e3c2a4e00848744751fe41a7a41f630e9c3a9a6678b49ff1d7fda8860cd2218",
+    "column_measurements": 308,
+    "mt_fallbacks": [
+      "IMG_00307.png"
+    ],
+    "mt_bounded": [
+      "IMG_00076.tif",
+      "IMG_00077.tif",
+      "IMG_00078.tif"
+    ],
+    "refit_not_accepted": [],
+    "max_abs_change": {
+      "pa_deg": 0.0,
+      "fl_mm": 0.0,
+      "mt_mm": 0.0
+    }
+  }
+]

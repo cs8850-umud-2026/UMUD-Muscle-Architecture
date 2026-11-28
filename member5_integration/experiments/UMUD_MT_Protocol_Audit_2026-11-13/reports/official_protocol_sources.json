@@ -1,0 +1,15 @@
+{
+  "date_checked": "2026-11-13",
+  "timezone": "America/New_York",
+  "source_type": "authenticated browser DOM read in this conversation immediately before audit",
+  "annotation_protocol_url": "https://www.kaggle.com/competitions/umud-challenge-muscle-architecture-in-ultrasound-data/discussion/753815",
+  "scaling_url": "https://www.kaggle.com/competitions/umud-challenge-muscle-architecture-in-ultrasound-data/discussion/755167",
+  "host": "Paul Ritsche",
+  "mt_rules_paraphrased": [
+    "Vertical column distance",
+    "Three discrete positions",
+    "Inner borders facing muscle"
+  ],
+  "sampling_coordinates": "Not specified per image by host; fixed quarter/middle/three-quarter overlap positions are an automated approximation",
+  "overview_disagreement": "Overview says perpendicular distance; specific host reply says column distance"
+}

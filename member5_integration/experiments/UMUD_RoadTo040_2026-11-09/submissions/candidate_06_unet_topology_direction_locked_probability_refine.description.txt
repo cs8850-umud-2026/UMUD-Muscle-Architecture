@@ -1,0 +1,1 @@
+Local research candidate: unet_topology_direction, threshold 0.05, geometry locked_probability_refine. Frozen A2 aponeurosis ensemble and ruler calibration; automatic line geometry and recorded fallbacks. Selected using local development/diagnostic labels; 309 images, no manual test-image edits. Public score not yet known.

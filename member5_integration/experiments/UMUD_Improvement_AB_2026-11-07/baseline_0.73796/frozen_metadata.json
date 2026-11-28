@@ -1,0 +1,10 @@
+{
+  "public_score": 0.73796,
+  "score_source": "User confirmed first Kaggle submission",
+  "submission_sha256": "d6ae63d1229cfa2c4f4eefb9aefc810a32e8d33263488185e691c10a306b9866",
+  "tam_sha256": "9a4945ab89fbd8c2575d96bb6ecd091d5b3cea6f5783c2759a55827c97df941f",
+  "tam_epoch": 22,
+  "tam_threshold": 0.25,
+  "calibration_frozen": true,
+  "new_submissions_uploaded": false
+}

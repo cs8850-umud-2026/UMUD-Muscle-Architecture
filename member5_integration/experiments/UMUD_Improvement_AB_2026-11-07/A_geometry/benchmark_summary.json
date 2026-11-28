@@ -1,0 +1,48 @@
+{
+  "n_images": 35,
+  "target": "Mean of available R1-R7; SMA and DLTrack excluded",
+  "calibration": "Spreadsheet Scale_pixel_per_cm; known scale isolates measurement geometry",
+  "metric": "MAE in degrees/mm, NOT official Kaggle score",
+  "variants": {
+    "baseline": {
+      "pa_deg": {
+        "coverage": 34,
+        "common_n": 34,
+        "common_mae": 1.692111460573309,
+        "common_median_ae": 1.4129379976761367
+      },
+      "fl_mm": {
+        "coverage": 34,
+        "common_n": 34,
+        "common_mae": 11.839932453613436,
+        "common_median_ae": 7.169903417227804
+      },
+      "mt_mm": {
+        "coverage": 34,
+        "common_n": 34,
+        "common_mae": 2.0654377988131083,
+        "common_median_ae": 0.2589517621227584
+      }
+    },
+    "A": {
+      "pa_deg": {
+        "coverage": 34,
+        "common_n": 34,
+        "common_mae": 2.001373544207329,
+        "common_median_ae": 1.8090638427536865
+      },
+      "fl_mm": {
+        "coverage": 34,
+        "common_n": 34,
+        "common_mae": 6.113447717687418,
+        "common_median_ae": 5.139954302907167
+      },
+      "mt_mm": {
+        "coverage": 34,
+        "common_n": 34,
+        "common_mae": 0.4977131239131033,
+        "common_median_ae": 0.1714196690456422
+      }
+    }
+  }
+}

@@ -1,0 +1,76 @@
+{
+  "frames_screened": 6,
+  "frames_with_matches": 4,
+  "one_video_group_has_detected_overlap": true,
+  "records": [
+    {
+      "frame": 0,
+      "matches": [
+        {
+          "path": "apo_imgs_v1/apo_images_new_model_v1/image_1029.tif",
+          "split": "validation",
+          "task": "aponeurosis",
+          "inliers": 25,
+          "inlier_ratio": 0.8928571428571429,
+          "source_coverage": 0.5470765829086304,
+          "strong_match": true,
+          "horizontal_flip": true
+        }
+      ]
+    },
+    {
+      "frame": 32,
+      "matches": [
+        {
+          "path": "apo_imgs_v1/apo_images_new_model_v1/image_1030.tif",
+          "split": "train",
+          "task": "aponeurosis",
+          "inliers": 16,
+          "inlier_ratio": 0.6956521739130435,
+          "source_coverage": 0.31180456280708313,
+          "strong_match": true,
+          "horizontal_flip": true
+        }
+      ]
+    },
+    {
+      "frame": 64,
+      "matches": [
+        {
+          "path": "apo_imgs_v1/apo_images_new_model_v1/image_1030.tif",
+          "split": "train",
+          "task": "aponeurosis",
+          "inliers": 36,
+          "inlier_ratio": 0.8571428571428571,
+          "source_coverage": 0.23333357274532318,
+          "strong_match": true,
+          "horizontal_flip": true
+        }
+      ]
+    },
+    {
+      "frame": 96,
+      "matches": []
+    },
+    {
+      "frame": 128,
+      "matches": [
+        {
+          "path": "apo_imgs_v1/apo_images_new_model_v1/image_1029.tif",
+          "split": "validation",
+          "task": "aponeurosis",
+          "inliers": 58,
+          "inlier_ratio": 0.8405797101449275,
+          "source_coverage": 0.5449045300483704,
+          "strong_match": true,
+          "horizontal_flip": true
+        }
+      ]
+    },
+    {
+      "frame": 166,
+      "matches": []
+    }
+  ],
+  "limitation": "Limited perceptual candidate search; no subject IDs. No match does not establish independence. Any strong matching frame flags the entire video group."
+}

@@ -1,0 +1,39 @@
+{
+  "passed": true,
+  "synthetic_outputs": [
+    {
+      "config": {},
+      "pa": 17.96977942998296,
+      "fl": 437.5865728385242,
+      "mt": 135.00000003817317
+    },
+    {
+      "config": {
+        "aggregation": "consensus"
+      },
+      "pa": 17.922248454787372,
+      "fl": 438.7018081119117,
+      "mt": 135.00000003817317
+    },
+    {
+      "config": {
+        "aggregation": "weighted_mean"
+      },
+      "pa": 17.98504228736843,
+      "fl": 437.2281768767854,
+      "mt": 135.00000003817317
+    },
+    {
+      "config": {
+        "curve": true
+      },
+      "pa": 17.922248597073395,
+      "fl": 438.7018060972718,
+      "mt": 134.99999999999986
+    }
+  ],
+  "empty_mask_handled": true,
+  "no_fascicle_thickness_retained": true,
+  "frozen_A_reproduced_byte_identically": true,
+  "meaning": "Implementation verification, not clinical validation"
+}

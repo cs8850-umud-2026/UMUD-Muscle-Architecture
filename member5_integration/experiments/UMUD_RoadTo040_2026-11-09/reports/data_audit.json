@@ -1,0 +1,47 @@
+{
+  "candidate_group": {
+    "train_development": 0,
+    "train_audit": 0,
+    "development_audit": 0
+  },
+  "pixel_hash": {
+    "train_development": 0,
+    "train_audit": 0,
+    "development_audit": 0
+  },
+  "conservative_group": {
+    "train_development": 0,
+    "train_audit": 0,
+    "development_audit": 0
+  },
+  "current_decoded_image_hash_cross_split_collisions": 0,
+  "counts": {
+    "train": 755,
+    "audit": 145,
+    "development": 145
+  },
+  "caution": "Filename blocks are conservative proxy groups, not proven subject IDs. Historical Tam weights have training exposure to part of new dev/audit, so comparisons are descriptive; new scratch models have no cross-split pixel hash/group overlap.",
+  "old_tam_training_exposure": {
+    "development": 114,
+    "audit": 120
+  },
+  "excluded_pairs": 1711,
+  "dimension_patterns": {
+    "(1200, 800, 996, 556)": 738,
+    "(1200, 800, 660, 556)": 169,
+    "(1200, 800, 1152, 864)": 426,
+    "(1200, 800, 800, 652)": 1,
+    "(1200, 800, 800, 600)": 13,
+    "(1200, 800, 1234, 688)": 15,
+    "(1200, 800, 1234, 687)": 1,
+    "(1200, 800, 1074, 688)": 5,
+    "(1200, 800, 1196, 768)": 101,
+    "(1200, 800, 1088, 644)": 121,
+    "(1200, 800, 1340, 810)": 121
+  },
+  "recovered_pairs": 0,
+  "recovery_reason": "No source coordinate transform or independent correspondence evidence found. Resizing or searching transforms to maximize response would fabricate label alignment; retain exclusion.",
+  "raw_fascicle_count": 2761,
+  "inherited_manifest_omissions": 5,
+  "confirmed_constant_mask_omissions": 5
+}

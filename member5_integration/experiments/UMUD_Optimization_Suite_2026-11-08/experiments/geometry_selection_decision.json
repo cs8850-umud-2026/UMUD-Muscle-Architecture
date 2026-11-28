@@ -1,0 +1,7 @@
+{
+  "selected_geometry": "consensus_angle",
+  "reason": "Lowest screened development mean relative error; selected in 12/14 leave-one-image-out fits. All-data weighted_mean is retained as secondary sensitivity candidate.",
+  "status": "Frozen before aponeurosis model comparisons",
+  "external_video": "Stress test only; six-frame screen found related training/validation imagery, not an independent holdout.",
+  "Tam": "Weights and 0.25 threshold unchanged"
+}

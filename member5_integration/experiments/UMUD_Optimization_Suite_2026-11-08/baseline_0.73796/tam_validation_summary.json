@@ -1,0 +1,12 @@
+{
+  "dice_original": 0.2774509566651748,
+  "iou_original": 0.1631831780459159,
+  "dice_grid": 0.2849840010294005,
+  "iou_grid": 0.1685814365415316,
+  "local_dice_original": 0.25888284205493034,
+  "opencv_dice_original": 0.0640591865346882,
+  "n": 239,
+  "epoch": 22,
+  "declared_size": 512,
+  "checkpoint_sha256": "9a4945ab89fbd8c2575d96bb6ecd091d5b3cea6f5783c2759a55827c97df941f"
+}

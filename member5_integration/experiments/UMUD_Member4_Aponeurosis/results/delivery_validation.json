@@ -1,0 +1,9 @@
+{
+  "passed": true,
+  "checks": [
+    "aponeurosis: 40 epochs, 71 validation pairs, selected checkpoint hash and metrics verified",
+    "fascicle: 40 epochs, 239 validation pairs, selected checkpoint hash and metrics verified",
+    "309 paired predictions, 618 original-size binary masks, 309 probability files and overlays verified",
+    "309 geometry rows, missing values/flags preserved; no invented physical or official metrics"
+  ]
+}

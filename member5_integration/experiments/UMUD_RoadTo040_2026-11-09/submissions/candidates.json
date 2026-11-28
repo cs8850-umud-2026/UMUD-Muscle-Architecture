@@ -1,0 +1,757 @@
+[
+  {
+    "file": "candidate_01_frozen_tam_threshold_frozen.csv",
+    "sha256": "282092b4c5131b169dce0f342f3dafdd6506e399af1a6d32c4bbafa3c2628feb",
+    "rows": 309,
+    "public_score": null,
+    "policy": {
+      "name": "frozen_tam_threshold",
+      "components": [
+        [
+          "tam_frozen",
+          false,
+          1.0
+        ]
+      ],
+      "threshold": 0.15,
+      "development": {
+        "policy": "frozen_tam_threshold",
+        "threshold": 0.15,
+        "n": 145,
+        "mean_dice": 0.36737258795417055,
+        "angle_proxy_n": 145,
+        "angle_proxy_error_with_failure_penalty": 1.1262824369785656,
+        "selection_objective": 4.289419497207714,
+        "missing_predictions": 1
+      }
+    },
+    "geometry": "frozen",
+    "role": "best_local_diagnostic_candidate",
+    "local_diagnostic": {
+      "policy": "frozen_tam_threshold",
+      "geometry": "frozen",
+      "balanced_diagnostic_objective": 0.1872509803896667,
+      "all34": {
+        "cohort": "all_diagnostic",
+        "policy": "frozen_tam_threshold",
+        "geometry": "frozen",
+        "n": 34,
+        "pa_mae_deg": 1.279897359982868,
+        "fl_mae_mm": 3.692813009233555,
+        "mt_mae_mm": 0.4988408291966716,
+        "diagnostic_mean_relative_error": 0.05204492099798591,
+        "official_formula_local_score": 0.22911048537025838,
+        "fallback_values": 6
+      },
+      "screened14": {
+        "cohort": "screened_diagnostic",
+        "policy": "frozen_tam_threshold",
+        "geometry": "frozen",
+        "n": 14,
+        "pa_mae_deg": 0.972049452623655,
+        "fl_mae_mm": 2.2360759880933143,
+        "mt_mae_mm": 0.26347859899159715,
+        "diagnostic_mean_relative_error": 0.039274486327948374,
+        "official_formula_local_score": 0.14539147540907504,
+        "fallback_values": 6
+      },
+      "role": "best_local_diagnostic_candidate"
+    },
+    "mask_directory": "masks/01_frozen_tam_threshold_frozen",
+    "source_counts": {
+      "frozen_tam_threshold": 302,
+      "local_backup": 7
+    },
+    "numeric_fallback_rows": 6,
+    "missing_raw_counts": {
+      "pa_deg": 6,
+      "fl_mm": 6,
+      "mt_mm": 1
+    },
+    "changed_rows_vs_reference": 298,
+    "identical_predictions_to": null
+  },
+  {
+    "file": "candidate_02_blend_old50_all_new_probability_refine.csv",
+    "sha256": "01d8c292e138e0f1dde91e229eca2db40b1513febe9d46775d0ebcc7412d6a80",
+    "rows": 309,
+    "public_score": null,
+    "policy": {
+      "name": "blend_old50_all_new",
+      "components": [
+        [
+          "tam_frozen",
+          false,
+          0.5
+        ],
+        [
+          "unet_control",
+          true,
+          0.08333333333333333
+        ],
+        [
+          "unet_topology_direction",
+          true,
+          0.08333333333333333
+        ],
+        [
+          "resnet34_topology_direction",
+          true,
+          0.08333333333333333
+        ],
+        [
+          "segformer_b0_topology_direction",
+          true,
+          0.08333333333333333
+        ],
+        [
+          "segformer_pvtv2_b0_topology_direction",
+          true,
+          0.08333333333333333
+        ],
+        [
+          "resnet34_imagebalanced_topology_direction",
+          true,
+          0.08333333333333333
+        ]
+      ],
+      "threshold": 0.25,
+      "development": {
+        "policy": "blend_old50_all_new",
+        "threshold": 0.25,
+        "n": 145,
+        "mean_dice": 0.3941660751694292,
+        "angle_proxy_n": 145,
+        "angle_proxy_error_with_failure_penalty": 1.3922209062800603,
+        "selection_objective": 4.421390530432914,
+        "missing_predictions": 2
+      }
+    },
+    "geometry": "probability_refine",
+    "role": "ensemble_candidate",
+    "local_diagnostic": {
+      "policy": "blend_old50_all_new",
+      "geometry": "probability_refine",
+      "balanced_diagnostic_objective": 0.21274475098927995,
+      "all34": {
+        "cohort": "all_diagnostic",
+        "policy": "blend_old50_all_new",
+        "geometry": "probability_refine",
+        "n": 34,
+        "pa_mae_deg": 1.3009556969337401,
+        "fl_mae_mm": 4.044441030338817,
+        "mt_mae_mm": 0.4988408291966716,
+        "diagnostic_mean_relative_error": 0.05393930642895435,
+        "official_formula_local_score": 0.24004783358927104,
+        "fallback_values": 6
+      },
+      "screened14": {
+        "cohort": "screened_diagnostic",
+        "policy": "blend_old50_all_new",
+        "geometry": "probability_refine",
+        "n": 14,
+        "pa_mae_deg": 1.3529377323148917,
+        "fl_mae_mm": 2.9161044993497,
+        "mt_mae_mm": 0.26347859899159715,
+        "diagnostic_mean_relative_error": 0.049927386201684916,
+        "official_formula_local_score": 0.18544166838928886,
+        "fallback_values": 6
+      },
+      "role": "ensemble_candidate"
+    },
+    "mask_directory": "masks/02_blend_old50_all_new_probability_refine",
+    "source_counts": {
+      "blend_old50_all_new": 301,
+      "local_backup": 8
+    },
+    "numeric_fallback_rows": 6,
+    "missing_raw_counts": {
+      "pa_deg": 6,
+      "fl_mm": 6,
+      "mt_mm": 1
+    },
+    "changed_rows_vs_reference": 298,
+    "identical_predictions_to": null
+  },
+  {
+    "file": "candidate_03_segformer_b0_topology_direction_locked_probability_refine.csv",
+    "sha256": "f675473b2a0ec681fe0001908f8658514384ce66f130a70e8c2ebcec743b5b87",
+    "rows": 309,
+    "public_score": null,
+    "policy": {
+      "name": "segformer_b0_topology_direction",
+      "components": [
+        [
+          "segformer_b0_topology_direction",
+          false,
+          1.0
+        ]
+      ],
+      "threshold": 0.05,
+      "development": {
+        "policy": "segformer_b0_topology_direction",
+        "threshold": 0.05,
+        "n": 145,
+        "mean_dice": 0.14387390471441877,
+        "angle_proxy_n": 145,
+        "angle_proxy_error_with_failure_penalty": 15.326322567222993,
+        "selection_objective": 19.6069530436509,
+        "missing_predictions": 71
+      }
+    },
+    "geometry": "locked_probability_refine",
+    "role": "SegFormer_architecture_comparison",
+    "local_diagnostic": {
+      "policy": "segformer_b0_topology_direction",
+      "geometry": "locked_probability_refine",
+      "balanced_diagnostic_objective": 0.27445656939047264,
+      "all34": {
+        "cohort": "all_diagnostic",
+        "policy": "segformer_b0_topology_direction",
+        "geometry": "locked_probability_refine",
+        "n": 34,
+        "pa_mae_deg": 1.3688373110550838,
+        "fl_mae_mm": 6.9146972761862395,
+        "mt_mae_mm": 0.4988408291966716,
+        "diagnostic_mean_relative_error": 0.07045120641622465,
+        "official_formula_local_score": 0.3235483963095421,
+        "fallback_values": 8
+      },
+      "screened14": {
+        "cohort": "screened_diagnostic",
+        "policy": "segformer_b0_topology_direction",
+        "geometry": "locked_probability_refine",
+        "n": 14,
+        "pa_mae_deg": 1.3684633956297165,
+        "fl_mae_mm": 4.322284449720988,
+        "mt_mae_mm": 0.26347859899159715,
+        "diagnostic_mean_relative_error": 0.060133643874170264,
+        "official_formula_local_score": 0.22536474247140323,
+        "fallback_values": 8
+      },
+      "role": "SegFormer_architecture_comparison"
+    },
+    "mask_directory": "masks/03_segformer_b0_topology_direction_locked_probability_refine",
+    "source_counts": {
+      "segformer_b0_topology_direction": 222,
+      "local_backup": 87
+    },
+    "numeric_fallback_rows": 18,
+    "missing_raw_counts": {
+      "pa_deg": 18,
+      "fl_mm": 18,
+      "mt_mm": 1
+    },
+    "changed_rows_vs_reference": 302,
+    "identical_predictions_to": null
+  },
+  {
+    "file": "candidate_04_segformer_pvtv2_b0_topology_direction_probability_refine.csv",
+    "sha256": "d75c76cf58c9b6b4e40bf4e87d538902828a4b59433600036fd7e1184e199924",
+    "rows": 309,
+    "public_score": null,
+    "policy": {
+      "name": "segformer_pvtv2_b0_topology_direction",
+      "components": [
+        [
+          "segformer_pvtv2_b0_topology_direction",
+          false,
+          1.0
+        ]
+      ],
+      "threshold": 0.05,
+      "development": {
+        "policy": "segformer_pvtv2_b0_topology_direction",
+        "threshold": 0.05,
+        "n": 145,
+        "mean_dice": 0.2108721249886699,
+        "angle_proxy_n": 145,
+        "angle_proxy_error_with_failure_penalty": 4.97086117505525,
+        "selection_objective": 8.9165005501119,
+        "missing_predictions": 10
+      }
+    },
+    "geometry": "probability_refine",
+    "role": "pretrained_Transformer_comparison",
+    "local_diagnostic": {
+      "policy": "segformer_pvtv2_b0_topology_direction",
+      "geometry": "probability_refine",
+      "balanced_diagnostic_objective": 0.29340564248612067,
+      "all34": {
+        "cohort": "all_diagnostic",
+        "policy": "segformer_pvtv2_b0_topology_direction",
+        "geometry": "probability_refine",
+        "n": 34,
+        "pa_mae_deg": 1.160872457599279,
+        "fl_mae_mm": 6.691965827021835,
+        "mt_mae_mm": 0.4988408291966716,
+        "diagnostic_mean_relative_error": 0.06643992389558673,
+        "official_formula_local_score": 0.3058078099375544,
+        "fallback_values": 6
+      },
+      "screened14": {
+        "cohort": "screened_diagnostic",
+        "policy": "segformer_pvtv2_b0_topology_direction",
+        "geometry": "probability_refine",
+        "n": 14,
+        "pa_mae_deg": 1.3062878407692133,
+        "fl_mae_mm": 6.4496288299805755,
+        "mt_mae_mm": 0.26347859899159715,
+        "diagnostic_mean_relative_error": 0.07353296795383427,
+        "official_formula_local_score": 0.281003475034687,
+        "fallback_values": 6
+      },
+      "role": "pretrained_Transformer_comparison"
+    },
+    "mask_directory": "masks/04_segformer_pvtv2_b0_topology_direction_probability_refine",
+    "source_counts": {
+      "segformer_pvtv2_b0_topology_direction": 299,
+      "local_backup": 10
+    },
+    "numeric_fallback_rows": 6,
+    "missing_raw_counts": {
+      "pa_deg": 6,
+      "fl_mm": 6,
+      "mt_mm": 1
+    },
+    "changed_rows_vs_reference": 301,
+    "identical_predictions_to": null
+  },
+  {
+    "file": "candidate_05_resnet34_imagebalanced_topology_direction_locked_probability_refine.csv",
+    "sha256": "90a1adccb07c231e61bdd35238d2a04ad0dd0f76f40f7fa56487707a1e717749",
+    "rows": 309,
+    "public_score": null,
+    "policy": {
+      "name": "resnet34_imagebalanced_topology_direction",
+      "components": [
+        [
+          "resnet34_imagebalanced_topology_direction",
+          false,
+          1.0
+        ]
+      ],
+      "threshold": 0.15,
+      "development": {
+        "policy": "resnet34_imagebalanced_topology_direction",
+        "threshold": 0.15,
+        "n": 145,
+        "mean_dice": 0.2377386447085262,
+        "angle_proxy_n": 145,
+        "angle_proxy_error_with_failure_penalty": 5.854491089059361,
+        "selection_objective": 9.66579786551673,
+        "missing_predictions": 10
+      }
+    },
+    "geometry": "locked_probability_refine",
+    "role": "pretrained_CNN_comparison",
+    "local_diagnostic": {
+      "policy": "resnet34_imagebalanced_topology_direction",
+      "geometry": "locked_probability_refine",
+      "balanced_diagnostic_objective": 0.2200215827334905,
+      "all34": {
+        "cohort": "all_diagnostic",
+        "policy": "resnet34_imagebalanced_topology_direction",
+        "geometry": "locked_probability_refine",
+        "n": 34,
+        "pa_mae_deg": 1.229810102416883,
+        "fl_mae_mm": 5.886105470100665,
+        "mt_mae_mm": 0.4988408291966716,
+        "diagnostic_mean_relative_error": 0.06281280391775652,
+        "official_formula_local_score": 0.28725268540783144,
+        "fallback_values": 6
+      },
+      "screened14": {
+        "cohort": "screened_diagnostic",
+        "policy": "resnet34_imagebalanced_topology_direction",
+        "geometry": "locked_probability_refine",
+        "n": 14,
+        "pa_mae_deg": 0.6398664283368325,
+        "fl_mae_mm": 3.1668067471840424,
+        "mt_mae_mm": 0.26347859899159715,
+        "diagnostic_mean_relative_error": 0.03946365824676169,
+        "official_formula_local_score": 0.15279048005914958,
+        "fallback_values": 6
+      },
+      "role": "pretrained_CNN_comparison"
+    },
+    "mask_directory": "masks/05_resnet34_imagebalanced_topology_direction_locked_probability_refine",
+    "source_counts": {
+      "resnet34_imagebalanced_topology_direction": 291,
+      "local_backup": 18
+    },
+    "numeric_fallback_rows": 15,
+    "missing_raw_counts": {
+      "pa_deg": 15,
+      "fl_mm": 15,
+      "mt_mm": 1
+    },
+    "changed_rows_vs_reference": 303,
+    "identical_predictions_to": null
+  },
+  {
+    "file": "candidate_06_unet_topology_direction_locked_probability_refine.csv",
+    "sha256": "543e221d2389af6cb707291d42d3da3660463a7acbeb4d79eb548a2de952707a",
+    "rows": 309,
+    "public_score": null,
+    "policy": {
+      "name": "unet_topology_direction",
+      "components": [
+        [
+          "unet_topology_direction",
+          false,
+          1.0
+        ]
+      ],
+      "threshold": 0.05,
+      "development": {
+        "policy": "unet_topology_direction",
+        "threshold": 0.05,
+        "n": 145,
+        "mean_dice": 0.18511998918646125,
+        "angle_proxy_n": 145,
+        "angle_proxy_error_with_failure_penalty": 13.31257023933857,
+        "selection_objective": 17.386970293406264,
+        "missing_predictions": 51
+      }
+    },
+    "geometry": "locked_probability_refine",
+    "role": "topology_direction_comparison",
+    "local_diagnostic": {
+      "policy": "unet_topology_direction",
+      "geometry": "locked_probability_refine",
+      "balanced_diagnostic_objective": 0.23081912597737145,
+      "all34": {
+        "cohort": "all_diagnostic",
+        "policy": "unet_topology_direction",
+        "geometry": "locked_probability_refine",
+        "n": 34,
+        "pa_mae_deg": 1.269346935372396,
+        "fl_mae_mm": 5.316608610215729,
+        "mt_mae_mm": 0.4988408291966716,
+        "diagnostic_mean_relative_error": 0.06033211780390023,
+        "official_formula_local_score": 0.27362981635429096,
+        "fallback_values": 8
+      },
+      "screened14": {
+        "cohort": "screened_diagnostic",
+        "policy": "unet_topology_direction",
+        "geometry": "locked_probability_refine",
+        "n": 14,
+        "pa_mae_deg": 1.1160534476451198,
+        "fl_mae_mm": 3.4822760879124766,
+        "mt_mae_mm": 0.26347859899159715,
+        "diagnostic_mean_relative_error": 0.0501819090117724,
+        "official_formula_local_score": 0.18800843560045194,
+        "fallback_values": 6
+      },
+      "role": "topology_direction_comparison"
+    },
+    "mask_directory": "masks/06_unet_topology_direction_locked_probability_refine",
+    "source_counts": {
+      "unet_topology_direction": 246,
+      "local_backup": 63
+    },
+    "numeric_fallback_rows": 11,
+    "missing_raw_counts": {
+      "pa_deg": 11,
+      "fl_mm": 11,
+      "mt_mm": 1
+    },
+    "changed_rows_vs_reference": 304,
+    "identical_predictions_to": null
+  },
+  {
+    "file": "candidate_07_unet_control_locked_probability_refine.csv",
+    "sha256": "b0d1f7083000381e72dce398da29a74ed8316a7f2209d60244f242386d14e027",
+    "rows": 309,
+    "public_score": null,
+    "policy": {
+      "name": "unet_control",
+      "components": [
+        [
+          "unet_control",
+          false,
+          1.0
+        ]
+      ],
+      "threshold": 0.05,
+      "development": {
+        "policy": "unet_control",
+        "threshold": 0.05,
+        "n": 145,
+        "mean_dice": 0.2001427273028716,
+        "angle_proxy_n": 145,
+        "angle_proxy_error_with_failure_penalty": 8.882691659542285,
+        "selection_objective": 12.881978023027926,
+        "missing_predictions": 29
+      }
+    },
+    "geometry": "locked_probability_refine",
+    "role": "matched_split_UNet_control",
+    "local_diagnostic": {
+      "policy": "unet_control",
+      "geometry": "locked_probability_refine",
+      "balanced_diagnostic_objective": 0.26807152094078013,
+      "all34": {
+        "cohort": "all_diagnostic",
+        "policy": "unet_control",
+        "geometry": "locked_probability_refine",
+        "n": 34,
+        "pa_mae_deg": 1.5378013779088642,
+        "fl_mae_mm": 7.416692489920375,
+        "mt_mae_mm": 0.4988408291966716,
+        "diagnostic_mean_relative_error": 0.07424268488737285,
+        "official_formula_local_score": 0.3468796752924999,
+        "fallback_values": 8
+      },
+      "screened14": {
+        "cohort": "screened_diagnostic",
+        "policy": "unet_control",
+        "geometry": "locked_probability_refine",
+        "n": 14,
+        "pa_mae_deg": 0.9793788081335518,
+        "fl_mae_mm": 3.800803258638219,
+        "mt_mae_mm": 0.26347859899159715,
+        "diagnostic_mean_relative_error": 0.04888277162400808,
+        "official_formula_local_score": 0.18926336658906032,
+        "fallback_values": 8
+      },
+      "role": "matched_split_UNet_control"
+    },
+    "mask_directory": "masks/07_unet_control_locked_probability_refine",
+    "source_counts": {
+      "unet_control": 237,
+      "local_backup": 72
+    },
+    "numeric_fallback_rows": 21,
+    "missing_raw_counts": {
+      "pa_deg": 21,
+      "fl_mm": 21,
+      "mt_mm": 1
+    },
+    "changed_rows_vs_reference": 303,
+    "identical_predictions_to": null
+  },
+  {
+    "file": "candidate_08_multiscale_segformer_pvtv2_b0_topology_direction_locked_probability_refine.csv",
+    "sha256": "5f512e44602b325aa0eaa0779d5ee5ee2d0aaa1e070cbaead7999e00dcc92f80",
+    "rows": 309,
+    "public_score": null,
+    "policy": {
+      "name": "multiscale_segformer_pvtv2_b0_topology_direction",
+      "components": [
+        [
+          "multiscale_segformer_pvtv2_b0_topology_direction",
+          false,
+          1.0
+        ]
+      ],
+      "source_parent": "segformer_pvtv2_b0_topology_direction",
+      "sizes": [
+        512,
+        768
+      ],
+      "threshold": 0.05,
+      "development": {
+        "policy": "multiscale_segformer_pvtv2_b0_topology_direction",
+        "threshold": 0.05,
+        "n": 145,
+        "mean_dice": 0.22878871441432747,
+        "angle_proxy_n": 145,
+        "angle_proxy_error_with_failure_penalty": 4.049275605576092,
+        "selection_objective": 7.905332033504455,
+        "missing_predictions": 7
+      }
+    },
+    "geometry": "locked_probability_refine",
+    "role": "multiscale_inference_comparison",
+    "local_diagnostic": {
+      "policy": "multiscale_segformer_pvtv2_b0_topology_direction",
+      "geometry": "locked_probability_refine",
+      "balanced_diagnostic_objective": 0.408935435993864,
+      "all34": {
+        "cohort": "all_diagnostic",
+        "policy": "multiscale_segformer_pvtv2_b0_topology_direction",
+        "geometry": "locked_probability_refine",
+        "n": 34,
+        "pa_mae_deg": 2.1202626957997475,
+        "fl_mae_mm": 8.136124113301657,
+        "mt_mae_mm": 0.4988408291966716,
+        "diagnostic_mean_relative_error": 0.09697776851830303,
+        "official_formula_local_score": 0.39922276846559385,
+        "fallback_values": 6
+      },
+      "screened14": {
+        "cohort": "screened_diagnostic",
+        "policy": "multiscale_segformer_pvtv2_b0_topology_direction",
+        "geometry": "locked_probability_refine",
+        "n": 14,
+        "pa_mae_deg": 2.4009962875160293,
+        "fl_mae_mm": 9.215417966636664,
+        "mt_mae_mm": 0.26347859899159715,
+        "diagnostic_mean_relative_error": 0.11489404918502384,
+        "official_formula_local_score": 0.41864810352213416,
+        "fallback_values": 6
+      },
+      "role": "multiscale_inference_comparison"
+    },
+    "mask_directory": "masks/08_multiscale_segformer_pvtv2_b0_topology_direction_locked_probability_refine",
+    "source_counts": {
+      "multiscale_segformer_pvtv2_b0_topology_direction": 304,
+      "local_backup": 5
+    },
+    "numeric_fallback_rows": 17,
+    "missing_raw_counts": {
+      "pa_deg": 17,
+      "fl_mm": 17,
+      "mt_mm": 1
+    },
+    "changed_rows_vs_reference": 305,
+    "identical_predictions_to": null
+  },
+  {
+    "file": "candidate_09_resnet34_topology_direction_locked_pair.csv",
+    "sha256": "11d68de8f4c1bf044c8491e7bbd04b17e08ea754095946be62a1dead244e916b",
+    "rows": 309,
+    "public_score": null,
+    "policy": {
+      "name": "resnet34_topology_direction",
+      "components": [
+        [
+          "resnet34_topology_direction",
+          false,
+          1.0
+        ]
+      ],
+      "threshold": 0.05,
+      "development": {
+        "policy": "resnet34_topology_direction",
+        "threshold": 0.05,
+        "n": 145,
+        "mean_dice": 0.23018197069217058,
+        "angle_proxy_n": 145,
+        "angle_proxy_error_with_failure_penalty": 5.805268637246332,
+        "selection_objective": 9.65435878378548,
+        "missing_predictions": 16
+      }
+    },
+    "geometry": "locked_pair",
+    "role": "standard_sampling_ResNet_control",
+    "local_diagnostic": {
+      "policy": "resnet34_topology_direction",
+      "geometry": "locked_pair",
+      "balanced_diagnostic_objective": 0.23984988077902725,
+      "all34": {
+        "cohort": "all_diagnostic",
+        "policy": "resnet34_topology_direction",
+        "geometry": "locked_pair",
+        "n": 34,
+        "pa_mae_deg": 1.3080045299105743,
+        "fl_mae_mm": 6.093046672418477,
+        "mt_mae_mm": 0.4988408291966716,
+        "diagnostic_mean_relative_error": 0.06447988410904924,
+        "official_formula_local_score": 0.29734517016745476,
+        "fallback_values": 6
+      },
+      "screened14": {
+        "cohort": "screened_diagnostic",
+        "policy": "resnet34_topology_direction",
+        "geometry": "locked_pair",
+        "n": 14,
+        "pa_mae_deg": 1.074241741635974,
+        "fl_mae_mm": 3.3623617915623023,
+        "mt_mae_mm": 0.26347859899159715,
+        "diagnostic_mean_relative_error": 0.048970122390932534,
+        "official_formula_local_score": 0.1823545913905997,
+        "fallback_values": 6
+      },
+      "role": "standard_sampling_ResNet_control"
+    },
+    "mask_directory": "masks/09_resnet34_topology_direction_locked_pair",
+    "source_counts": {
+      "resnet34_topology_direction": 297,
+      "local_backup": 12
+    },
+    "numeric_fallback_rows": 14,
+    "missing_raw_counts": {
+      "pa_deg": 14,
+      "fl_mm": 14,
+      "mt_mm": 1
+    },
+    "changed_rows_vs_reference": 304,
+    "identical_predictions_to": null
+  },
+  {
+    "file": "candidate_10_frozen_tam_threshold_locked_pair.csv",
+    "sha256": "53dfa5435b257892561b1d8a70497ab69de72d964a97103140ff9097afb2e02d",
+    "rows": 309,
+    "public_score": null,
+    "policy": {
+      "name": "frozen_tam_threshold",
+      "components": [
+        [
+          "tam_frozen",
+          false,
+          1.0
+        ]
+      ],
+      "threshold": 0.15,
+      "development": {
+        "policy": "frozen_tam_threshold",
+        "threshold": 0.15,
+        "n": 145,
+        "mean_dice": 0.36737258795417055,
+        "angle_proxy_n": 145,
+        "angle_proxy_error_with_failure_penalty": 1.1262824369785656,
+        "selection_objective": 4.289419497207714,
+        "missing_predictions": 1
+      }
+    },
+    "geometry": "locked_pair",
+    "role": "strong_local_alternative_locked_pair",
+    "local_diagnostic": {
+      "policy": "frozen_tam_threshold",
+      "geometry": "locked_pair",
+      "balanced_diagnostic_objective": 0.1888203772400609,
+      "all34": {
+        "cohort": "all_diagnostic",
+        "policy": "frozen_tam_threshold",
+        "geometry": "locked_pair",
+        "n": 34,
+        "pa_mae_deg": 1.279897359982868,
+        "fl_mae_mm": 3.805809490028192,
+        "mt_mae_mm": 0.4988408291966716,
+        "diagnostic_mean_relative_error": 0.05254511568510425,
+        "official_formula_local_score": 0.23224927907104678,
+        "fallback_values": 6
+      },
+      "screened14": {
+        "cohort": "screened_diagnostic",
+        "policy": "frozen_tam_threshold",
+        "geometry": "locked_pair",
+        "n": 14,
+        "pa_mae_deg": 0.972049452623655,
+        "fl_mae_mm": 2.2360759880933143,
+        "mt_mae_mm": 0.26347859899159715,
+        "diagnostic_mean_relative_error": 0.039274486327948374,
+        "official_formula_local_score": 0.14539147540907504,
+        "fallback_values": 6
+      },
+      "role": "strong_local_alternative_locked_pair"
+    },
+    "mask_directory": "masks/10_frozen_tam_threshold_locked_pair",
+    "source_counts": {
+      "frozen_tam_threshold": 308,
+      "local_backup": 1
+    },
+    "numeric_fallback_rows": 12,
+    "missing_raw_counts": {
+      "pa_deg": 12,
+      "fl_mm": 12,
+      "mt_mm": 1
+    },
+    "changed_rows_vs_reference": 303,
+    "identical_predictions_to": null
+  }
+]

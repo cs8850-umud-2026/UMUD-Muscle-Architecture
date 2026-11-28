@@ -1,0 +1,12 @@
+{
+  "n": 309,
+  "max_refit_relative_change": 1.4432899320127035e-15,
+  "max_grid_residual_px": 0.720238095238301,
+  "donor_signature_images": [
+    "IMG_00201.tif",
+    "IMG_00202.tif"
+  ],
+  "host_convention_images": 20,
+  "decision": "Retain original A scales. Numerical refitting is not independent evidence of tick units or zero/end-point correctness. No verified calibration correction found.",
+  "unresolved": "Physical accuracy and isotropic-pixel assumption cannot be proven from arithmetic alone; donor and cropped-ruler assumptions retained."
+}

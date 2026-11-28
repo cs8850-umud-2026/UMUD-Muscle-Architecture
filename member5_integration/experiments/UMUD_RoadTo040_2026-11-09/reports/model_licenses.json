@@ -1,0 +1,21 @@
+{
+  "checked": "2026-11-09",
+  "excluded": {
+    "SMP mit_b0 encoder": "NVIDIA Source Code License noncommercial clause 3.3",
+    "pretrained_mit_b0": "not used in trained models or submissions"
+  },
+  "used": {
+    "segformer_b0": "transformers4.57.6 modeling_segformer.py explicit Apache2 header; random init",
+    "PVTv2_B0": "timm/pvt_v2_b0.in1k model card Apache2, PVT code Apache2; SMP decoder MIT",
+    "ResNet34": "torchvision implementation BSD; public ImageNet1k initialization"
+  },
+  "sources": {
+    "transformers_APACHE2.txt": "https://raw.githubusercontent.com/huggingface/transformers/v4.57.6/LICENSE",
+    "PVT_APACHE2.txt": "https://raw.githubusercontent.com/whai362/PVT/v2/LICENSE",
+    "SMP_MIT.txt": "https://raw.githubusercontent.com/qubvel-org/segmentation_models.pytorch/main/LICENSE",
+    "timm_APACHE2.txt": "https://raw.githubusercontent.com/huggingface/pytorch-image-models/main/LICENSE"
+  },
+  "weight_model_card": "https://huggingface.co/timm/pvt_v2_b0.in1k",
+  "implementation_source": "https://github.com/huggingface/transformers/blob/v4.57.6/src/transformers/models/segformer/modeling_segformer.py",
+  "scope": "Source/weight license check, not organizer adjudication; competition dataset terms still apply."
+}

@@ -1,0 +1,13 @@
+{
+  "spec": {
+    "name": "resnet_aug_boundary",
+    "kind": "unet",
+    "initialize": "aponeurosis_resnet34_best.pt",
+    "lr": 0.0001,
+    "seed": 2027
+  },
+  "best_grid_dice": 0.8000188092110863,
+  "epochs": 40,
+  "elapsed_seconds": 304.20227483299095,
+  "checkpoint_sha256": "12f79dcd09b739c0ffea2efec45e3d354d31648fbcf5c46ad887e5c741775b8b"
+}

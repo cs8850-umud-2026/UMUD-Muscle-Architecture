@@ -1,0 +1,7032 @@
+[
+  {
+    "image_id": "im_01_arch",
+    "variant": "baseline",
+    "status": "candidate_geometry_requires_review",
+    "aponeuroses": [
+      [
+        94.1015625,
+        70.08346002593137,
+        565.8984375,
+        105.18745799628432
+      ],
+      [
+        99.2578125,
+        168.3429273380855,
+        554.296875,
+        267.36105527774055
+      ]
+    ],
+    "fascicles": [
+      [
+        362.2265625,
+        193.50348027842227,
+        449.8828125,
+        174.15313225058006
+      ],
+      [
+        244.921875,
+        174.15313225058006,
+        330.0,
+        165.122969837587
+      ],
+      [
+        199.8046875,
+        157.38283062645013,
+        262.96875,
+        139.32250580046403
+      ],
+      [
+        416.3671875,
+        192.21345707656613,
+        474.375,
+        176.73317865429235
+      ],
+      [
+        465.3515625,
+        196.08352668213456,
+        520.78125,
+        178.0232018561485
+      ],
+      [
+        371.25,
+        144.48259860788863,
+        421.5234375,
+        130.292343387471
+      ],
+      [
+        480.8203125,
+        216.72389791183295,
+        531.09375,
+        202.5336426914153
+      ]
+    ],
+    "pa_image_deg": 28.038716116043965,
+    "fl_px": 394.09380245527393,
+    "mt_px": 131.38205404400372,
+    "warnings": [
+      "uncalibrated_image_coordinates",
+      "heuristic_line_selection_requires_review"
+    ],
+    "valid_pair_candidates": 1,
+    "accepted_fascicles": 7,
+    "extrapolated_outside_image": 5,
+    "rejected_extrapolations": 0,
+    "mt_column_inner_px": 120.66666666666667
+  },
+  {
+    "image_id": "im_01_arch",
+    "variant": "A",
+    "pa_image_deg": 24.099160102114364,
+    "fl_px": 397.77798715376343,
+    "mt_px": 121.1792180236137,
+    "accepted_fascicles": 7,
+    "extrapolated_outside_image": 5,
+    "rejected_extrapolations": 0,
+    "status": "candidate_geometry_requires_review",
+    "aponeuroses": [
+      [
+        94.1015625,
+        75.234473938775,
+        565.8984375,
+        113.5703766838314
+      ],
+      [
+        99.2578125,
+        163.64271242066573,
+        554.296875,
+        265.44936723024495
+      ]
+    ],
+    "fascicles": [
+      [
+        199.8046875,
+        157.38283062645013,
+        262.96875,
+        139.32250580046403
+      ],
+      [
+        244.921875,
+        174.15313225058006,
+        330.0,
+        165.122969837587
+      ],
+      [
+        362.2265625,
+        193.50348027842227,
+        449.8828125,
+        174.15313225058006
+      ]
+    ],
+    "mt_column_inner_px": 120.40547177333968,
+    "mt_column_samples_px": [
+      104.19736932026517,
+      120.4054717733397,
+      136.6135742264142
+    ],
+    "valid_pair_candidates": 1,
+    "pair_score": 1.7648047093037842,
+    "pair_score_margin": null,
+    "pair_evidence": {
+      "span_fraction": 0.689453125,
+      "coherent_fascicles": 7,
+      "intervening_band_fraction": 0.0,
+      "fascicle_density": 0.040940338483004296
+    },
+    "algorithm": "A_robust_inner_v1",
+    "warnings": [
+      "automatic_anatomy_not_expert_verified"
+    ]
+  },
+  {
+    "image_id": "im_01_arch",
+    "variant": "B",
+    "pa_image_deg": 23.609123494975066,
+    "fl_px": 385.75542277965314,
+    "mt_px": 122.2389255781362,
+    "accepted_fascicles": 7,
+    "extrapolated_outside_image": 5,
+    "rejected_extrapolations": 0,
+    "status": "candidate_geometry_requires_review",
+    "aponeuroses": [
+      [
+        100.546875,
+        69.42350947953679,
+        564.609375,
+        116.05004796409682
+      ],
+      [
+        99.2578125,
+        165.08808183043817,
+        558.1640625,
+        263.6463438705304
+      ]
+    ],
+    "fascicles": [
+      [
+        199.8046875,
+        157.38283062645013,
+        262.96875,
+        139.32250580046403
+      ],
+      [
+        244.921875,
+        174.15313225058006,
+        330.0,
+        165.122969837587
+      ],
+      [
+        362.2265625,
+        193.50348027842227,
+        449.8828125,
+        174.15313225058006
+      ]
+    ],
+    "mt_column_inner_px": 122.09265406014747,
+    "mt_column_samples_px": [
+      109.01703773086163,
+      122.09265406014747,
+      135.1682703894333
+    ],
+    "valid_pair_candidates": 1,
+    "pair_score": 1.7566792661204254,
+    "pair_score_margin": null,
+    "pair_evidence": {
+      "span_fraction": 0.693359375,
+      "coherent_fascicles": 7,
+      "intervening_band_fraction": 0.0,
+      "fascicle_density": 0.03879380987782905
+    },
+    "algorithm": "A_robust_inner_v1",
+    "warnings": [
+      "automatic_anatomy_not_expert_verified"
+    ]
+  },
+  {
+    "image_id": "im_02_arch",
+    "variant": "baseline",
+    "status": "candidate_geometry_requires_review",
+    "aponeuroses": [
+      [
+        99.2578125,
+        83.54067262799546,
+        563.3203125,
+        151.99969021206763
+      ],
+      [
+        97.96875,
+        261.54272761824706,
+        415.078125,
+        306.43565783393404
+      ]
+    ],
+    "fascicles": [
+      [
+        213.984375,
+        234.78422273781902,
+        453.75,
+        201.24361948955917
+      ],
+      [
+        225.5859375,
+        181.89327146171695,
+        391.875,
+        161.25290023201856
+      ],
+      [
+        219.140625,
+        259.29466357308587,
+        349.3359375,
+        243.81438515081206
+      ],
+      [
+        165.0,
+        143.1925754060325,
+        284.8828125,
+        125.1322505800464
+      ],
+      [
+        112.1484375,
+        178.0232018561485,
+        230.7421875,
+        159.96287703016242
+      ],
+      [
+        179.1796875,
+        246.39443155452437,
+        281.015625,
+        234.78422273781902
+      ],
+      [
+        134.0625,
+        199.95359628770302,
+        223.0078125,
+        193.50348027842227
+      ],
+      [
+        465.3515625,
+        285.0951276102088,
+        534.9609375,
+        273.4849187935035
+      ],
+      [
+        117.3046875,
+        116.10208816705337,
+        181.7578125,
+        108.36194895591647
+      ],
+      [
+        189.4921875,
+        243.81438515081206,
+        247.5,
+        228.33410672853827
+      ],
+      [
+        206.25,
+        274.77494199535965,
+        256.5234375,
+        267.03480278422273
+      ],
+      [
+        393.1640625,
+        264.45475638051045,
+        440.859375,
+        263.1647331786543
+      ]
+    ],
+    "pa_image_deg": 16.323050656576797,
+    "fl_px": 619.3255009590084,
+    "mt_px": 175.3499404539549,
+    "warnings": [
+      "uncalibrated_image_coordinates",
+      "heuristic_line_selection_requires_review"
+    ],
+    "valid_pair_candidates": 1,
+    "accepted_fascicles": 10,
+    "extrapolated_outside_image": 9,
+    "rejected_extrapolations": 2,
+    "mt_column_inner_px": 168.66666666666666
+  },
+  {
+    "image_id": "im_02_arch",
+    "variant": "A",
+    "pa_image_deg": 16.099821314832127,
+    "fl_px": 587.6546667630067,
+    "mt_px": 165.585691237093,
+    "accepted_fascicles": 9,
+    "extrapolated_outside_image": 7,
+    "rejected_extrapolations": 1,
+    "status": "candidate_geometry_requires_review",
+    "aponeuroses": [
+      [
+        99.2578125,
+        85.79474040826824,
+        563.3203125,
+        158.30668709002725
+      ],
+      [
+        97.96875,
+        255.10956075700255,
+        415.078125,
+        300.80879105403005
+      ]
+    ],
+    "fascicles": [
+      [
+        112.1484375,
+        178.0232018561485,
+        230.7421875,
+        159.96287703016242
+      ],
+      [
+        225.5859375,
+        181.89327146171695,
+        391.875,
+        161.25290023201856
+      ],
+      [
+        213.984375,
+        234.78422273781902,
+        453.75,
+        201.24361948955917
+      ]
+    ],
+    "mt_column_inner_px": 167.58311603246327,
+    "mt_column_samples_px": [
+      168.54185280502367,
+      167.58311603246327,
+      166.62437925990287
+    ],
+    "valid_pair_candidates": 1,
+    "pair_score": 2.2728062454142766,
+    "pair_score_margin": null,
+    "pair_evidence": {
+      "span_fraction": 0.478515625,
+      "coherent_fascicles": 10,
+      "intervening_band_fraction": 0.0,
+      "fascicle_density": 0.07357265510356918
+    },
+    "algorithm": "A_robust_inner_v1",
+    "warnings": [
+      "automatic_anatomy_not_expert_verified"
+    ]
+  },
+  {
+    "image_id": "im_02_arch",
+    "variant": "B",
+    "pa_image_deg": 16.522899447937498,
+    "fl_px": 755.3621607575474,
+    "mt_px": 194.82017785166266,
+    "accepted_fascicles": 4,
+    "extrapolated_outside_image": 4,
+    "rejected_extrapolations": 5,
+    "status": "candidate_geometry_requires_review",
+    "aponeuroses": [
+      [
+        165.0,
+        82.49749668972319,
+        372.5390625,
+        89.95583583600863
+      ],
+      [
+        100.546875,
+        256.6311872550195,
+        373.828125,
+        294.823034616055
+      ]
+    ],
+    "fascicles": [
+      [
+        165.0,
+        143.1925754060325,
+        284.8828125,
+        125.1322505800464
+      ]
+    ],
+    "mt_column_inner_px": 193.91412514599855,
+    "mt_column_samples_px": [
+      188.52766344067518,
+      193.91412514599853,
+      199.3005868513219
+    ],
+    "valid_pair_candidates": 1,
+    "pair_score": 1.7573009652052143,
+    "pair_score_margin": null,
+    "pair_evidence": {
+      "span_fraction": 0.314453125,
+      "coherent_fascicles": 9,
+      "intervening_band_fraction": 0.2919254658385093,
+      "fascicle_density": 0.07328959980285638
+    },
+    "algorithm": "A_robust_inner_v1",
+    "warnings": [
+      "automatic_anatomy_not_expert_verified"
+    ]
+  },
+  {
+    "image_id": "im_03_arch",
+    "variant": "baseline",
+    "status": "candidate_geometry_requires_review",
+    "aponeuroses": [
+      [
+        99.2578125,
+        83.74135240747175,
+        563.3203125,
+        115.09732078056606
+      ],
+      [
+        99.2578125,
+        202.52575114755547,
+        555.5859375,
+        278.92736733249836
+      ]
+    ],
+    "fascicles": [
+      [
+        226.875,
+        153.51276102088167,
+        332.578125,
+        123.84222737819026
+      ],
+      [
+        281.015625,
+        190.92343387470999,
+        369.9609375,
+        171.57308584686774
+      ],
+      [
+        425.390625,
+        172.86310904872389,
+        510.46875,
+        141.90255220417635
+      ],
+      [
+        366.09375,
+        153.51276102088167,
+        448.59375,
+        135.4524361948956
+      ],
+      [
+        402.1875,
+        176.73317865429235,
+        475.6640625,
+        154.8027842227378
+      ],
+      [
+        395.7421875,
+        221.88399071925755,
+        466.640625,
+        205.1136890951276
+      ],
+      [
+        461.484375,
+        234.78422273781902,
+        529.8046875,
+        214.14385150812066
+      ],
+      [
+        452.4609375,
+        227.04408352668213,
+        507.890625,
+        210.2737819025522
+      ],
+      [
+        397.03125,
+        167.7030162412993,
+        446.015625,
+        152.22273781902553
+      ],
+      [
+        369.9609375,
+        215.4338747099768,
+        420.234375,
+        205.1136890951276
+      ]
+    ],
+    "pa_image_deg": 25.65366860817743,
+    "fl_px": 417.45656115870815,
+    "mt_px": 141.93335750155296,
+    "warnings": [
+      "uncalibrated_image_coordinates",
+      "heuristic_line_selection_requires_review"
+    ],
+    "valid_pair_candidates": 1,
+    "accepted_fascicles": 10,
+    "extrapolated_outside_image": 4,
+    "rejected_extrapolations": 0,
+    "mt_column_inner_px": 131.33333333333334
+  },
+  {
+    "image_id": "im_03_arch",
+    "variant": "A",
+    "pa_image_deg": 27.206073433206246,
+    "fl_px": 314.5728146258905,
+    "mt_px": 132.20295003753668,
+    "accepted_fascicles": 10,
+    "extrapolated_outside_image": 4,
+    "rejected_extrapolations": 0,
+    "status": "candidate_geometry_requires_review",
+    "aponeuroses": [
+      [
+        99.2578125,
+        88.5214658637894,
+        563.3203125,
+        122.44198900650889
+      ],
+      [
+        99.2578125,
+        199.57025287849112,
+        555.5859375,
+        274.85332358865486
+      ]
+    ],
+    "fascicles": [
+      [
+        226.875,
+        153.51276102088167,
+        332.578125,
+        123.84222737819026
+      ],
+      [
+        425.390625,
+        172.86310904872389,
+        510.46875,
+        141.90255220417635
+      ]
+    ],
+    "mt_column_inner_px": 132.01273182461318,
+    "mt_column_samples_px": [
+      121.53075941965746,
+      132.01273182461316,
+      142.49470422956892
+    ],
+    "valid_pair_candidates": 1,
+    "pair_score": 2.1660009326671386,
+    "pair_score_margin": null,
+    "pair_evidence": {
+      "span_fraction": 0.69140625,
+      "coherent_fascicles": 10,
+      "intervening_band_fraction": 0.0,
+      "fascicle_density": 0.044711377315645555
+    },
+    "algorithm": "A_robust_inner_v1",
+    "warnings": [
+      "automatic_anatomy_not_expert_verified"
+    ]
+  },
+  {
+    "image_id": "im_03_arch",
+    "variant": "B",
+    "pa_image_deg": 27.1569455248007,
+    "fl_px": 314.983414102544,
+    "mt_px": 132.8896832338753,
+    "accepted_fascicles": 10,
+    "extrapolated_outside_image": 4,
+    "rejected_extrapolations": 0,
+    "status": "candidate_geometry_requires_review",
+    "aponeuroses": [
+      [
+        99.2578125,
+        86.43561340760968,
+        562.03125,
+        122.20255388262964
+      ],
+      [
+        100.546875,
+        199.3601860457134,
+        560.7421875,
+        274.8759749152268
+      ]
+    ],
+    "fascicles": [
+      [
+        226.875,
+        153.51276102088167,
+        332.578125,
+        123.84222737819026
+      ],
+      [
+        425.390625,
+        172.86310904872389,
+        510.46875,
+        141.90255220417635
+      ]
+    ],
+    "mt_column_inner_px": 132.79899683535044,
+    "mt_column_samples_px": [
+      122.81197005639973,
+      132.79899683535044,
+      142.78602361430112
+    ],
+    "valid_pair_candidates": 1,
+    "pair_score": 2.1489940866148065,
+    "pair_score_margin": null,
+    "pair_evidence": {
+      "span_fraction": 0.697265625,
+      "coherent_fascicles": 10,
+      "intervening_band_fraction": 0.0,
+      "fascicle_density": 0.04108673208072346
+    },
+    "algorithm": "A_robust_inner_v1",
+    "warnings": [
+      "automatic_anatomy_not_expert_verified"
+    ]
+  },
+  {
+    "image_id": "im_04_arch",
+    "variant": "baseline",
+    "status": "candidate_geometry_requires_review",
+    "aponeuroses": [
+      [
+        226.5546875,
+        71.11740870465083,
+        997.8046875,
+        82.42345640527829
+      ],
+      [
+        231.375,
+        257.0851574843941,
+        985.75390625,
+        346.26467977872295
+      ]
+    ],
+    "fascicles": [
+      [
+        747.1484375,
+        263.1298245614035,
+        978.5234375,
+        214.84912280701755
+      ],
+      [
+        472.390625,
+        229.33333333333334,
+        682.07421875,
+        178.63859649122807
+      ],
+      [
+        568.796875,
+        253.47368421052633,
+        744.73828125,
+        217.26315789473685
+      ],
+      [
+        527.82421875,
+        243.81754385964913,
+        645.921875,
+        214.84912280701755
+      ],
+      [
+        356.703125,
+        161.74035087719298,
+        474.80078125,
+        142.4280701754386
+      ],
+      [
+        665.203125,
+        248.64561403508773,
+        776.0703125,
+        219.67719298245615
+      ],
+      [
+        838.734375,
+        231.74736842105264,
+        939.9609375,
+        212.43508771929825
+      ],
+      [
+        773.66015625,
+        287.2701754385965,
+        872.4765625,
+        275.2
+      ],
+      [
+        356.703125,
+        190.70877192982456,
+        450.69921875,
+        171.39649122807018
+      ]
+    ],
+    "pa_image_deg": 18.45015952287254,
+    "fl_px": 852.0934908684985,
+    "mt_px": 226.13203744635382,
+    "warnings": [
+      "uncalibrated_image_coordinates",
+      "heuristic_line_selection_requires_review"
+    ],
+    "valid_pair_candidates": 1,
+    "accepted_fascicles": 8,
+    "extrapolated_outside_image": 5,
+    "rejected_extrapolations": 1,
+    "mt_column_inner_px": 211.0
+  },
+  {
+    "image_id": "im_04_arch",
+    "variant": "A",
+    "pa_image_deg": 18.84255769305901,
+    "fl_px": 851.3392831722882,
+    "mt_px": 213.21222569902136,
+    "accepted_fascicles": 8,
+    "extrapolated_outside_image": 4,
+    "rejected_extrapolations": 1,
+    "status": "candidate_geometry_requires_review",
+    "aponeuroses": [
+      [
+        226.5546875,
+        77.64994376871019,
+        997.8046875,
+        85.45436028164302
+      ],
+      [
+        231.375,
+        245.04433732599824,
+        985.75390625,
+        341.5140871713321
+      ]
+    ],
+    "fascicles": [
+      [
+        356.703125,
+        161.74035087719298,
+        474.80078125,
+        142.4280701754386
+      ],
+      [
+        472.390625,
+        229.33333333333334,
+        682.07421875,
+        178.63859649122807
+      ],
+      [
+        747.1484375,
+        263.1298245614035,
+        978.5234375,
+        214.84912280701755
+      ]
+    ],
+    "mt_column_inner_px": 211.76364342589295,
+    "mt_column_samples_px": [
+      189.55462968998756,
+      211.76364342589298,
+      233.97265716179834
+    ],
+    "valid_pair_candidates": 1,
+    "pair_score": 2.072538606960444,
+    "pair_score_margin": null,
+    "pair_evidence": {
+      "span_fraction": 0.611328125,
+      "coherent_fascicles": 9,
+      "intervening_band_fraction": 0.0,
+      "fascicle_density": 0.034569866881770835
+    },
+    "algorithm": "A_robust_inner_v1",
+    "warnings": [
+      "automatic_anatomy_not_expert_verified"
+    ]
+  },
+  {
+    "image_id": "im_04_arch",
+    "variant": "B",
+    "pa_image_deg": 18.74505461233696,
+    "fl_px": 850.6526917449315,
+    "mt_px": 215.14013334934046,
+    "accepted_fascicles": 8,
+    "extrapolated_outside_image": 4,
+    "rejected_extrapolations": 1,
+    "status": "candidate_geometry_requires_review",
+    "aponeuroses": [
+      [
+        238.60546875,
+        77.7451921194163,
+        992.984375,
+        86.81984026231663
+      ],
+      [
+        238.60546875,
+        248.4722207997761,
+        995.39453125,
+        343.94153785572996
+      ]
+    ],
+    "fascicles": [
+      [
+        356.703125,
+        161.74035087719298,
+        474.80078125,
+        142.4280701754386
+      ],
+      [
+        472.390625,
+        229.33333333333334,
+        682.07421875,
+        178.63859649122807
+      ],
+      [
+        747.1484375,
+        263.1298245614035,
+        978.5234375,
+        214.84912280701755
+      ]
+    ],
+    "mt_column_inner_px": 213.77234193138347,
+    "mt_column_samples_px": [
+      192.24968530587162,
+      213.77234193138347,
+      235.29499855689528
+    ],
+    "valid_pair_candidates": 1,
+    "pair_score": 2.0822905221819146,
+    "pair_score_margin": null,
+    "pair_evidence": {
+      "span_fraction": 0.611328125,
+      "coherent_fascicles": 9,
+      "intervening_band_fraction": 0.0,
+      "fascicle_density": 0.03700784568713854
+    },
+    "algorithm": "A_robust_inner_v1",
+    "warnings": [
+      "automatic_anatomy_not_expert_verified"
+    ]
+  },
+  {
+    "image_id": "im_05_arch",
+    "variant": "baseline",
+    "status": "candidate_geometry_requires_review",
+    "aponeuroses": [
+      [
+        96.6796875,
+        72.32057895516606,
+        568.4765625,
+        81.88113178659785
+      ],
+      [
+        99.2578125,
+        217.42211544315205,
+        565.8984375,
+        283.02398483926265
+      ]
+    ],
+    "fascicles": [
+      [
+        340.3125,
+        207.6937354988399,
+        531.09375,
+        163.83294663573085
+      ],
+      [
+        353.203125,
+        225.75406032482599,
+        482.109375,
+        193.50348027842227
+      ],
+      [
+        112.1484375,
+        110.94199535962878,
+        230.7421875,
+        95.46171693735499
+      ],
+      [
+        465.3515625,
+        219.30394431554524,
+        547.8515625,
+        205.1136890951276
+      ],
+      [
+        241.0546875,
+        215.4338747099768,
+        315.8203125,
+        194.79350348027842
+      ],
+      [
+        223.0078125,
+        193.50348027842227,
+        287.4609375,
+        171.57308584686774
+      ],
+      [
+        189.4921875,
+        179.31322505800463,
+        253.9453125,
+        158.67285382830627
+      ],
+      [
+        426.6796875,
+        183.1832946635731,
+        480.8203125,
+        174.15313225058006
+      ]
+    ],
+    "pa_image_deg": 22.04867509205257,
+    "fl_px": 637.194689600322,
+    "mt_px": 174.32796339974522,
+    "warnings": [
+      "uncalibrated_image_coordinates",
+      "heuristic_line_selection_requires_review"
+    ],
+    "valid_pair_candidates": 1,
+    "accepted_fascicles": 7,
+    "extrapolated_outside_image": 5,
+    "rejected_extrapolations": 1,
+    "mt_column_inner_px": 164.33333333333334
+  },
+  {
+    "image_id": "im_05_arch",
+    "variant": "A",
+    "pa_image_deg": 20.192991446047245,
+    "fl_px": 577.8159248308566,
+    "mt_px": 164.55229518727538,
+    "accepted_fascicles": 7,
+    "extrapolated_outside_image": 5,
+    "rejected_extrapolations": 1,
+    "status": "candidate_geometry_requires_review",
+    "aponeuroses": [
+      [
+        96.6796875,
+        75.35648196380194,
+        568.4765625,
+        85.99993939229222
+      ],
+      [
+        99.2578125,
+        210.21302000053396,
+        565.8984375,
+        277.9048689658563
+      ]
+    ],
+    "fascicles": [
+      [
+        112.1484375,
+        110.94199535962878,
+        230.7421875,
+        95.46171693735499
+      ],
+      [
+        241.0546875,
+        215.4338747099768,
+        315.8203125,
+        194.79350348027842
+      ],
+      [
+        340.3125,
+        207.6937354988399,
+        531.09375,
+        163.83294663573085
+      ]
+    ],
+    "mt_column_inner_px": 163.38073380514803,
+    "mt_column_samples_px": [
+      149.08955543616275,
+      163.38073380514805,
+      177.67191217413333
+    ],
+    "valid_pair_candidates": 1,
+    "pair_score": 2.191511122231488,
+    "pair_score_margin": null,
+    "pair_evidence": {
+      "span_fraction": 0.70703125,
+      "coherent_fascicles": 8,
+      "intervening_band_fraction": 0.0,
+      "fascicle_density": 0.03891163699504932
+    },
+    "algorithm": "A_robust_inner_v1",
+    "warnings": [
+      "automatic_anatomy_not_expert_verified"
+    ]
+  },
+  {
+    "image_id": "im_05_arch",
+    "variant": "B",
+    "pa_image_deg": 19.991459084217865,
+    "fl_px": 591.9946925419011,
+    "mt_px": 164.70762775378182,
+    "accepted_fascicles": 7,
+    "extrapolated_outside_image": 5,
+    "rejected_extrapolations": 1,
+    "status": "candidate_geometry_requires_review",
+    "aponeuroses": [
+      [
+        101.8359375,
+        77.47705612138498,
+        563.3203125,
+        83.70433210981516
+      ],
+      [
+        99.2578125,
+        210.97732616748988,
+        564.609375,
+        276.8117536078313
+      ]
+    ],
+    "fascicles": [
+      [
+        112.1484375,
+        110.94199535962878,
+        230.7421875,
+        95.46171693735499
+      ],
+      [
+        241.0546875,
+        215.4338747099768,
+        315.8203125,
+        194.79350348027842
+      ],
+      [
+        340.3125,
+        207.6937354988399,
+        531.09375,
+        163.83294663573085
+      ]
+    ],
+    "mt_column_inner_px": 163.39502918956794,
+    "mt_column_samples_px": [
+      148.6300164528512,
+      163.39502918956794,
+      178.16004192628463
+    ],
+    "valid_pair_candidates": 1,
+    "pair_score": 2.208089218070423,
+    "pair_score_margin": null,
+    "pair_evidence": {
+      "span_fraction": 0.69921875,
+      "coherent_fascicles": 8,
+      "intervening_band_fraction": 0.0,
+      "fascicle_density": 0.04213544985352242
+    },
+    "algorithm": "A_robust_inner_v1",
+    "warnings": [
+      "automatic_anatomy_not_expert_verified"
+    ]
+  },
+  {
+    "image_id": "im_06_arch",
+    "variant": "baseline",
+    "status": "candidate_geometry_requires_review",
+    "aponeuroses": [
+      [
+        150.0,
+        141.94512763375786,
+        529.6875,
+        142.03934072359417
+      ],
+      [
+        148.4375,
+        440.4487360884474,
+        529.6875,
+        464.2641888057319
+      ]
+    ],
+    "fascicles": [
+      [
+        264.0625,
+        287.5,
+        481.25,
+        237.5
+      ],
+      [
+        178.125,
+        256.25,
+        282.8125,
+        235.9375
+      ],
+      [
+        162.5,
+        245.3125,
+        264.0625,
+        218.75
+      ],
+      [
+        176.5625,
+        340.625,
+        271.875,
+        323.4375
+      ],
+      [
+        160.9375,
+        171.875,
+        251.5625,
+        157.8125
+      ],
+      [
+        428.125,
+        231.25,
+        517.1875,
+        210.9375
+      ],
+      [
+        259.375,
+        204.6875,
+        342.1875,
+        179.6875
+      ]
+    ],
+    "pa_image_deg": 16.480544099433423,
+    "fl_px": 1205.310416760652,
+    "mt_px": 311.0132508001239,
+    "warnings": [
+      "uncalibrated_image_coordinates",
+      "heuristic_line_selection_requires_review",
+      "multiple_boundary_pair_candidates"
+    ],
+    "valid_pair_candidates": 3,
+    "accepted_fascicles": 2,
+    "extrapolated_outside_image": 2,
+    "rejected_extrapolations": 5,
+    "mt_column_inner_px": 299.0
+  },
+  {
+    "image_id": "im_06_arch",
+    "variant": "A",
+    "pa_image_deg": 12.264287843103483,
+    "fl_px": 637.9464752333603,
+    "mt_px": 138.06427189899458,
+    "accepted_fascicles": 4,
+    "extrapolated_outside_image": 2,
+    "rejected_extrapolations": 0,
+    "status": "candidate_geometry_requires_review",
+    "aponeuroses": [
+      [
+        150.0,
+        148.04748827885703,
+        529.6875,
+        151.23389297873243
+      ],
+      [
+        220.3125,
+        288.0,
+        532.8125,
+        288.0
+      ]
+    ],
+    "fascicles": [
+      [
+        178.125,
+        256.25,
+        282.8125,
+        235.9375
+      ],
+      [
+        264.0625,
+        287.5,
+        481.25,
+        237.5
+      ],
+      [
+        428.125,
+        231.25,
+        517.1875,
+        210.9375
+      ]
+    ],
+    "mt_column_inner_px": 138.06427189899458,
+    "mt_column_samples_px": [
+      138.7133543378581,
+      138.06427189899458,
+      137.41518946013107
+    ],
+    "valid_pair_candidates": 3,
+    "pair_score": 1.9606782935332958,
+    "pair_score_margin": 0.8206982455689329,
+    "pair_evidence": {
+      "span_fraction": 0.38671875,
+      "coherent_fascicles": 4,
+      "intervening_band_fraction": 0.0,
+      "fascicle_density": 0.07249628868333906
+    },
+    "algorithm": "A_robust_inner_v1",
+    "warnings": [
+      "automatic_anatomy_not_expert_verified",
+      "multiple_boundary_pair_candidates"
+    ]
+  },
+  {
+    "image_id": "im_06_arch",
+    "variant": "B",
+    "pa_image_deg": 12.123218182965983,
+    "fl_px": 618.7256958983874,
+    "mt_px": 139.05047862634524,
+    "accepted_fascicles": 2,
+    "extrapolated_outside_image": 1,
+    "rejected_extrapolations": 0,
+    "status": "candidate_geometry_requires_review",
+    "aponeuroses": [
+      [
+        153.125,
+        148.20992407307784,
+        528.125,
+        152.01867598726795
+      ],
+      [
+        314.0625,
+        291.41236020181935,
+        528.125,
+        288.4872317214447
+      ]
+    ],
+    "fascicles": [
+      [
+        264.0625,
+        287.5,
+        481.25,
+        237.5
+      ],
+      [
+        428.125,
+        231.25,
+        517.1875,
+        210.9375
+      ]
+    ],
+    "mt_column_inner_px": 139.0182012498725,
+    "mt_column_samples_px": [
+      140.29302400772036,
+      139.01820124987253,
+      137.74337849202462
+    ],
+    "valid_pair_candidates": 3,
+    "pair_score": 1.6956454046822236,
+    "pair_score_margin": 0.27518303072617356,
+    "pair_evidence": {
+      "span_fraction": 0.267578125,
+      "coherent_fascicles": 2,
+      "intervening_band_fraction": 0.0,
+      "fascicle_density": 0.06183481549905052
+    },
+    "algorithm": "A_robust_inner_v1",
+    "warnings": [
+      "automatic_anatomy_not_expert_verified",
+      "multiple_boundary_pair_candidates"
+    ]
+  },
+  {
+    "image_id": "im_07_arch",
+    "variant": "baseline",
+    "status": "candidate_geometry_requires_review",
+    "aponeuroses": [
+      [
+        2.0,
+        35.015627395855084,
+        509.0,
+        44.20454638814279
+      ],
+      [
+        2.0,
+        159.47486414089494,
+        509.0,
+        163.84919973283155
+      ]
+    ],
+    "fascicles": [
+      [
+        272.0,
+        136.0,
+        323.0,
+        123.0
+      ],
+      [
+        28.0,
+        104.0,
+        76.0,
+        93.0
+      ],
+      [
+        168.0,
+        124.0,
+        211.0,
+        111.0
+      ],
+      [
+        77.0,
+        82.0,
+        118.0,
+        73.0
+      ],
+      [
+        107.0,
+        110.0,
+        146.0,
+        101.0
+      ]
+    ],
+    "pa_image_deg": 14.14177601375112,
+    "fl_px": 490.78633943858597,
+    "mt_px": 122.03740444990676,
+    "warnings": [
+      "uncalibrated_image_coordinates",
+      "heuristic_line_selection_requires_review",
+      "multiple_boundary_pair_candidates"
+    ],
+    "valid_pair_candidates": 3,
+    "accepted_fascicles": 4,
+    "extrapolated_outside_image": 3,
+    "rejected_extrapolations": 1,
+    "mt_column_inner_px": 115.0
+  },
+  {
+    "image_id": "im_07_arch",
+    "variant": "A",
+    "pa_image_deg": 13.603840055685268,
+    "fl_px": 466.564903470063,
+    "mt_px": 114.08210686623444,
+    "accepted_fascicles": 4,
+    "extrapolated_outside_image": 3,
+    "rejected_extrapolations": 1,
+    "status": "candidate_geometry_requires_review",
+    "aponeuroses": [
+      [
+        2.0,
+        37.373534909845105,
+        509.0,
+        50.46225432523221
+      ],
+      [
+        2.0,
+        158.00001462264984,
+        509.0,
+        157.99998803601434
+      ]
+    ],
+    "fascicles": [
+      [
+        28.0,
+        104.0,
+        76.0,
+        93.0
+      ],
+      [
+        272.0,
+        136.0,
+        323.0,
+        123.0
+      ]
+    ],
+    "mt_column_inner_px": 114.08210671179343,
+    "mt_column_samples_px": [
+      117.35429321229908,
+      114.08210671179344,
+      110.80992021128779
+    ],
+    "valid_pair_candidates": 3,
+    "pair_score": 1.6125226212452002,
+    "pair_score_margin": 0.2765289492522325,
+    "pair_evidence": {
+      "span_fraction": 0.990234375,
+      "coherent_fascicles": 5,
+      "intervening_band_fraction": 0.0,
+      "fascicle_density": 0.012880224495268744
+    },
+    "algorithm": "A_robust_inner_v1",
+    "warnings": [
+      "automatic_anatomy_not_expert_verified",
+      "multiple_boundary_pair_candidates"
+    ]
+  },
+  {
+    "image_id": "im_07_arch",
+    "variant": "B",
+    "pa_image_deg": 14.598403154031036,
+    "fl_px": 456.9193025427469,
+    "mt_px": 116.0571198021237,
+    "accepted_fascicles": 5,
+    "extrapolated_outside_image": 4,
+    "rejected_extrapolations": 0,
+    "status": "candidate_geometry_requires_review",
+    "aponeuroses": [
+      [
+        1.0,
+        37.77898671313038,
+        510.0,
+        49.887705305489256
+      ],
+      [
+        1.0,
+        155.50276057413,
+        510.0,
+        164.33904734292116
+      ]
+    ],
+    "fascicles": [
+      [
+        28.0,
+        104.0,
+        76.0,
+        93.0
+      ],
+      [
+        272.0,
+        136.0,
+        323.0,
+        123.0
+      ]
+    ],
+    "mt_column_inner_px": 116.08755794921576,
+    "mt_column_samples_px": [
+      116.9056659051077,
+      116.08755794921575,
+      115.26944999332383
+    ],
+    "valid_pair_candidates": 3,
+    "pair_score": 1.6063561317051211,
+    "pair_score_margin": 0.3083266619946725,
+    "pair_evidence": {
+      "span_fraction": 0.994140625,
+      "coherent_fascicles": 5,
+      "intervening_band_fraction": 0.0,
+      "fascicle_density": 0.010628019323671497
+    },
+    "algorithm": "A_robust_inner_v1",
+    "warnings": [
+      "automatic_anatomy_not_expert_verified",
+      "multiple_boundary_pair_candidates"
+    ]
+  },
+  {
+    "image_id": "im_08_arch",
+    "variant": "baseline",
+    "status": "candidate_geometry_requires_review",
+    "aponeuroses": [
+      [
+        110.9375,
+        110.61881386587709,
+        568.75,
+        122.8648220597412
+      ],
+      [
+        109.375,
+        342.6166223041223,
+        570.3125,
+        352.26302296614807
+      ]
+    ],
+    "fascicles": [
+      [
+        110.9375,
+        295.3125,
+        296.875,
+        226.5625
+      ],
+      [
+        148.4375,
+        303.125,
+        329.6875,
+        234.375
+      ],
+      [
+        264.0625,
+        206.25,
+        382.8125,
+        168.75
+      ],
+      [
+        145.3125,
+        182.8125,
+        209.375,
+        164.0625
+      ],
+      [
+        479.6875,
+        257.8125,
+        540.625,
+        235.9375
+      ]
+    ],
+    "pa_image_deg": 20.945735323445522,
+    "fl_px": 637.1244805818703,
+    "mt_px": 230.61941885807263,
+    "warnings": [
+      "uncalibrated_image_coordinates",
+      "heuristic_line_selection_requires_review"
+    ],
+    "valid_pair_candidates": 1,
+    "accepted_fascicles": 5,
+    "extrapolated_outside_image": 4,
+    "rejected_extrapolations": 0,
+    "mt_column_inner_px": 217.33333333333334
+  },
+  {
+    "image_id": "im_08_arch",
+    "variant": "A",
+    "pa_image_deg": 20.60077434454676,
+    "fl_px": 613.721296677027,
+    "mt_px": 216.97391790546902,
+    "accepted_fascicles": 5,
+    "extrapolated_outside_image": 3,
+    "rejected_extrapolations": 0,
+    "status": "candidate_geometry_requires_review",
+    "aponeuroses": [
+      [
+        110.9375,
+        118.05132094570853,
+        568.75,
+        132.3146912039091
+      ],
+      [
+        109.375,
+        336.57391449750463,
+        570.3125,
+        347.94135107162265
+      ]
+    ],
+    "fascicles": [
+      [
+        110.9375,
+        295.3125,
+        296.875,
+        226.5625
+      ],
+      [
+        264.0625,
+        206.25,
+        382.8125,
+        168.75
+      ],
+      [
+        479.6875,
+        257.8125,
+        540.625,
+        235.9375
+      ]
+    ],
+    "mt_column_inner_px": 217.07462670975482,
+    "mt_column_samples_px": [
+      217.81787697242652,
+      217.0746267097548,
+      216.33137644708316
+    ],
+    "valid_pair_candidates": 1,
+    "pair_score": 1.8332751533155698,
+    "pair_score_margin": null,
+    "pair_evidence": {
+      "span_fraction": 0.572265625,
+      "coherent_fascicles": 5,
+      "intervening_band_fraction": 0.0,
+      "fascicle_density": 0.02790019502976647
+    },
+    "algorithm": "A_robust_inner_v1",
+    "warnings": [
+      "automatic_anatomy_not_expert_verified"
+    ]
+  },
+  {
+    "image_id": "im_08_arch",
+    "variant": "B",
+    "pa_image_deg": 20.820255732109704,
+    "fl_px": 614.237883832417,
+    "mt_px": 218.32264012880057,
+    "accepted_fascicles": 5,
+    "extrapolated_outside_image": 3,
+    "rejected_extrapolations": 0,
+    "status": "candidate_geometry_requires_review",
+    "aponeuroses": [
+      [
+        112.5,
+        118.21945352297624,
+        567.1875,
+        132.39844230329814
+      ],
+      [
+        110.9375,
+        337.2142570909849,
+        568.75,
+        350.2595971992766
+      ]
+    ],
+    "fascicles": [
+      [
+        110.9375,
+        295.3125,
+        296.875,
+        226.5625
+      ],
+      [
+        264.0625,
+        206.25,
+        382.8125,
+        168.75
+      ],
+      [
+        479.6875,
+        257.8125,
+        540.625,
+        235.9375
+      ]
+    ],
+    "mt_column_inner_px": 218.42797923199353,
+    "mt_column_samples_px": [
+      218.73365307254085,
+      218.42797923199353,
+      218.12230539144628
+    ],
+    "valid_pair_candidates": 1,
+    "pair_score": 1.846686744626836,
+    "pair_score_margin": null,
+    "pair_evidence": {
+      "span_fraction": 0.568359375,
+      "coherent_fascicles": 5,
+      "intervening_band_fraction": 0.0,
+      "fascicle_density": 0.030770190154496273
+    },
+    "algorithm": "A_robust_inner_v1",
+    "warnings": [
+      "automatic_anatomy_not_expert_verified"
+    ]
+  },
+  {
+    "image_id": "im_09_arch",
+    "variant": "baseline",
+    "status": "candidate_geometry_requires_review",
+    "aponeuroses": [
+      [
+        106.25,
+        189.51333244825042,
+        542.1875,
+        241.59677702167147
+      ],
+      [
+        106.25,
+        359.4808835687635,
+        540.625,
+        392.048224475345
+      ]
+    ],
+    "fascicles": [
+      [
+        450.0,
+        368.99760191846525,
+        534.375,
+        358.052757793765
+      ],
+      [
+        253.125,
+        339.2901678657074,
+        318.75,
+        326.7817745803357
+      ]
+    ],
+    "pa_image_deg": 13.378897281801471,
+    "fl_px": 596.9554388266035,
+    "mt_px": 159.32558164962944,
+    "warnings": [
+      "uncalibrated_image_coordinates",
+      "heuristic_line_selection_requires_review"
+    ],
+    "valid_pair_candidates": 1,
+    "accepted_fascicles": 2,
+    "extrapolated_outside_image": 1,
+    "rejected_extrapolations": 0,
+    "mt_column_inner_px": 148.0
+  },
+  {
+    "image_id": "im_09_arch",
+    "variant": "A",
+    "pa_image_deg": 13.28258946681599,
+    "fl_px": 532.5251977640439,
+    "mt_px": 145.19454854067416,
+    "accepted_fascicles": 2,
+    "extrapolated_outside_image": 1,
+    "rejected_extrapolations": 0,
+    "status": "candidate_geometry_requires_review",
+    "aponeuroses": [
+      [
+        106.25,
+        198.1731573633188,
+        542.1875,
+        252.60117695833742
+      ],
+      [
+        106.25,
+        355.5041978942631,
+        540.625,
+        387.33739040658384
+      ]
+    ],
+    "fascicles": [
+      [
+        253.125,
+        339.2901678657074,
+        318.75,
+        326.7817745803357
+      ],
+      [
+        450.0,
+        368.99760191846525,
+        534.375,
+        358.052757793765
+      ]
+    ],
+    "mt_column_inner_px": 146.13116824334986,
+    "mt_column_samples_px": [
+      151.73110438714707,
+      146.1311682433499,
+      140.53123209955265
+    ],
+    "valid_pair_candidates": 1,
+    "pair_score": 1.1046021221453413,
+    "pair_score_margin": null,
+    "pair_evidence": {
+      "span_fraction": 0.54296875,
+      "coherent_fascicles": 2,
+      "intervening_band_fraction": 0.0,
+      "fascicle_density": 0.012957691912085685
+    },
+    "algorithm": "A_robust_inner_v1",
+    "warnings": [
+      "automatic_anatomy_not_expert_verified"
+    ]
+  },
+  {
+    "image_id": "im_09_arch",
+    "variant": "B",
+    "pa_image_deg": 13.670555204693146,
+    "fl_px": 520.1952247167602,
+    "mt_px": 146.90097411814563,
+    "accepted_fascicles": 2,
+    "extrapolated_outside_image": 1,
+    "rejected_extrapolations": 0,
+    "status": "candidate_geometry_requires_review",
+    "aponeuroses": [
+      [
+        106.25,
+        195.30241248105867,
+        540.625,
+        254.36684788978187
+      ],
+      [
+        106.25,
+        355.4219114408159,
+        539.0625,
+        390.08853827742826
+      ]
+    ],
+    "fascicles": [
+      [
+        253.125,
+        339.2901678657074,
+        318.75,
+        326.7817745803357
+      ],
+      [
+        450.0,
+        368.99760191846525,
+        534.375,
+        358.052757793765
+      ]
+    ],
+    "mt_column_inner_px": 148.02682567263835,
+    "mt_column_samples_px": [
+      154.0731623161978,
+      148.02682567263838,
+      141.98048902907894
+    ],
+    "valid_pair_candidates": 1,
+    "pair_score": 1.1014799861577242,
+    "pair_score_margin": null,
+    "pair_evidence": {
+      "span_fraction": 0.541015625,
+      "coherent_fascicles": 2,
+      "intervening_band_fraction": 0.0,
+      "fascicle_density": 0.012476086634046958
+    },
+    "algorithm": "A_robust_inner_v1",
+    "warnings": [
+      "automatic_anatomy_not_expert_verified"
+    ]
+  },
+  {
+    "image_id": "im_10_arch",
+    "variant": "baseline",
+    "status": "candidate_geometry_requires_review",
+    "aponeuroses": [
+      [
+        67.1875,
+        106.5614461984446,
+        643.75,
+        110.03619314084075
+      ],
+      [
+        126.5625,
+        349.26780958280835,
+        676.5625,
+        346.84943273035105
+      ]
+    ],
+    "fascicles": [
+      [
+        414.0625,
+        231.25,
+        637.5,
+        150.0
+      ],
+      [
+        225.0,
+        232.8125,
+        435.9375,
+        159.375
+      ],
+      [
+        150.0,
+        239.0625,
+        351.5625,
+        157.8125
+      ],
+      [
+        156.25,
+        210.9375,
+        346.875,
+        137.5
+      ],
+      [
+        354.6875,
+        284.375,
+        520.3125,
+        221.875
+      ],
+      [
+        173.4375,
+        171.875,
+        328.125,
+        115.625
+      ],
+      [
+        232.8125,
+        214.0625,
+        387.5,
+        160.9375
+      ],
+      [
+        125.0,
+        168.75,
+        243.75,
+        123.4375
+      ],
+      [
+        473.4375,
+        185.9375,
+        582.8125,
+        146.875
+      ],
+      [
+        284.375,
+        242.1875,
+        385.9375,
+        203.125
+      ],
+      [
+        95.3125,
+        206.25,
+        187.5,
+        167.1875
+      ],
+      [
+        431.25,
+        278.125,
+        515.625,
+        248.4375
+      ],
+      [
+        576.5625,
+        281.25,
+        659.375,
+        250.0
+      ],
+      [
+        564.0625,
+        335.9375,
+        643.75,
+        298.4375
+      ],
+      [
+        503.125,
+        318.75,
+        582.8125,
+        287.5
+      ],
+      [
+        578.125,
+        279.6875,
+        654.6875,
+        259.375
+      ],
+      [
+        329.6875,
+        240.625,
+        400.0,
+        221.875
+      ],
+      [
+        437.5,
+        175.0,
+        493.75,
+        159.375
+      ]
+    ],
+    "pa_image_deg": 20.422494044627438,
+    "fl_px": 683.0388871833669,
+    "mt_px": 239.66169169994726,
+    "warnings": [
+      "uncalibrated_image_coordinates",
+      "heuristic_line_selection_requires_review"
+    ],
+    "valid_pair_candidates": 1,
+    "accepted_fascicles": 17,
+    "extrapolated_outside_image": 14,
+    "rejected_extrapolations": 1,
+    "mt_column_inner_px": 228.66666666666666
+  },
+  {
+    "image_id": "im_10_arch",
+    "variant": "A",
+    "pa_image_deg": 20.176478138068624,
+    "fl_px": 650.0967603036601,
+    "mt_px": 226.75409780568097,
+    "accepted_fascicles": 18,
+    "extrapolated_outside_image": 14,
+    "rejected_extrapolations": 0,
+    "status": "candidate_geometry_requires_review",
+    "aponeuroses": [
+      [
+        67.1875,
+        110.70281856158013,
+        643.75,
+        118.11850218586373
+      ],
+      [
+        126.5625,
+        342.4429514682361,
+        676.5625,
+        340.5117491562494
+      ]
+    ],
+    "fascicles": [
+      [
+        150.0,
+        239.0625,
+        351.5625,
+        157.8125
+      ],
+      [
+        225.0,
+        232.8125,
+        435.9375,
+        159.375
+      ],
+      [
+        414.0625,
+        231.25,
+        637.5,
+        150.0
+      ]
+    ],
+    "mt_column_inner_px": 226.74245945748012,
+    "mt_column_samples_px": [
+      228.85945881388002,
+      226.7424594574801,
+      224.62546010108025
+    ],
+    "valid_pair_candidates": 1,
+    "pair_score": 2.4941149682980384,
+    "pair_score_margin": null,
+    "pair_evidence": {
+      "span_fraction": 0.646484375,
+      "coherent_fascicles": 18,
+      "intervening_band_fraction": 0.0,
+      "fascicle_density": 0.0869076483245096
+    },
+    "algorithm": "A_robust_inner_v1",
+    "warnings": [
+      "automatic_anatomy_not_expert_verified"
+    ]
+  },
+  {
+    "image_id": "im_10_arch",
+    "variant": "B",
+    "pa_image_deg": 20.359333578942916,
+    "fl_px": 656.1918126806482,
+    "mt_px": 229.82027531506824,
+    "accepted_fascicles": 18,
+    "extrapolated_outside_image": 14,
+    "rejected_extrapolations": 0,
+    "status": "candidate_geometry_requires_review",
+    "aponeuroses": [
+      [
+        68.75,
+        110.74917779147795,
+        642.1875,
+        116.99043542872433
+      ],
+      [
+        128.125,
+        344.0945941161503,
+        673.4375,
+        343.9201851761394
+      ]
+    ],
+    "fascicles": [
+      [
+        150.0,
+        239.0625,
+        351.5625,
+        157.8125
+      ],
+      [
+        225.0,
+        232.8125,
+        435.9375,
+        159.375
+      ],
+      [
+        414.0625,
+        231.25,
+        637.5,
+        150.0
+      ]
+    ],
+    "mt_column_inner_px": 229.81946354647258,
+    "mt_column_samples_px": [
+      231.25932305517006,
+      229.8194635464726,
+      228.37960403777504
+    ],
+    "valid_pair_candidates": 1,
+    "pair_score": 2.5000529452314377,
+    "pair_score_margin": null,
+    "pair_evidence": {
+      "span_fraction": 0.642578125,
+      "coherent_fascicles": 18,
+      "intervening_band_fraction": 0.0,
+      "fascicle_density": 0.08936870505785949
+    },
+    "algorithm": "A_robust_inner_v1",
+    "warnings": [
+      "automatic_anatomy_not_expert_verified"
+    ]
+  },
+  {
+    "image_id": "im_11_arch",
+    "variant": "baseline",
+    "status": "candidate_geometry_requires_review",
+    "aponeuroses": [
+      [
+        97.96875,
+        83.30562410532013,
+        563.3203125,
+        128.3690950871954
+      ],
+      [
+        104.4140625,
+        178.87988643460596,
+        563.3203125,
+        245.04630956583586
+      ]
+    ],
+    "fascicles": [
+      [
+        407.34375,
+        176.73317865429235,
+        513.046875,
+        159.96287703016242
+      ],
+      [
+        455.0390625,
+        163.83294663573085,
+        558.1640625,
+        154.8027842227378
+      ],
+      [
+        192.0703125,
+        126.42227378190255,
+        259.1015625,
+        116.10208816705337
+      ],
+      [
+        228.1640625,
+        154.8027842227378,
+        292.6171875,
+        145.77262180974478
+      ],
+      [
+        357.0703125,
+        148.35266821345706,
+        412.5,
+        143.1925754060325
+      ]
+    ],
+    "pa_image_deg": 16.180001778621776,
+    "fl_px": 404.7313950758937,
+    "mt_px": 105.43574520633891,
+    "warnings": [
+      "uncalibrated_image_coordinates",
+      "heuristic_line_selection_requires_review"
+    ],
+    "valid_pair_candidates": 1,
+    "accepted_fascicles": 5,
+    "extrapolated_outside_image": 2,
+    "rejected_extrapolations": 0,
+    "mt_column_inner_px": 97.33333333333333
+  },
+  {
+    "image_id": "im_11_arch",
+    "variant": "A",
+    "pa_image_deg": 16.895417364290186,
+    "fl_px": 347.22309736622987,
+    "mt_px": 95.5804969738365,
+    "accepted_fascicles": 5,
+    "extrapolated_outside_image": 2,
+    "rejected_extrapolations": 0,
+    "status": "candidate_geometry_requires_review",
+    "aponeuroses": [
+      [
+        97.96875,
+        85.53368185852943,
+        563.3203125,
+        133.09060813732557
+      ],
+      [
+        104.4140625,
+        172.09753306142278,
+        563.3203125,
+        239.1622139793169
+      ]
+    ],
+    "fascicles": [
+      [
+        192.0703125,
+        126.42227378190255,
+        259.1015625,
+        116.10208816705337
+      ],
+      [
+        228.1640625,
+        154.8027842227378,
+        292.6171875,
+        145.77262180974478
+      ],
+      [
+        407.34375,
+        176.73317865429235,
+        513.046875,
+        159.96287703016242
+      ]
+    ],
+    "mt_column_inner_px": 95.98838692771385,
+    "mt_column_samples_px": [
+      90.94677747057507,
+      95.98838692771383,
+      101.0299963848526
+    ],
+    "valid_pair_candidates": 1,
+    "pair_score": 1.661886270593996,
+    "pair_score_margin": null,
+    "pair_evidence": {
+      "span_fraction": 0.6953125,
+      "coherent_fascicles": 5,
+      "intervening_band_fraction": 0.0,
+      "fascicle_density": 0.03618612863678682
+    },
+    "algorithm": "A_robust_inner_v1",
+    "warnings": [
+      "automatic_anatomy_not_expert_verified"
+    ]
+  },
+  {
+    "image_id": "im_11_arch",
+    "variant": "B",
+    "pa_image_deg": 17.7037822654602,
+    "fl_px": 346.6811814637151,
+    "mt_px": 96.68211849790711,
+    "accepted_fascicles": 5,
+    "extrapolated_outside_image": 1,
+    "rejected_extrapolations": 0,
+    "status": "candidate_geometry_requires_review",
+    "aponeuroses": [
+      [
+        99.2578125,
+        88.47501071077807,
+        563.3203125,
+        130.97016790257186
+      ],
+      [
+        100.546875,
+        169.57715597058728,
+        560.7421875,
+        243.4757537334153
+      ]
+    ],
+    "fascicles": [
+      [
+        192.0703125,
+        126.42227378190255,
+        259.1015625,
+        116.10208816705337
+      ],
+      [
+        228.1640625,
+        154.8027842227378,
+        292.6171875,
+        145.77262180974478
+      ],
+      [
+        407.34375,
+        176.73317865429235,
+        513.046875,
+        159.96287703016242
+      ]
+    ],
+    "mt_column_inner_px": 96.8628865969816,
+    "mt_column_samples_px": [
+      88.92349487674014,
+      96.86288659698158,
+      104.80227831722307
+    ],
+    "valid_pair_candidates": 1,
+    "pair_score": 1.6430154439414861,
+    "pair_score_margin": null,
+    "pair_evidence": {
+      "span_fraction": 0.697265625,
+      "coherent_fascicles": 5,
+      "intervening_band_fraction": 0.0,
+      "fascicle_density": 0.0313455673735521
+    },
+    "algorithm": "A_robust_inner_v1",
+    "warnings": [
+      "automatic_anatomy_not_expert_verified"
+    ]
+  },
+  {
+    "image_id": "im_12_arch",
+    "variant": "baseline",
+    "status": "candidate_geometry_requires_review",
+    "aponeuroses": [
+      [
+        109.375,
+        118.05548433195406,
+        453.125,
+        139.32454950146825
+      ],
+      [
+        110.9375,
+        266.99149195717985,
+        565.625,
+        321.69435164395895
+      ]
+    ],
+    "fascicles": [
+      [
+        157.8125,
+        237.5,
+        382.8125,
+        201.5625
+      ],
+      [
+        176.5625,
+        187.5,
+        337.5,
+        156.25
+      ],
+      [
+        284.375,
+        232.8125,
+        400.0,
+        212.5
+      ],
+      [
+        339.0625,
+        257.8125,
+        439.0625,
+        239.0625
+      ],
+      [
+        367.1875,
+        264.0625,
+        448.4375,
+        248.4375
+      ],
+      [
+        348.4375,
+        182.8125,
+        414.0625,
+        175.0
+      ],
+      [
+        289.0625,
+        203.125,
+        353.125,
+        195.3125
+      ]
+    ],
+    "pa_image_deg": 16.824012800981674,
+    "fl_px": 633.2739227268985,
+    "mt_px": 158.8004906430611,
+    "warnings": [
+      "uncalibrated_image_coordinates",
+      "heuristic_line_selection_requires_review"
+    ],
+    "valid_pair_candidates": 1,
+    "accepted_fascicles": 7,
+    "extrapolated_outside_image": 5,
+    "rejected_extrapolations": 0,
+    "mt_column_inner_px": 145.66666666666666
+  },
+  {
+    "image_id": "im_12_arch",
+    "variant": "A",
+    "pa_image_deg": 16.350097414357926,
+    "fl_px": 580.2838466053952,
+    "mt_px": 144.50769305203778,
+    "accepted_fascicles": 7,
+    "extrapolated_outside_image": 5,
+    "rejected_extrapolations": 0,
+    "status": "candidate_geometry_requires_review",
+    "aponeuroses": [
+      [
+        109.375,
+        125.00770931459259,
+        453.125,
+        148.14946908063692
+      ],
+      [
+        110.9375,
+        260.7751696215952,
+        565.625,
+        315.2414165160913
+      ]
+    ],
+    "fascicles": [
+      [
+        157.8125,
+        237.5,
+        382.8125,
+        201.5625
+      ],
+      [
+        284.375,
+        232.8125,
+        400.0,
+        212.5
+      ]
+    ],
+    "mt_column_inner_px": 144.63901656335017,
+    "mt_column_samples_px": [
+      140.1506435266172,
+      144.63901656335017,
+      149.12738960008315
+    ],
+    "valid_pair_candidates": 1,
+    "pair_score": 2.2017614237581875,
+    "pair_score_margin": null,
+    "pair_evidence": {
+      "span_fraction": 0.427734375,
+      "coherent_fascicles": 7,
+      "intervening_band_fraction": 0.0,
+      "fascicle_density": 0.06850676218954692
+    },
+    "algorithm": "A_robust_inner_v1",
+    "warnings": [
+      "automatic_anatomy_not_expert_verified"
+    ]
+  },
+  {
+    "image_id": "im_12_arch",
+    "variant": "B",
+    "pa_image_deg": 17.205403729253764,
+    "fl_px": 607.1825216872718,
+    "mt_px": 156.21495924655463,
+    "accepted_fascicles": 7,
+    "extrapolated_outside_image": 5,
+    "rejected_extrapolations": 0,
+    "status": "candidate_geometry_requires_review",
+    "aponeuroses": [
+      [
+        112.5,
+        127.61124165898084,
+        568.75,
+        140.59868280108114
+      ],
+      [
+        112.5,
+        261.1681605219863,
+        564.0625,
+        318.00319113734
+      ]
+    ],
+    "fascicles": [
+      [
+        176.5625,
+        187.5,
+        337.5,
+        156.25
+      ],
+      [
+        157.8125,
+        237.5,
+        382.8125,
+        201.5625
+      ]
+    ],
+    "mt_column_inner_px": 155.547429906869,
+    "mt_column_samples_px": [
+      144.55217438493725,
+      155.54742990686898,
+      166.54268542880078
+    ],
+    "valid_pair_candidates": 1,
+    "pair_score": 2.188543224714396,
+    "pair_score_margin": null,
+    "pair_evidence": {
+      "span_fraction": 0.564453125,
+      "coherent_fascicles": 7,
+      "intervening_band_fraction": 0.0,
+      "fascicle_density": 0.057207308073070146
+    },
+    "algorithm": "A_robust_inner_v1",
+    "warnings": [
+      "automatic_anatomy_not_expert_verified"
+    ]
+  },
+  {
+    "image_id": "im_13_arch",
+    "variant": "baseline",
+    "status": "candidate_geometry_requires_review",
+    "aponeuroses": [
+      [
+        109.375,
+        128.88098740507712,
+        565.625,
+        148.16204254519656
+      ],
+      [
+        112.5,
+        290.41977544694345,
+        560.9375,
+        319.4272297613899
+      ]
+    ],
+    "fascicles": [
+      [
+        120.3125,
+        262.5,
+        356.25,
+        215.625
+      ],
+      [
+        368.75,
+        287.5,
+        473.4375,
+        270.3125
+      ],
+      [
+        154.6875,
+        285.9375,
+        246.875,
+        265.625
+      ],
+      [
+        350.0,
+        273.4375,
+        432.8125,
+        259.375
+      ],
+      [
+        150.0,
+        212.5,
+        228.125,
+        200.0
+      ],
+      [
+        451.5625,
+        292.1875,
+        518.75,
+        276.5625
+      ],
+      [
+        231.25,
+        257.8125,
+        290.625,
+        245.3125
+      ],
+      [
+        487.5,
+        168.75,
+        543.75,
+        156.25
+      ]
+    ],
+    "pa_image_deg": 15.263857461170085,
+    "fl_px": 661.7555085526697,
+    "mt_px": 166.32816534337587,
+    "warnings": [
+      "uncalibrated_image_coordinates",
+      "heuristic_line_selection_requires_review",
+      "multiple_boundary_pair_candidates"
+    ],
+    "valid_pair_candidates": 2,
+    "accepted_fascicles": 8,
+    "extrapolated_outside_image": 5,
+    "rejected_extrapolations": 0,
+    "mt_column_inner_px": 159.33333333333334
+  },
+  {
+    "image_id": "im_13_arch",
+    "variant": "A",
+    "pa_image_deg": 13.975575142056753,
+    "fl_px": 689.0877501827105,
+    "mt_px": 157.4257285368264,
+    "accepted_fascicles": 8,
+    "extrapolated_outside_image": 4,
+    "rejected_extrapolations": 0,
+    "status": "candidate_geometry_requires_review",
+    "aponeuroses": [
+      [
+        109.375,
+        129.77613444000102,
+        565.625,
+        153.75453604925843
+      ],
+      [
+        112.5,
+        284.02451993305743,
+        560.9375,
+        314.67101835318823
+      ]
+    ],
+    "fascicles": [
+      [
+        120.3125,
+        262.5,
+        356.25,
+        215.625
+      ],
+      [
+        350.0,
+        273.4375,
+        432.8125,
+        259.375
+      ],
+      [
+        368.75,
+        287.5,
+        473.4375,
+        270.3125
+      ]
+    ],
+    "mt_column_inner_px": 157.6234928053583,
+    "mt_column_samples_px": [
+      155.85382133547705,
+      157.62349280535827,
+      159.3931642752395
+    ],
+    "valid_pair_candidates": 2,
+    "pair_score": 2.1695949535427177,
+    "pair_score_margin": 1.4975976384295009,
+    "pair_evidence": {
+      "span_fraction": 0.560546875,
+      "coherent_fascicles": 8,
+      "intervening_band_fraction": 0.0,
+      "fascicle_density": 0.06253197899259039
+    },
+    "algorithm": "A_robust_inner_v1",
+    "warnings": [
+      "automatic_anatomy_not_expert_verified",
+      "multiple_boundary_pair_candidates"
+    ]
+  },
+  {
+    "image_id": "im_13_arch",
+    "variant": "B",
+    "pa_image_deg": 13.53526657543803,
+    "fl_px": 732.8860765429885,
+    "mt_px": 161.11580138659426,
+    "accepted_fascicles": 8,
+    "extrapolated_outside_image": 5,
+    "rejected_extrapolations": 0,
+    "status": "candidate_geometry_requires_review",
+    "aponeuroses": [
+      [
+        110.9375,
+        130.33117362870044,
+        565.625,
+        150.0050753085822
+      ],
+      [
+        112.5,
+        287.70924798071775,
+        565.625,
+        315.17940678453004
+      ]
+    ],
+    "fascicles": [
+      [
+        120.3125,
+        262.5,
+        356.25,
+        215.625
+      ],
+      [
+        350.0,
+        273.4375,
+        432.8125,
+        259.375
+      ],
+      [
+        368.75,
+        287.5,
+        473.4375,
+        270.3125
+      ]
+    ],
+    "mt_column_inner_px": 161.24239895920616,
+    "mt_column_samples_px": [
+      159.27643270083527,
+      161.24239895920616,
+      163.208365217577
+    ],
+    "valid_pair_candidates": 1,
+    "pair_score": 2.146509974522579,
+    "pair_score_margin": null,
+    "pair_evidence": {
+      "span_fraction": 0.56640625,
+      "coherent_fascicles": 8,
+      "intervening_band_fraction": 0.0,
+      "fascicle_density": 0.05803447711489805
+    },
+    "algorithm": "A_robust_inner_v1",
+    "warnings": [
+      "automatic_anatomy_not_expert_verified"
+    ]
+  },
+  {
+    "image_id": "im_14_arch",
+    "variant": "baseline",
+    "status": "candidate_geometry_requires_review",
+    "aponeuroses": [
+      [
+        94.1015625,
+        72.53785771822899,
+        568.4765625,
+        111.40203762707306
+      ],
+      [
+        92.8125,
+        244.2098303748496,
+        522.0703125,
+        296.60559037620044
+      ]
+    ],
+    "fascicles": [
+      [
+        346.7578125,
+        170.2830626450116,
+        412.5,
+        154.8027842227378
+      ],
+      [
+        469.21875,
+        206.40371229698377,
+        531.09375,
+        190.92343387470999
+      ]
+    ],
+    "pa_image_deg": 20.6073362623069,
+    "fl_px": 551.4524457667367,
+    "mt_px": 179.95685477751826,
+    "warnings": [
+      "uncalibrated_image_coordinates",
+      "heuristic_line_selection_requires_review"
+    ],
+    "valid_pair_candidates": 1,
+    "accepted_fascicles": 2,
+    "extrapolated_outside_image": 1,
+    "rejected_extrapolations": 0,
+    "mt_column_inner_px": 165.66666666666666
+  },
+  {
+    "image_id": "im_14_arch",
+    "variant": "A",
+    "pa_image_deg": 19.898619464969492,
+    "fl_px": 505.3671452616137,
+    "mt_px": 165.9341149152645,
+    "accepted_fascicles": 2,
+    "extrapolated_outside_image": 1,
+    "rejected_extrapolations": 0,
+    "status": "candidate_geometry_requires_review",
+    "aponeuroses": [
+      [
+        94.1015625,
+        80.87122056283214,
+        568.4765625,
+        123.28717762721405
+      ],
+      [
+        92.8125,
+        241.44753963336498,
+        522.0703125,
+        291.48322922192756
+      ]
+    ],
+    "fascicles": [
+      [
+        346.7578125,
+        170.2830626450116,
+        412.5,
+        154.8027842227378
+      ]
+    ],
+    "mt_column_inner_px": 166.5360075477312,
+    "mt_column_samples_px": [
+      163.6312919721779,
+      166.53600754773123,
+      169.4407231232845
+    ],
+    "valid_pair_candidates": 1,
+    "pair_score": 1.1611635060266974,
+    "pair_score_margin": null,
+    "pair_evidence": {
+      "span_fraction": 0.6484375,
+      "coherent_fascicles": 2,
+      "intervening_band_fraction": 0.0,
+      "fascicle_density": 0.007153986145707021
+    },
+    "algorithm": "A_robust_inner_v1",
+    "warnings": [
+      "automatic_anatomy_not_expert_verified"
+    ]
+  },
+  {
+    "image_id": "im_14_arch",
+    "variant": "B",
+    "pa_image_deg": 20.521814437115324,
+    "fl_px": 502.74453689430936,
+    "mt_px": 168.47121589318058,
+    "accepted_fascicles": 2,
+    "extrapolated_outside_image": 1,
+    "rejected_extrapolations": 0,
+    "status": "candidate_geometry_requires_review",
+    "aponeuroses": [
+      [
+        99.2578125,
+        79.32304800939471,
+        568.4765625,
+        123.54219640895852
+      ],
+      [
+        99.2578125,
+        242.4812520390517,
+        555.5859375,
+        297.4900939644404
+      ]
+    ],
+    "fascicles": [
+      [
+        346.7578125,
+        170.2830626450116,
+        412.5,
+        154.8027842227378
+      ],
+      [
+        469.21875,
+        206.40371229698377,
+        531.09375,
+        190.92343387470999
+      ]
+    ],
+    "mt_column_inner_px": 169.16045667717881,
+    "mt_column_samples_px": [
+      166.1593303534179,
+      169.1604566771788,
+      172.16158300093977
+    ],
+    "valid_pair_candidates": 1,
+    "pair_score": 1.1875479951773185,
+    "pair_score_margin": null,
+    "pair_evidence": {
+      "span_fraction": 0.69140625,
+      "coherent_fascicles": 2,
+      "intervening_band_fraction": 0.0,
+      "fascicle_density": 0.005868387989693615
+    },
+    "algorithm": "A_robust_inner_v1",
+    "warnings": [
+      "automatic_anatomy_not_expert_verified"
+    ]
+  },
+  {
+    "image_id": "im_15_arch",
+    "variant": "baseline",
+    "status": "candidate_geometry_requires_review",
+    "aponeuroses": [
+      [
+        301.26953125,
+        71.72972925653116,
+        1000.21484375,
+        79.64105509265798
+      ],
+      [
+        231.375,
+        263.816813310324,
+        997.8046875,
+        322.6488584700222
+      ]
+    ],
+    "fascicles": [
+      [
+        342.2421875,
+        248.64561403508773,
+        643.51171875,
+        181.05263157894737
+      ],
+      [
+        578.4375,
+        207.60701754385966,
+        814.6328125,
+        144.8421052631579
+      ],
+      [
+        523.00390625,
+        258.3017543859649,
+        739.91796875,
+        210.02105263157895
+      ],
+      [
+        318.140625,
+        219.67719298245615,
+        484.44140625,
+        176.22456140350877
+      ],
+      [
+        670.0234375,
+        260.7157894736842,
+        826.68359375,
+        229.33333333333334
+      ],
+      [
+        301.26953125,
+        188.29473684210527,
+        433.828125,
+        159.32631578947368
+      ],
+      [
+        277.16796875,
+        190.70877192982456,
+        407.31640625,
+        159.32631578947368
+      ],
+      [
+        419.3671875,
+        246.23157894736843,
+        544.6953125,
+        236.57543859649124
+      ],
+      [
+        257.88671875,
+        149.6701754385965,
+        356.703125,
+        130.3578947368421
+      ],
+      [
+        515.7734375,
+        190.70877192982456,
+        612.1796875,
+        176.22456140350877
+      ]
+    ],
+    "pa_image_deg": 16.937816742781884,
+    "fl_px": 821.4262234992603,
+    "mt_px": 220.699836356989,
+    "warnings": [
+      "uncalibrated_image_coordinates",
+      "heuristic_line_selection_requires_review"
+    ],
+    "valid_pair_candidates": 1,
+    "accepted_fascicles": 9,
+    "extrapolated_outside_image": 4,
+    "rejected_extrapolations": 1,
+    "mt_column_inner_px": 205.66666666666666
+  },
+  {
+    "image_id": "im_15_arch",
+    "variant": "A",
+    "pa_image_deg": 18.36426985630066,
+    "fl_px": 744.385111386752,
+    "mt_px": 207.10198441956854,
+    "accepted_fascicles": 9,
+    "extrapolated_outside_image": 3,
+    "rejected_extrapolations": 1,
+    "status": "candidate_geometry_requires_review",
+    "aponeuroses": [
+      [
+        301.26953125,
+        77.67896239219904,
+        1000.21484375,
+        85.60579696602645
+      ],
+      [
+        231.375,
+        254.60148346052932,
+        997.8046875,
+        316.27751315037176
+      ]
+    ],
+    "fascicles": [
+      [
+        342.2421875,
+        248.64561403508773,
+        643.51171875,
+        181.05263157894737
+      ],
+      [
+        578.4375,
+        207.60701754385966,
+        814.6328125,
+        144.8421052631579
+      ]
+    ],
+    "mt_column_inner_px": 206.62305737653324,
+    "mt_column_samples_px": [
+      194.5850610164655,
+      206.62305737653327,
+      218.66105373660105
+    ],
+    "valid_pair_candidates": 1,
+    "pair_score": 2.2676706330176026,
+    "pair_score_margin": null,
+    "pair_evidence": {
+      "span_fraction": 0.564453125,
+      "coherent_fascicles": 10,
+      "intervening_band_fraction": 0.0,
+      "fascicle_density": 0.05080437700440073
+    },
+    "algorithm": "A_robust_inner_v1",
+    "warnings": [
+      "automatic_anatomy_not_expert_verified"
+    ]
+  },
+  {
+    "image_id": "im_15_arch",
+    "variant": "B",
+    "pa_image_deg": 18.152313546813623,
+    "fl_px": 750.1243106384264,
+    "mt_px": 206.86421182854735,
+    "accepted_fascicles": 9,
+    "extrapolated_outside_image": 3,
+    "rejected_extrapolations": 1,
+    "status": "candidate_geometry_requires_review",
+    "aponeuroses": [
+      [
+        277.16796875,
+        77.62938823627505,
+        992.984375,
+        85.89223638956571
+      ],
+      [
+        238.60546875,
+        257.77217137561536,
+        995.39453125,
+        315.8554815146441
+      ]
+    ],
+    "fascicles": [
+      [
+        342.2421875,
+        248.64561403508773,
+        643.51171875,
+        181.05263157894737
+      ],
+      [
+        578.4375,
+        207.60701754385966,
+        814.6328125,
+        144.8421052631579
+      ]
+    ],
+    "mt_column_inner_px": 206.44035434253647,
+    "mt_column_samples_px": [
+      194.77139829862065,
+      206.44035434253647,
+      218.1093103864523
+    ],
+    "valid_pair_candidates": 2,
+    "pair_score": 2.3000669485080465,
+    "pair_score_margin": 1.7891294485080464,
+    "pair_evidence": {
+      "span_fraction": 0.580078125,
+      "coherent_fascicles": 10,
+      "intervening_band_fraction": 0.0,
+      "fascicle_density": 0.054997205877011714
+    },
+    "algorithm": "A_robust_inner_v1",
+    "warnings": [
+      "automatic_anatomy_not_expert_verified",
+      "multiple_boundary_pair_candidates"
+    ]
+  },
+  {
+    "image_id": "im_16_arch",
+    "variant": "baseline",
+    "status": "candidate_geometry_requires_review",
+    "aponeuroses": [
+      [
+        99.2578125,
+        80.60519791465168,
+        565.8984375,
+        128.84506749914686
+      ],
+      [
+        99.2578125,
+        174.41711756951656,
+        553.0078125,
+        237.59359976476264
+      ]
+    ],
+    "fascicles": [
+      [
+        350.625,
+        187.05336426914153,
+        498.8671875,
+        162.5429234338747
+      ],
+      [
+        358.359375,
+        194.79350348027842,
+        474.375,
+        178.0232018561485
+      ],
+      [
+        291.328125,
+        157.38283062645013,
+        381.5625,
+        147.06264501160092
+      ],
+      [
+        269.4140625,
+        185.76334106728538,
+        341.6015625,
+        170.2830626450116
+      ],
+      [
+        184.3359375,
+        168.99303944315545,
+        253.9453125,
+        149.64269141531324
+      ],
+      [
+        421.5234375,
+        174.15313225058006,
+        471.796875,
+        170.2830626450116
+      ],
+      [
+        371.25,
+        159.96287703016242,
+        418.9453125,
+        156.09280742459396
+      ]
+    ],
+    "pa_image_deg": 16.15169490188202,
+    "fl_px": 412.09179056884324,
+    "mt_px": 101.46943618137567,
+    "warnings": [
+      "uncalibrated_image_coordinates",
+      "heuristic_line_selection_requires_review"
+    ],
+    "valid_pair_candidates": 1,
+    "accepted_fascicles": 7,
+    "extrapolated_outside_image": 2,
+    "rejected_extrapolations": 0,
+    "mt_column_inner_px": 94.33333333333333
+  },
+  {
+    "image_id": "im_16_arch",
+    "variant": "A",
+    "pa_image_deg": 18.331885597279257,
+    "fl_px": 331.1296223368726,
+    "mt_px": 93.84357092931138,
+    "accepted_fascicles": 7,
+    "extrapolated_outside_image": 2,
+    "rejected_extrapolations": 0,
+    "status": "candidate_geometry_requires_review",
+    "aponeuroses": [
+      [
+        99.2578125,
+        83.76897762870975,
+        565.8984375,
+        132.69751939742522
+      ],
+      [
+        99.2578125,
+        170.5891409250765,
+        553.0078125,
+        233.14198740008285
+      ]
+    ],
+    "fascicles": [
+      [
+        184.3359375,
+        168.99303944315545,
+        253.9453125,
+        149.64269141531324
+      ],
+      [
+        291.328125,
+        157.38283062645013,
+        381.5625,
+        147.06264501160092
+      ],
+      [
+        350.625,
+        187.05336426914153,
+        498.8671875,
+        162.5429234338747
+      ]
+    ],
+    "mt_column_inner_px": 94.30812423747788,
+    "mt_column_samples_px": [
+      90.56414376692231,
+      94.30812423747788,
+      98.05210470803343
+    ],
+    "valid_pair_candidates": 1,
+    "pair_score": 2.0472055395838913,
+    "pair_score_margin": null,
+    "pair_evidence": {
+      "span_fraction": 0.6875,
+      "coherent_fascicles": 7,
+      "intervening_band_fraction": 0.0,
+      "fascicle_density": 0.06570301656372454
+    },
+    "algorithm": "A_robust_inner_v1",
+    "warnings": [
+      "automatic_anatomy_not_expert_verified"
+    ]
+  },
+  {
+    "image_id": "im_16_arch",
+    "variant": "B",
+    "pa_image_deg": 19.281266704307207,
+    "fl_px": 356.1990899398222,
+    "mt_px": 92.80004074909827,
+    "accepted_fascicles": 6,
+    "extrapolated_outside_image": 3,
+    "rejected_extrapolations": 0,
+    "status": "candidate_geometry_requires_review",
+    "aponeuroses": [
+      [
+        99.2578125,
+        87.55402535431809,
+        429.2578125,
+        113.55029216983621
+      ],
+      [
+        99.2578125,
+        168.64598372355252,
+        563.3203125,
+        238.29312110306768
+      ]
+    ],
+    "fascicles": [
+      [
+        269.4140625,
+        185.76334106728538,
+        341.6015625,
+        170.2830626450116
+      ],
+      [
+        350.625,
+        187.05336426914153,
+        498.8671875,
+        162.5429234338747
+      ]
+    ],
+    "mt_column_inner_px": 92.85725158530299,
+    "mt_column_samples_px": [
+      86.97460497726871,
+      92.85725158530298,
+      98.73989819333725
+    ],
+    "valid_pair_candidates": 1,
+    "pair_score": 2.07854467836754,
+    "pair_score_margin": null,
+    "pair_evidence": {
+      "span_fraction": 0.5,
+      "coherent_fascicles": 6,
+      "intervening_band_fraction": 0.0,
+      "fascicle_density": 0.06862320960414868
+    },
+    "algorithm": "A_robust_inner_v1",
+    "warnings": [
+      "automatic_anatomy_not_expert_verified"
+    ]
+  },
+  {
+    "image_id": "im_17_arch",
+    "variant": "baseline",
+    "status": "candidate_geometry_requires_review",
+    "aponeuroses": [
+      [
+        95.390625,
+        84.43582417196414,
+        564.609375,
+        119.92281253317697
+      ],
+      [
+        94.1015625,
+        245.58974305424243,
+        551.71875,
+        292.7232746120439
+      ]
+    ],
+    "fascicles": [
+      [
+        371.25,
+        250.2645011600928,
+        453.75,
+        238.65429234338748
+      ],
+      [
+        180.46875,
+        211.56380510440835,
+        257.8125,
+        194.79350348027842
+      ]
+    ],
+    "pa_image_deg": 18.114558293041053,
+    "fl_px": 559.5976858425394,
+    "mt_px": 167.11553720658432,
+    "warnings": [
+      "uncalibrated_image_coordinates",
+      "heuristic_line_selection_requires_review"
+    ],
+    "valid_pair_candidates": 1,
+    "accepted_fascicles": 1,
+    "extrapolated_outside_image": 0,
+    "rejected_extrapolations": 1,
+    "mt_column_inner_px": 157.33333333333334
+  },
+  {
+    "image_id": "im_17_arch",
+    "variant": "A",
+    "pa_image_deg": 18.151831834182342,
+    "fl_px": 521.2046058974003,
+    "mt_px": 156.8195614009937,
+    "accepted_fascicles": 1,
+    "extrapolated_outside_image": 0,
+    "rejected_extrapolations": 1,
+    "status": "candidate_geometry_requires_review",
+    "aponeuroses": [
+      [
+        95.390625,
+        87.31825071677555,
+        564.609375,
+        124.86880523338831
+      ],
+      [
+        94.1015625,
+        239.07146559752627,
+        551.71875,
+        286.50587656778407
+      ]
+    ],
+    "fascicles": [
+      [
+        180.46875,
+        211.56380510440835,
+        257.8125,
+        194.79350348027842
+      ]
+    ],
+    "mt_column_inner_px": 157.27775645739197,
+    "mt_column_samples_px": [
+      154.58229469860692,
+      157.27775645739194,
+      159.97321821617703
+    ],
+    "valid_pair_candidates": 1,
+    "pair_score": 1.2611460136838233,
+    "pair_score_margin": null,
+    "pair_evidence": {
+      "span_fraction": 0.69140625,
+      "coherent_fascicles": 2,
+      "intervening_band_fraction": 0.0,
+      "fascicle_density": 0.014034566710855123
+    },
+    "algorithm": "A_robust_inner_v1",
+    "warnings": [
+      "automatic_anatomy_not_expert_verified"
+    ]
+  },
+  {
+    "image_id": "im_17_arch",
+    "variant": "B",
+    "pa_image_deg": 17.996228662210385,
+    "fl_px": 527.1098186876048,
+    "mt_px": 158.29748645091234,
+    "accepted_fascicles": 1,
+    "extrapolated_outside_image": 0,
+    "rejected_extrapolations": 1,
+    "status": "candidate_geometry_requires_review",
+    "aponeuroses": [
+      [
+        99.2578125,
+        87.4655705459427,
+        563.3203125,
+        124.98094040843048
+      ],
+      [
+        101.8359375,
+        241.8513513626879,
+        560.7421875,
+        288.1600492005483
+      ]
+    ],
+    "fascicles": [
+      [
+        180.46875,
+        211.56380510440835,
+        257.8125,
+        194.79350348027842
+      ]
+    ],
+    "mt_column_inner_px": 158.78244480443152,
+    "mt_column_samples_px": [
+      156.47990344985922,
+      158.7824448044315,
+      161.08498615900382
+    ],
+    "valid_pair_candidates": 1,
+    "pair_score": 1.2717279218716044,
+    "pair_score_margin": null,
+    "pair_evidence": {
+      "span_fraction": 0.6953125,
+      "coherent_fascicles": 2,
+      "intervening_band_fraction": 0.0,
+      "fascicle_density": 0.016003483360104317
+    },
+    "algorithm": "A_robust_inner_v1",
+    "warnings": [
+      "automatic_anatomy_not_expert_verified"
+    ]
+  },
+  {
+    "image_id": "im_18_arch",
+    "variant": "baseline",
+    "status": "candidate_geometry_requires_review",
+    "aponeuroses": [
+      [
+        250.65625,
+        83.31261242154342,
+        992.984375,
+        100.53686239819194
+      ],
+      [
+        233.78515625,
+        338.614600422549,
+        944.78125,
+        402.8268090787042
+      ]
+    ],
+    "fascicles": [
+      [
+        730.27734375,
+        224.50526315789475,
+        985.75390625,
+        166.56842105263158
+      ],
+      [
+        682.07421875,
+        272.7859649122807,
+        920.6796875,
+        231.74736842105264
+      ],
+      [
+        366.34375,
+        183.46666666666667,
+        525.4140625,
+        144.8421052631579
+      ],
+      [
+        544.6953125,
+        316.23859649122807,
+        686.89453125,
+        282.4421052631579
+      ],
+      [
+        554.3359375,
+        224.50526315789475,
+        691.71484375,
+        190.70877192982456
+      ],
+      [
+        472.390625,
+        224.50526315789475,
+        597.71875,
+        195.53684210526316
+      ],
+      [
+        710.99609375,
+        318.65263157894736,
+        836.32421875,
+        289.6842105263158
+      ],
+      [
+        260.296875,
+        200.36491228070176,
+        375.984375,
+        168.98245614035088
+      ],
+      [
+        686.89453125,
+        350.03508771929825,
+        802.58203125,
+        323.48070175438596
+      ],
+      [
+        612.1796875,
+        265.5438596491228,
+        715.81640625,
+        241.40350877192984
+      ]
+    ],
+    "pa_image_deg": 18.224081948925427,
+    "fl_px": 1042.5213965910107,
+    "mt_px": 280.6689438524232,
+    "warnings": [
+      "uncalibrated_image_coordinates",
+      "heuristic_line_selection_requires_review",
+      "multiple_boundary_pair_candidates"
+    ],
+    "valid_pair_candidates": 3,
+    "accepted_fascicles": 10,
+    "extrapolated_outside_image": 8,
+    "rejected_extrapolations": 0,
+    "mt_column_inner_px": 271.6666666666667
+  },
+  {
+    "image_id": "im_18_arch",
+    "variant": "A",
+    "pa_image_deg": 18.629947186782513,
+    "fl_px": 956.2106412890062,
+    "mt_px": 269.419836616209,
+    "accepted_fascicles": 10,
+    "extrapolated_outside_image": 7,
+    "rejected_extrapolations": 0,
+    "status": "candidate_geometry_requires_review",
+    "aponeuroses": [
+      [
+        250.65625,
+        90.51362285902603,
+        992.984375,
+        105.83551499130914
+      ],
+      [
+        233.78515625,
+        332.25927791229236,
+        944.78125,
+        399.0296246695204
+      ]
+    ],
+    "fascicles": [
+      [
+        366.34375,
+        183.46666666666667,
+        525.4140625,
+        144.8421052631579
+      ],
+      [
+        544.6953125,
+        316.23859649122807,
+        686.89453125,
+        282.4421052631579
+      ],
+      [
+        730.27734375,
+        224.50526315789475,
+        985.75390625,
+        166.56842105263158
+      ]
+    ],
+    "mt_column_inner_px": 268.7595369507545,
+    "mt_column_samples_px": [
+      256.04478655675723,
+      268.75953695075447,
+      281.4742873447518
+    ],
+    "valid_pair_candidates": 3,
+    "pair_score": 2.1809907467879786,
+    "pair_score_margin": 0.7097586742381097,
+    "pair_evidence": {
+      "span_fraction": 0.5625,
+      "coherent_fascicles": 10,
+      "intervening_band_fraction": 0.0,
+      "fascicle_density": 0.029622686696994662
+    },
+    "algorithm": "A_robust_inner_v1",
+    "warnings": [
+      "automatic_anatomy_not_expert_verified",
+      "multiple_boundary_pair_candidates"
+    ]
+  },
+  {
+    "image_id": "im_18_arch",
+    "variant": "B",
+    "pa_image_deg": 18.693702803208037,
+    "fl_px": 960.5161473594699,
+    "mt_px": 273.24059466190994,
+    "accepted_fascicles": 10,
+    "extrapolated_outside_image": 7,
+    "rejected_extrapolations": 0,
+    "status": "candidate_geometry_requires_review",
+    "aponeuroses": [
+      [
+        248.24609375,
+        89.07235890211571,
+        995.39453125,
+        105.42691099762352
+      ],
+      [
+        241.015625,
+        333.9938167991597,
+        985.75390625,
+        404.7690261747455
+      ]
+    ],
+    "fascicles": [
+      [
+        366.34375,
+        183.46666666666667,
+        525.4140625,
+        144.8421052631579
+      ],
+      [
+        544.6953125,
+        316.23859649122807,
+        686.89453125,
+        282.4421052631579
+      ],
+      [
+        730.27734375,
+        224.50526315789475,
+        985.75390625,
+        166.56842105263158
+      ]
+    ],
+    "mt_column_inner_px": 272.5808687539602,
+    "mt_column_samples_px": [
+      259.0947323030535,
+      272.5808687539602,
+      286.067005204867
+    ],
+    "valid_pair_candidates": 3,
+    "pair_score": 2.215748606947395,
+    "pair_score_margin": 0.7479455177385892,
+    "pair_evidence": {
+      "span_fraction": 0.59765625,
+      "coherent_fascicles": 10,
+      "intervening_band_fraction": 0.0,
+      "fascicle_density": 0.029523089236848828
+    },
+    "algorithm": "A_robust_inner_v1",
+    "warnings": [
+      "automatic_anatomy_not_expert_verified",
+      "multiple_boundary_pair_candidates"
+    ]
+  },
+  {
+    "image_id": "im_19_arch",
+    "variant": "baseline",
+    "status": "candidate_geometry_requires_review",
+    "aponeuroses": [
+      [
+        51.5625,
+        135.79802725199124,
+        623.4375,
+        147.3830350927337
+      ],
+      [
+        53.125,
+        371.85233579033905,
+        625.0,
+        397.39153341947025
+      ]
+    ],
+    "fascicles": [
+      [
+        164.0625,
+        329.6875,
+        265.625,
+        304.6875
+      ],
+      [
+        203.125,
+        335.9375,
+        273.4375,
+        320.3125
+      ],
+      [
+        240.625,
+        259.375,
+        300.0,
+        245.3125
+      ],
+      [
+        79.6875,
+        329.6875,
+        135.9375,
+        315.625
+      ]
+    ],
+    "pa_image_deg": 16.133647475009717,
+    "fl_px": 913.6944996812381,
+    "mt_px": 243.0030237613997,
+    "warnings": [
+      "uncalibrated_image_coordinates",
+      "heuristic_line_selection_requires_review",
+      "multiple_boundary_pair_candidates"
+    ],
+    "valid_pair_candidates": 3,
+    "accepted_fascicles": 4,
+    "extrapolated_outside_image": 4,
+    "rejected_extrapolations": 0,
+    "mt_column_inner_px": 224.33333333333334
+  },
+  {
+    "image_id": "im_19_arch",
+    "variant": "A",
+    "pa_image_deg": 15.886090882801241,
+    "fl_px": 831.9867902966874,
+    "mt_px": 224.64326358728968,
+    "accepted_fascicles": 4,
+    "extrapolated_outside_image": 4,
+    "rejected_extrapolations": 0,
+    "status": "candidate_geometry_requires_review",
+    "aponeuroses": [
+      [
+        51.5625,
+        142.31157114954087,
+        623.4375,
+        160.91030207342425
+      ],
+      [
+        53.125,
+        364.8911330121363,
+        625.0,
+        387.95497742012117
+      ]
+    ],
+    "fascicles": [
+      [
+        164.0625,
+        329.6875,
+        265.625,
+        304.6875
+      ],
+      [
+        240.625,
+        259.375,
+        300.0,
+        245.3125
+      ]
+    ],
+    "mt_column_inner_px": 224.75520251812722,
+    "mt_column_samples_px": [
+      223.6419740880063,
+      224.75520251812722,
+      225.8684309482482
+    ],
+    "valid_pair_candidates": 3,
+    "pair_score": 1.3796976233384315,
+    "pair_score_margin": 0.37604603428016437,
+    "pair_evidence": {
+      "span_fraction": 0.712890625,
+      "coherent_fascicles": 4,
+      "intervening_band_fraction": 0.0,
+      "fascicle_density": 0.01394947841422088
+    },
+    "algorithm": "A_robust_inner_v1",
+    "warnings": [
+      "automatic_anatomy_not_expert_verified",
+      "multiple_boundary_pair_candidates"
+    ]
+  },
+  {
+    "image_id": "im_19_arch",
+    "variant": "B",
+    "pa_image_deg": 16.073912174653834,
+    "fl_px": 838.9770001639841,
+    "mt_px": 226.52775417009386,
+    "accepted_fascicles": 4,
+    "extrapolated_outside_image": 4,
+    "rejected_extrapolations": 0,
+    "status": "candidate_geometry_requires_review",
+    "aponeuroses": [
+      [
+        54.6875,
+        142.66060487963867,
+        623.4375,
+        159.24109721175392
+      ],
+      [
+        54.6875,
+        365.148451328191,
+        626.5625,
+        390.0902633403368
+      ]
+    ],
+    "fascicles": [
+      [
+        164.0625,
+        329.6875,
+        265.625,
+        304.6875
+      ],
+      [
+        240.625,
+        259.375,
+        300.0,
+        245.3125
+      ]
+    ],
+    "mt_column_inner_px": 226.60035926121202,
+    "mt_column_samples_px": [
+      224.5441028548822,
+      226.60035926121202,
+      228.65661566754181
+    ],
+    "valid_pair_candidates": 3,
+    "pair_score": 1.3800638757421122,
+    "pair_score_margin": 0.4120208614963483,
+    "pair_evidence": {
+      "span_fraction": 0.7109375,
+      "coherent_fascicles": 4,
+      "intervening_band_fraction": 0.0,
+      "fascicle_density": 0.014315717624563101
+    },
+    "algorithm": "A_robust_inner_v1",
+    "warnings": [
+      "automatic_anatomy_not_expert_verified",
+      "multiple_boundary_pair_candidates"
+    ]
+  },
+  {
+    "image_id": "im_20_arch",
+    "variant": "baseline",
+    "status": "candidate_geometry_requires_review",
+    "aponeuroses": [
+      [
+        99.2578125,
+        80.69506029117008,
+        556.875,
+        148.3384597318866
+      ],
+      [
+        104.4140625,
+        255.60794369882151,
+        386.71875,
+        299.17053180560924
+      ]
+    ],
+    "fascicles": [
+      [
+        241.0546875,
+        227.04408352668213,
+        355.78125,
+        203.82366589327145
+      ],
+      [
+        144.375,
+        134.16241299303945,
+        239.765625,
+        117.39211136890951
+      ],
+      [
+        251.3671875,
+        254.13457076566127,
+        339.0234375,
+        242.5243619489559
+      ],
+      [
+        188.203125,
+        223.1740139211137,
+        264.2578125,
+        202.5336426914153
+      ],
+      [
+        458.90625,
+        230.9141531322506,
+        533.671875,
+        212.8538283062645
+      ],
+      [
+        183.046875,
+        196.08352668213456,
+        257.8125,
+        184.47331786542924
+      ],
+      [
+        131.484375,
+        166.41299303944317,
+        199.8046875,
+        153.51276102088167
+      ],
+      [
+        121.171875,
+        207.6937354988399,
+        186.9140625,
+        192.21345707656613
+      ],
+      [
+        282.3046875,
+        228.33410672853827,
+        346.7578125,
+        224.46403712296984
+      ],
+      [
+        424.1015625,
+        256.7146171693735,
+        476.953125,
+        242.5243619489559
+      ],
+      [
+        471.796875,
+        308.3155452436195,
+        523.359375,
+        300.5754060324826
+      ]
+    ],
+    "pa_image_deg": 19.83948738865253,
+    "fl_px": 514.4800119624238,
+    "mt_px": 173.18902932976022,
+    "warnings": [
+      "uncalibrated_image_coordinates",
+      "heuristic_line_selection_requires_review",
+      "multiple_boundary_pair_candidates"
+    ],
+    "valid_pair_candidates": 2,
+    "accepted_fascicles": 10,
+    "extrapolated_outside_image": 8,
+    "rejected_extrapolations": 1,
+    "mt_column_inner_px": 164.66666666666666
+  },
+  {
+    "image_id": "im_20_arch",
+    "variant": "A",
+    "pa_image_deg": 20.34050279175376,
+    "fl_px": 468.9633646493705,
+    "mt_px": 162.4510349529075,
+    "accepted_fascicles": 8,
+    "extrapolated_outside_image": 5,
+    "rejected_extrapolations": 0,
+    "status": "candidate_geometry_requires_review",
+    "aponeuroses": [
+      [
+        99.2578125,
+        84.84436679155303,
+        556.875,
+        153.56268075586786
+      ],
+      [
+        104.4140625,
+        250.88984975051383,
+        386.71875,
+        291.27681235617786
+      ]
+    ],
+    "fascicles": [
+      [
+        144.375,
+        134.16241299303945,
+        239.765625,
+        117.39211136890951
+      ],
+      [
+        188.203125,
+        223.1740139211137,
+        264.2578125,
+        202.5336426914153
+      ],
+      [
+        241.0546875,
+        227.04408352668213,
+        355.78125,
+        203.82366589327145
+      ]
+    ],
+    "mt_column_inner_px": 164.26846106475134,
+    "mt_column_samples_px": [
+      164.7698265810712,
+      164.2684610647513,
+      163.76709554843146
+    ],
+    "valid_pair_candidates": 2,
+    "pair_score": 2.21493678969007,
+    "pair_score_margin": 1.70204616469007,
+    "pair_evidence": {
+      "span_fraction": 0.427734375,
+      "coherent_fascicles": 8,
+      "intervening_band_fraction": 0.0,
+      "fascicle_density": 0.07180060367251749
+    },
+    "algorithm": "A_robust_inner_v1",
+    "warnings": [
+      "automatic_anatomy_not_expert_verified",
+      "multiple_boundary_pair_candidates"
+    ]
+  },
+  {
+    "image_id": "im_20_arch",
+    "variant": "B",
+    "status": "missing_aponeurosis_pair",
+    "aponeuroses": [],
+    "fascicles": [],
+    "pa_image_deg": null,
+    "fl_px": null,
+    "mt_px": null,
+    "warnings": [
+      "uncalibrated_image_coordinates",
+      "heuristic_line_selection_requires_review"
+    ],
+    "valid_pair_candidates": 0,
+    "mt_column_inner_px": null,
+    "algorithm": "A_robust_inner_v1"
+  },
+  {
+    "image_id": "im_21_arch",
+    "variant": "baseline",
+    "status": "candidate_geometry_requires_review",
+    "aponeuroses": [
+      [
+        99.2578125,
+        57.07950552989567,
+        568.4765625,
+        64.4772746743755
+      ],
+      [
+        96.6796875,
+        170.9460460942955,
+        562.03125,
+        226.22281124798167
+      ]
+    ],
+    "fascicles": [
+      [
+        210.1171875,
+        119.97215777262181,
+        317.109375,
+        99.33178654292344
+      ],
+      [
+        210.1171875,
+        131.58236658932714,
+        313.2421875,
+        114.81206496519721
+      ],
+      [
+        241.0546875,
+        170.2830626450116,
+        306.796875,
+        161.25290023201856
+      ],
+      [
+        367.3828125,
+        176.73317865429235,
+        418.9453125,
+        171.57308584686774
+      ],
+      [
+        497.578125,
+        184.47331786542924,
+        547.8515625,
+        176.73317865429235
+      ]
+    ],
+    "pa_image_deg": 16.01078147075856,
+    "fl_px": 603.4386611403826,
+    "mt_px": 138.72041635025545,
+    "warnings": [
+      "uncalibrated_image_coordinates",
+      "heuristic_line_selection_requires_review"
+    ],
+    "valid_pair_candidates": 1,
+    "accepted_fascicles": 3,
+    "extrapolated_outside_image": 1,
+    "rejected_extrapolations": 2,
+    "mt_column_inner_px": 128.0
+  },
+  {
+    "image_id": "im_21_arch",
+    "variant": "A",
+    "pa_image_deg": 17.282601236347862,
+    "fl_px": 477.8968276036517,
+    "mt_px": 129.52120600739545,
+    "accepted_fascicles": 3,
+    "extrapolated_outside_image": 1,
+    "rejected_extrapolations": 2,
+    "status": "candidate_geometry_requires_review",
+    "aponeuroses": [
+      [
+        99.2578125,
+        60.062783212563296,
+        568.4765625,
+        69.3265251636252
+      ],
+      [
+        96.6796875,
+        167.54503155929862,
+        562.03125,
+        219.4427142815556
+      ]
+    ],
+    "fascicles": [
+      [
+        210.1171875,
+        119.97215777262181,
+        317.109375,
+        99.33178654292344
+      ]
+    ],
+    "mt_column_inner_px": 129.00660422761257,
+    "mt_column_samples_px": [
+      118.3881871811414,
+      129.00660422761257,
+      139.6250212740837
+    ],
+    "valid_pair_candidates": 1,
+    "pair_score": 1.664331551183581,
+    "pair_score_margin": null,
+    "pair_evidence": {
+      "span_fraction": 0.701171875,
+      "coherent_fascicles": 5,
+      "intervening_band_fraction": 0.0,
+      "fascicle_density": 0.04181242834123416
+    },
+    "algorithm": "A_robust_inner_v1",
+    "warnings": [
+      "automatic_anatomy_not_expert_verified"
+    ]
+  },
+  {
+    "image_id": "im_21_arch",
+    "variant": "B",
+    "pa_image_deg": 17.59924280529497,
+    "fl_px": 471.77863691999033,
+    "mt_px": 130.21707610334798,
+    "accepted_fascicles": 3,
+    "extrapolated_outside_image": 1,
+    "rejected_extrapolations": 2,
+    "status": "candidate_geometry_requires_review",
+    "aponeuroses": [
+      [
+        101.8359375,
+        59.79574809546418,
+        562.03125,
+        70.26174991782132
+      ],
+      [
+        101.8359375,
+        167.93920323458315,
+        558.1640625,
+        221.38539516456154
+      ]
+    ],
+    "fascicles": [
+      [
+        210.1171875,
+        119.97215777262181,
+        317.109375,
+        99.33178654292344
+      ]
+    ],
+    "mt_column_inner_px": 129.67752499050252,
+    "mt_column_samples_px": [
+      118.91049006481073,
+      129.67752499050252,
+      140.44455991619432
+    ],
+    "valid_pair_candidates": 1,
+    "pair_score": 1.6578521797881407,
+    "pair_score_margin": null,
+    "pair_evidence": {
+      "span_fraction": 0.69140625,
+      "coherent_fascicles": 5,
+      "intervening_band_fraction": 0.0,
+      "fascicle_density": 0.04088289724089575
+    },
+    "algorithm": "A_robust_inner_v1",
+    "warnings": [
+      "automatic_anatomy_not_expert_verified"
+    ]
+  },
+  {
+    "image_id": "im_22_arch",
+    "variant": "baseline",
+    "status": "candidate_geometry_requires_review",
+    "aponeuroses": [
+      [
+        110.9375,
+        108.07361927821965,
+        568.75,
+        112.9669844632768
+      ],
+      [
+        109.375,
+        433.24796986848304,
+        565.625,
+        502.116625508906
+      ]
+    ],
+    "fascicles": [
+      [
+        242.1875,
+        251.5625,
+        467.1875,
+        190.625
+      ],
+      [
+        267.1875,
+        232.8125,
+        446.875,
+        184.375
+      ],
+      [
+        301.5625,
+        184.375,
+        425.0,
+        151.5625
+      ],
+      [
+        131.25,
+        171.875,
+        254.6875,
+        140.625
+      ],
+      [
+        437.5,
+        275.0,
+        548.4375,
+        245.3125
+      ],
+      [
+        137.5,
+        217.1875,
+        232.8125,
+        190.625
+      ],
+      [
+        428.125,
+        226.5625,
+        512.5,
+        204.6875
+      ]
+    ],
+    "pa_image_deg": 23.617704538169953,
+    "fl_px": 1012.7763735279652,
+    "mt_px": 360.7620418407251,
+    "warnings": [
+      "uncalibrated_image_coordinates",
+      "heuristic_line_selection_requires_review",
+      "multiple_boundary_pair_candidates"
+    ],
+    "valid_pair_candidates": 3,
+    "accepted_fascicles": 6,
+    "extrapolated_outside_image": 6,
+    "rejected_extrapolations": 1,
+    "mt_column_inner_px": 344.6666666666667
+  },
+  {
+    "image_id": "im_22_arch",
+    "variant": "A",
+    "pa_image_deg": 14.579283130049852,
+    "fl_px": 694.7420072429308,
+    "mt_px": 178.68522297021974,
+    "accepted_fascicles": 7,
+    "extrapolated_outside_image": 5,
+    "rejected_extrapolations": 0,
+    "status": "candidate_geometry_requires_review",
+    "aponeuroses": [
+      [
+        110.9375,
+        113.10061322675492,
+        568.75,
+        116.55404372356418
+      ],
+      [
+        112.5,
+        294.31503587254895,
+        571.875,
+        292.69916792567153
+      ]
+    ],
+    "fascicles": [
+      [
+        131.25,
+        171.875,
+        254.6875,
+        140.625
+      ],
+      [
+        242.1875,
+        251.5625,
+        467.1875,
+        190.625
+      ],
+      [
+        437.5,
+        275.0,
+        548.4375,
+        245.3125
+      ]
+    ],
+    "mt_column_inner_px": 178.6793763473261,
+    "mt_column_samples_px": [
+      179.9410062704563,
+      178.67937634732613,
+      177.41774642419588
+    ],
+    "valid_pair_candidates": 3,
+    "pair_score": 2.2947224648897215,
+    "pair_score_margin": 1.0218370985340643,
+    "pair_evidence": {
+      "span_fraction": 0.5703125,
+      "coherent_fascicles": 7,
+      "intervening_band_fraction": 0.0,
+      "fascicle_density": 0.056102491222430446
+    },
+    "algorithm": "A_robust_inner_v1",
+    "warnings": [
+      "automatic_anatomy_not_expert_verified",
+      "multiple_boundary_pair_candidates"
+    ]
+  },
+  {
+    "image_id": "im_22_arch",
+    "variant": "B",
+    "pa_image_deg": 14.56899278101402,
+    "fl_px": 706.7084571409267,
+    "mt_px": 180.50882279970264,
+    "accepted_fascicles": 7,
+    "extrapolated_outside_image": 5,
+    "rejected_extrapolations": 0,
+    "status": "candidate_geometry_requires_review",
+    "aponeuroses": [
+      [
+        112.5,
+        114.02796389029159,
+        567.1875,
+        115.97596995610218
+      ],
+      [
+        112.5,
+        296.34721822842,
+        568.75,
+        294.6603987986862
+      ]
+    ],
+    "fascicles": [
+      [
+        131.25,
+        171.875,
+        254.6875,
+        140.625
+      ],
+      [
+        242.1875,
+        251.5625,
+        467.1875,
+        190.625
+      ],
+      [
+        437.5,
+        275.0,
+        548.4375,
+        245.3125
+      ]
+    ],
+    "mt_column_inner_px": 180.50472997979068,
+    "mt_column_samples_px": [
+      181.41199215895955,
+      180.5047299797907,
+      179.5974678006218
+    ],
+    "valid_pair_candidates": 3,
+    "pair_score": 2.306648466690611,
+    "pair_score_margin": 1.0407156550126866,
+    "pair_evidence": {
+      "span_fraction": 0.568359375,
+      "coherent_fascicles": 7,
+      "intervening_band_fraction": 0.0,
+      "fascicle_density": 0.05957227292265282
+    },
+    "algorithm": "A_robust_inner_v1",
+    "warnings": [
+      "automatic_anatomy_not_expert_verified",
+      "multiple_boundary_pair_candidates"
+    ]
+  },
+  {
+    "image_id": "im_23_arch",
+    "variant": "baseline",
+    "status": "candidate_geometry_requires_review",
+    "aponeuroses": [
+      [
+        96.6796875,
+        74.93586534071979,
+        560.7421875,
+        98.6190507656338
+      ],
+      [
+        91.5234375,
+        177.0306940853836,
+        560.7421875,
+        241.93373319920335
+      ]
+    ],
+    "fascicles": [
+      [
+        328.7109375,
+        116.10208816705337,
+        425.390625,
+        100.62180974477958
+      ],
+      [
+        444.7265625,
+        221.88399071925755,
+        536.25,
+        207.6937354988399
+      ],
+      [
+        438.28125,
+        190.92343387470999,
+        529.8046875,
+        183.1832946635731
+      ],
+      [
+        439.5703125,
+        144.48259860788863,
+        524.6484375,
+        129.00232018561485
+      ],
+      [
+        198.515625,
+        127.7122969837587,
+        259.1015625,
+        107.07192575406033
+      ],
+      [
+        492.421875,
+        180.60324825986078,
+        553.0078125,
+        168.99303944315545
+      ],
+      [
+        141.796875,
+        149.64269141531324,
+        201.09375,
+        134.16241299303945
+      ],
+      [
+        416.3671875,
+        122.5522041763341,
+        469.21875,
+        113.52204176334106
+      ],
+      [
+        504.0234375,
+        162.5429234338747,
+        554.296875,
+        150.93271461716938
+      ]
+    ],
+    "pa_image_deg": 18.723459017964334,
+    "fl_px": 458.7362522893311,
+    "mt_px": 123.36221017121879,
+    "warnings": [
+      "uncalibrated_image_coordinates",
+      "heuristic_line_selection_requires_review",
+      "multiple_boundary_pair_candidates"
+    ],
+    "valid_pair_candidates": 3,
+    "accepted_fascicles": 7,
+    "extrapolated_outside_image": 3,
+    "rejected_extrapolations": 2,
+    "mt_column_inner_px": 115.66666666666667
+  },
+  {
+    "image_id": "im_23_arch",
+    "variant": "A",
+    "pa_image_deg": 22.06659229827434,
+    "fl_px": 331.4372753255457,
+    "mt_px": 114.91334140014632,
+    "accepted_fascicles": 7,
+    "extrapolated_outside_image": 2,
+    "rejected_extrapolations": 2,
+    "status": "candidate_geometry_requires_review",
+    "aponeuroses": [
+      [
+        96.6796875,
+        77.19889315733407,
+        560.7421875,
+        104.89827376912564
+      ],
+      [
+        91.5234375,
+        171.97398167752246,
+        560.7421875,
+        238.85118804136002
+      ]
+    ],
+    "fascicles": [
+      [
+        198.515625,
+        127.7122969837587,
+        259.1015625,
+        107.07192575406033
+      ],
+      [
+        328.7109375,
+        116.10208816705337,
+        425.390625,
+        100.62180974477958
+      ]
+    ],
+    "mt_column_inner_px": 114.73145857403468,
+    "mt_column_samples_px": [
+      105.12073072493482,
+      114.73145857403469,
+      124.34218642313452
+    ],
+    "valid_pair_candidates": 3,
+    "pair_score": 2.1518541260819233,
+    "pair_score_margin": 1.0269164229545678,
+    "pair_evidence": {
+      "span_fraction": 0.703125,
+      "coherent_fascicles": 9,
+      "intervening_band_fraction": 0.0,
+      "fascicle_density": 0.0735110610694712
+    },
+    "algorithm": "A_robust_inner_v1",
+    "warnings": [
+      "automatic_anatomy_not_expert_verified",
+      "multiple_boundary_pair_candidates"
+    ]
+  },
+  {
+    "image_id": "im_23_arch",
+    "variant": "B",
+    "pa_image_deg": 21.85534262271662,
+    "fl_px": 339.7114455443535,
+    "mt_px": 117.65517575785647,
+    "accepted_fascicles": 7,
+    "extrapolated_outside_image": 2,
+    "rejected_extrapolations": 2,
+    "status": "candidate_geometry_requires_review",
+    "aponeuroses": [
+      [
+        99.2578125,
+        78.27893553373143,
+        559.453125,
+        104.15692941846787
+      ],
+      [
+        123.75,
+        179.12337673692002,
+        559.453125,
+        239.58542084838933
+      ]
+    ],
+    "fascicles": [
+      [
+        198.515625,
+        127.7122969837587,
+        259.1015625,
+        107.07192575406033
+      ],
+      [
+        328.7109375,
+        116.10208816705337,
+        425.390625,
+        100.62180974477958
+      ]
+    ],
+    "mt_column_inner_px": 117.4478362271853,
+    "mt_column_samples_px": [
+      108.45750862581723,
+      117.44783622718529,
+      126.43816382855337
+    ],
+    "valid_pair_candidates": 3,
+    "pair_score": 2.137008354302192,
+    "pair_score_margin": 1.0486748845419296,
+    "pair_evidence": {
+      "span_fraction": 0.66015625,
+      "coherent_fascicles": 9,
+      "intervening_band_fraction": 0.0,
+      "fascicle_density": 0.06663421139399929
+    },
+    "algorithm": "A_robust_inner_v1",
+    "warnings": [
+      "automatic_anatomy_not_expert_verified",
+      "multiple_boundary_pair_candidates"
+    ]
+  },
+  {
+    "image_id": "im_24_arch",
+    "variant": "baseline",
+    "status": "candidate_geometry_requires_review",
+    "aponeuroses": [
+      [
+        95.390625,
+        73.33167256259149,
+        564.609375,
+        96.29881018384538
+      ],
+      [
+        94.1015625,
+        177.62004651812651,
+        556.875,
+        244.51966005834882
+      ]
+    ],
+    "fascicles": [
+      [
+        332.578125,
+        163.83294663573085,
+        484.6875,
+        139.32250580046403
+      ],
+      [
+        204.9609375,
+        159.96287703016242,
+        287.4609375,
+        148.35266821345706
+      ],
+      [
+        270.703125,
+        116.10208816705337,
+        340.3125,
+        101.91183294663573
+      ],
+      [
+        344.1796875,
+        114.81206496519721,
+        409.921875,
+        105.78190255220417
+      ],
+      [
+        346.7578125,
+        126.42227378190255,
+        411.2109375,
+        114.81206496519721
+      ],
+      [
+        501.4453125,
+        190.92343387470999,
+        559.453125,
+        174.15313225058006
+      ],
+      [
+        199.8046875,
+        105.78190255220417,
+        255.234375,
+        96.75174013921114
+      ],
+      [
+        421.5234375,
+        153.51276102088167,
+        473.0859375,
+        141.90255220417635
+      ]
+    ],
+    "pa_image_deg": 17.957977790409416,
+    "fl_px": 446.8118709814589,
+    "mt_px": 126.95411786308708,
+    "warnings": [
+      "uncalibrated_image_coordinates",
+      "heuristic_line_selection_requires_review",
+      "multiple_boundary_pair_candidates"
+    ],
+    "valid_pair_candidates": 3,
+    "accepted_fascicles": 8,
+    "extrapolated_outside_image": 4,
+    "rejected_extrapolations": 0,
+    "mt_column_inner_px": 116.66666666666667
+  },
+  {
+    "image_id": "im_24_arch",
+    "variant": "A",
+    "pa_image_deg": 18.256373715300935,
+    "fl_px": 428.20428606938754,
+    "mt_px": 115.62959125407193,
+    "accepted_fascicles": 8,
+    "extrapolated_outside_image": 2,
+    "rejected_extrapolations": 0,
+    "status": "candidate_geometry_requires_review",
+    "aponeuroses": [
+      [
+        95.390625,
+        76.66383896598464,
+        564.609375,
+        106.41647506029437
+      ],
+      [
+        94.1015625,
+        171.2225139684466,
+        556.875,
+        241.9886910968388
+      ]
+    ],
+    "fascicles": [
+      [
+        204.9609375,
+        159.96287703016242,
+        287.4609375,
+        148.35266821345706
+      ],
+      [
+        270.703125,
+        116.10208816705337,
+        340.3125,
+        101.91183294663573
+      ],
+      [
+        332.578125,
+        163.83294663573085,
+        484.6875,
+        139.32250580046403
+      ]
+    ],
+    "mt_column_inner_px": 115.40921968852383,
+    "mt_column_samples_px": [
+      105.08250748076921,
+      115.40921968852382,
+      125.73593189627846
+    ],
+    "valid_pair_candidates": 3,
+    "pair_score": 2.046103082393001,
+    "pair_score_margin": 0.7366701625410024,
+    "pair_evidence": {
+      "span_fraction": 0.69921875,
+      "coherent_fascicles": 8,
+      "intervening_band_fraction": 0.0,
+      "fascicle_density": 0.06355424684993018
+    },
+    "algorithm": "A_robust_inner_v1",
+    "warnings": [
+      "automatic_anatomy_not_expert_verified",
+      "multiple_boundary_pair_candidates"
+    ]
+  },
+  {
+    "image_id": "im_24_arch",
+    "variant": "B",
+    "pa_image_deg": 19.74890439411168,
+    "fl_px": 451.12432871793743,
+    "mt_px": 117.448257572756,
+    "accepted_fascicles": 8,
+    "extrapolated_outside_image": 3,
+    "rejected_extrapolations": 0,
+    "status": "candidate_geometry_requires_review",
+    "aponeuroses": [
+      [
+        99.2578125,
+        79.17048781007529,
+        559.453125,
+        103.44461337281072
+      ],
+      [
+        119.8828125,
+        175.64191038737493,
+        555.5859375,
+        241.94426260559743
+      ]
+    ],
+    "fascicles": [
+      [
+        204.9609375,
+        159.96287703016242,
+        287.4609375,
+        148.35266821345706
+      ],
+      [
+        332.578125,
+        163.83294663573085,
+        484.6875,
+        139.32250580046403
+      ],
+      [
+        501.4453125,
+        190.92343387470999,
+        559.453125,
+        174.15313225058006
+      ]
+    ],
+    "mt_column_inner_px": 117.04357003345275,
+    "mt_column_samples_px": [
+      106.21353830957261,
+      117.04357003345275,
+      127.8736017573329
+    ],
+    "valid_pair_candidates": 3,
+    "pair_score": 2.0722265733603975,
+    "pair_score_margin": 0.7519761710541151,
+    "pair_evidence": {
+      "span_fraction": 0.66015625,
+      "coherent_fascicles": 8,
+      "intervening_band_fraction": 0.0,
+      "fascicle_density": 0.0681248962930621
+    },
+    "algorithm": "A_robust_inner_v1",
+    "warnings": [
+      "automatic_anatomy_not_expert_verified",
+      "multiple_boundary_pair_candidates"
+    ]
+  },
+  {
+    "image_id": "im_25_arch",
+    "variant": "baseline",
+    "status": "candidate_geometry_requires_review",
+    "aponeuroses": [
+      [
+        109.375,
+        121.29078566573594,
+        568.75,
+        135.6956301371609
+      ],
+      [
+        109.375,
+        300.64586215842263,
+        567.1875,
+        325.43832151504677
+      ]
+    ],
+    "fascicles": [
+      [
+        371.875,
+        240.625,
+        568.75,
+        176.5625
+      ],
+      [
+        126.5625,
+        225.0,
+        282.8125,
+        185.9375
+      ],
+      [
+        160.9375,
+        281.25,
+        312.5,
+        243.75
+      ],
+      [
+        329.6875,
+        198.4375,
+        473.4375,
+        156.25
+      ],
+      [
+        434.375,
+        234.375,
+        551.5625,
+        198.4375
+      ],
+      [
+        126.5625,
+        215.625,
+        242.1875,
+        181.25
+      ],
+      [
+        282.8125,
+        290.625,
+        385.9375,
+        260.9375
+      ],
+      [
+        489.0625,
+        246.875,
+        564.0625,
+        226.5625
+      ],
+      [
+        231.25,
+        170.3125,
+        293.75,
+        150.0
+      ],
+      [
+        387.5,
+        207.8125,
+        446.875,
+        192.1875
+      ]
+    ],
+    "pa_image_deg": 19.30768016649992,
+    "fl_px": 580.4200475417663,
+    "mt_px": 184.5304723443457,
+    "warnings": [
+      "uncalibrated_image_coordinates",
+      "heuristic_line_selection_requires_review",
+      "multiple_boundary_pair_candidates"
+    ],
+    "valid_pair_candidates": 3,
+    "accepted_fascicles": 10,
+    "extrapolated_outside_image": 4,
+    "rejected_extrapolations": 0,
+    "mt_column_inner_px": 175.0
+  },
+  {
+    "image_id": "im_25_arch",
+    "variant": "A",
+    "pa_image_deg": 19.231896084493616,
+    "fl_px": 550.0155292163064,
+    "mt_px": 176.12520984232765,
+    "accepted_fascicles": 10,
+    "extrapolated_outside_image": 4,
+    "rejected_extrapolations": 0,
+    "status": "candidate_geometry_requires_review",
+    "aponeuroses": [
+      [
+        109.375,
+        123.60502055701711,
+        568.75,
+        140.11243018779774
+      ],
+      [
+        109.375,
+        295.6718440496316,
+        567.1875,
+        320.40973073095245
+      ]
+    ],
+    "fascicles": [
+      [
+        126.5625,
+        225.0,
+        282.8125,
+        185.9375
+      ],
+      [
+        329.6875,
+        198.4375,
+        473.4375,
+        156.25
+      ],
+      [
+        371.875,
+        240.625,
+        568.75,
+        176.5625
+      ]
+    ],
+    "mt_column_inner_px": 176.2101358437873,
+    "mt_column_samples_px": [
+      174.1384796682009,
+      176.21013584378733,
+      178.2817920193737
+    ],
+    "valid_pair_candidates": 3,
+    "pair_score": 2.376313663783565,
+    "pair_score_margin": 1.5763515249438493,
+    "pair_evidence": {
+      "span_fraction": 0.572265625,
+      "coherent_fascicles": 10,
+      "intervening_band_fraction": 0.0,
+      "fascicle_density": 0.07601200969589134
+    },
+    "algorithm": "A_robust_inner_v1",
+    "warnings": [
+      "automatic_anatomy_not_expert_verified",
+      "multiple_boundary_pair_candidates"
+    ]
+  },
+  {
+    "image_id": "im_25_arch",
+    "variant": "B",
+    "pa_image_deg": 19.562719449426893,
+    "fl_px": 550.4525104843927,
+    "mt_px": 177.54707260606824,
+    "accepted_fascicles": 10,
+    "extrapolated_outside_image": 4,
+    "rejected_extrapolations": 0,
+    "status": "candidate_geometry_requires_review",
+    "aponeuroses": [
+      [
+        112.5,
+        124.3674088715423,
+        565.625,
+        139.43257892142645
+      ],
+      [
+        110.9375,
+        295.8345098806037,
+        565.625,
+        323.03739977490164
+      ]
+    ],
+    "fascicles": [
+      [
+        126.5625,
+        225.0,
+        282.8125,
+        185.9375
+      ],
+      [
+        329.6875,
+        198.4375,
+        473.4375,
+        156.25
+      ],
+      [
+        371.875,
+        240.625,
+        568.75,
+        176.5625
+      ]
+    ],
+    "mt_column_inner_px": 177.58270129191143,
+    "mt_column_samples_px": [
+      174.57164151112957,
+      177.5827012919114,
+      180.5937610726933
+    ],
+    "valid_pair_candidates": 3,
+    "pair_score": 2.371706699439504,
+    "pair_score_margin": 1.6188977995936202,
+    "pair_evidence": {
+      "span_fraction": 0.56640625,
+      "coherent_fascicles": 10,
+      "intervening_band_fraction": 0.0,
+      "fascicle_density": 0.07632511235987609
+    },
+    "algorithm": "A_robust_inner_v1",
+    "warnings": [
+      "automatic_anatomy_not_expert_verified",
+      "multiple_boundary_pair_candidates"
+    ]
+  },
+  {
+    "image_id": "im_26_arch",
+    "variant": "baseline",
+    "status": "candidate_geometry_requires_review",
+    "aponeuroses": [
+      [
+        117.1875,
+        141.08714949633966,
+        568.75,
+        131.5163940222787
+      ],
+      [
+        112.5,
+        455.8508827551547,
+        567.1875,
+        478.87193402566754
+      ]
+    ],
+    "fascicles": [
+      [
+        284.375,
+        296.875,
+        479.6875,
+        221.875
+      ],
+      [
+        115.625,
+        268.75,
+        284.375,
+        210.9375
+      ],
+      [
+        165.625,
+        310.9375,
+        332.8125,
+        254.6875
+      ],
+      [
+        410.9375,
+        300.0,
+        560.9375,
+        246.875
+      ],
+      [
+        131.25,
+        281.25,
+        282.8125,
+        232.8125
+      ],
+      [
+        290.625,
+        314.0625,
+        414.0625,
+        276.5625
+      ],
+      [
+        462.5,
+        310.9375,
+        564.0625,
+        273.4375
+      ],
+      [
+        260.9375,
+        246.875,
+        362.5,
+        223.4375
+      ],
+      [
+        442.1875,
+        268.75,
+        529.6875,
+        226.5625
+      ],
+      [
+        365.625,
+        334.375,
+        450.0,
+        307.8125
+      ],
+      [
+        168.75,
+        318.75,
+        251.5625,
+        298.4375
+      ],
+      [
+        137.5,
+        314.0625,
+        195.3125,
+        298.4375
+      ]
+    ],
+    "pa_image_deg": 21.49387924504176,
+    "fl_px": 974.2153719530917,
+    "mt_px": 331.9421368427328,
+    "warnings": [
+      "uncalibrated_image_coordinates",
+      "heuristic_line_selection_requires_review",
+      "multiple_boundary_pair_candidates"
+    ],
+    "valid_pair_candidates": 3,
+    "accepted_fascicles": 11,
+    "extrapolated_outside_image": 10,
+    "rejected_extrapolations": 1,
+    "mt_column_inner_px": 319.0
+  },
+  {
+    "image_id": "im_26_arch",
+    "variant": "A",
+    "pa_image_deg": 19.160364838212516,
+    "fl_px": 633.6475810144848,
+    "mt_px": 203.79343171405492,
+    "accepted_fascicles": 12,
+    "extrapolated_outside_image": 9,
+    "rejected_extrapolations": 0,
+    "status": "candidate_geometry_requires_review",
+    "aponeuroses": [
+      [
+        117.1875,
+        144.7248536707186,
+        568.75,
+        134.9585850083652
+      ],
+      [
+        117.1875,
+        346.2354309043899,
+        565.625,
+        341.1759690375119
+      ]
+    ],
+    "fascicles": [
+      [
+        115.625,
+        268.75,
+        284.375,
+        210.9375
+      ],
+      [
+        284.375,
+        296.875,
+        479.6875,
+        221.875
+      ],
+      [
+        410.9375,
+        300.0,
+        560.9375,
+        246.875
+      ]
+    ],
+    "mt_column_inner_px": 203.8301873142382,
+    "mt_column_samples_px": [
+      202.67038227395477,
+      203.83018731423823,
+      204.98999235452166
+    ],
+    "valid_pair_candidates": 3,
+    "pair_score": 2.2814818870634985,
+    "pair_score_margin": 0.5868432815956028,
+    "pair_evidence": {
+      "span_fraction": 0.560546875,
+      "coherent_fascicles": 12,
+      "intervening_band_fraction": 0.0,
+      "fascicle_density": 0.05523375301587471
+    },
+    "algorithm": "A_robust_inner_v1",
+    "warnings": [
+      "automatic_anatomy_not_expert_verified",
+      "multiple_boundary_pair_candidates"
+    ]
+  },
+  {
+    "image_id": "im_26_arch",
+    "variant": "B",
+    "pa_image_deg": 19.630011601856182,
+    "fl_px": 632.420877380644,
+    "mt_px": 204.67124000787146,
+    "accepted_fascicles": 12,
+    "extrapolated_outside_image": 9,
+    "rejected_extrapolations": 0,
+    "status": "candidate_geometry_requires_review",
+    "aponeuroses": [
+      [
+        115.625,
+        145.01019241167143,
+        568.75,
+        134.56298750070164
+      ],
+      [
+        114.0625,
+        345.3156160230437,
+        554.6875,
+        343.95625598463755
+      ]
+    ],
+    "fascicles": [
+      [
+        115.625,
+        268.75,
+        284.375,
+        210.9375
+      ],
+      [
+        284.375,
+        296.875,
+        479.6875,
+        221.875
+      ],
+      [
+        410.9375,
+        300.0,
+        560.9375,
+        246.875
+      ]
+    ],
+    "mt_column_inner_px": 204.6848240344774,
+    "mt_column_samples_px": [
+      202.4927136100908,
+      204.68482403447737,
+      206.87693445886404
+    ],
+    "valid_pair_candidates": 3,
+    "pair_score": 2.287506865336133,
+    "pair_score_margin": 0.5981949441390217,
+    "pair_evidence": {
+      "span_fraction": 0.548828125,
+      "coherent_fascicles": 12,
+      "intervening_band_fraction": 0.0,
+      "fascicle_density": 0.05966968508403327
+    },
+    "algorithm": "A_robust_inner_v1",
+    "warnings": [
+      "automatic_anatomy_not_expert_verified",
+      "multiple_boundary_pair_candidates"
+    ]
+  },
+  {
+    "image_id": "im_27_arch",
+    "variant": "baseline",
+    "status": "missing_aponeurosis_pair",
+    "aponeuroses": [],
+    "fascicles": [],
+    "pa_image_deg": null,
+    "fl_px": null,
+    "mt_px": null,
+    "warnings": [
+      "uncalibrated_image_coordinates",
+      "heuristic_line_selection_requires_review"
+    ],
+    "valid_pair_candidates": 0,
+    "mt_column_inner_px": null
+  },
+  {
+    "image_id": "im_27_arch",
+    "variant": "A",
+    "status": "missing_aponeurosis_pair",
+    "aponeuroses": [],
+    "fascicles": [],
+    "pa_image_deg": null,
+    "fl_px": null,
+    "mt_px": null,
+    "warnings": [
+      "uncalibrated_image_coordinates",
+      "heuristic_line_selection_requires_review"
+    ],
+    "valid_pair_candidates": 0,
+    "mt_column_inner_px": null,
+    "algorithm": "A_robust_inner_v1"
+  },
+  {
+    "image_id": "im_27_arch",
+    "variant": "B",
+    "pa_image_deg": 19.52798892409757,
+    "fl_px": 564.0690857196072,
+    "mt_px": 142.97782947718687,
+    "accepted_fascicles": 6,
+    "extrapolated_outside_image": 5,
+    "rejected_extrapolations": 3,
+    "status": "candidate_geometry_requires_review",
+    "aponeuroses": [
+      [
+        100.546875,
+        75.86086324808045,
+        564.609375,
+        83.31681554178547
+      ],
+      [
+        241.0546875,
+        188.1443626107927,
+        559.453125,
+        254.1438971144949
+      ]
+    ],
+    "fascicles": [
+      [
+        201.09375,
+        110.94199535962878,
+        318.3984375,
+        99.33178654292344
+      ],
+      [
+        239.765625,
+        144.48259860788863,
+        515.625,
+        105.78190255220417
+      ],
+      [
+        442.1484375,
+        163.83294663573085,
+        546.5625,
+        145.77262180974478
+      ]
+    ],
+    "mt_column_inner_px": 140.46796409154555,
+    "mt_column_samples_px": [
+      125.24698339377633,
+      140.46796409154553,
+      155.68894478931475
+    ],
+    "valid_pair_candidates": 1,
+    "pair_score": 2.3012070557256363,
+    "pair_score_margin": null,
+    "pair_evidence": {
+      "span_fraction": 0.482421875,
+      "coherent_fascicles": 9,
+      "intervening_band_fraction": 0.0,
+      "fascicle_density": 0.0796962951814091
+    },
+    "algorithm": "A_robust_inner_v1",
+    "warnings": [
+      "automatic_anatomy_not_expert_verified"
+    ]
+  },
+  {
+    "image_id": "im_28_arch",
+    "variant": "baseline",
+    "status": "candidate_geometry_requires_review",
+    "aponeuroses": [
+      [
+        73.4375,
+        156.91631762352284,
+        623.4375,
+        136.68954270477684
+      ],
+      [
+        125.0,
+        370.94019239193904,
+        623.4375,
+        351.1301201080607
+      ]
+    ],
+    "fascicles": [
+      [
+        193.75,
+        334.375,
+        468.75,
+        256.25
+      ],
+      [
+        151.5625,
+        310.9375,
+        348.4375,
+        246.875
+      ],
+      [
+        192.1875,
+        321.875,
+        357.8125,
+        275.0
+      ],
+      [
+        240.625,
+        257.8125,
+        385.9375,
+        214.0625
+      ],
+      [
+        468.75,
+        293.75,
+        612.5,
+        257.8125
+      ],
+      [
+        212.5,
+        209.375,
+        323.4375,
+        173.4375
+      ],
+      [
+        523.4375,
+        320.3125,
+        623.4375,
+        295.3125
+      ],
+      [
+        104.6875,
+        335.9375,
+        193.75,
+        325.0
+      ],
+      [
+        107.8125,
+        285.9375,
+        187.5,
+        262.5
+      ],
+      [
+        317.1875,
+        192.1875,
+        382.8125,
+        175.0
+      ],
+      [
+        435.9375,
+        243.75,
+        496.875,
+        226.5625
+      ],
+      [
+        220.3125,
+        175.0,
+        279.6875,
+        160.9375
+      ],
+      [
+        529.6875,
+        290.625,
+        587.5,
+        276.5625
+      ]
+    ],
+    "pa_image_deg": 13.848467922842822,
+    "fl_px": 893.6551261898819,
+    "mt_px": 215.03593562704407,
+    "warnings": [
+      "uncalibrated_image_coordinates",
+      "heuristic_line_selection_requires_review",
+      "multiple_boundary_pair_candidates"
+    ],
+    "valid_pair_candidates": 3,
+    "accepted_fascicles": 8,
+    "extrapolated_outside_image": 8,
+    "rejected_extrapolations": 5,
+    "mt_column_inner_px": 200.33333333333334
+  },
+  {
+    "image_id": "im_28_arch",
+    "variant": "A",
+    "pa_image_deg": 13.191594371263307,
+    "fl_px": 866.8807356406551,
+    "mt_px": 203.81759021779138,
+    "accepted_fascicles": 8,
+    "extrapolated_outside_image": 8,
+    "rejected_extrapolations": 5,
+    "status": "candidate_geometry_requires_review",
+    "aponeuroses": [
+      [
+        73.4375,
+        160.9054134042852,
+        623.4375,
+        142.96017499361335
+      ],
+      [
+        125.0,
+        367.10146279948714,
+        623.4375,
+        342.8820705767784
+      ]
+    ],
+    "fascicles": [
+      [
+        151.5625,
+        310.9375,
+        348.4375,
+        246.875
+      ],
+      [
+        193.75,
+        334.375,
+        468.75,
+        256.25
+      ],
+      [
+        468.75,
+        293.75,
+        612.5,
+        257.8125
+      ]
+    ],
+    "mt_column_inner_px": 203.90015553968374,
+    "mt_column_samples_px": [
+      205.8892855179431,
+      203.90015553968374,
+      201.91102556142437
+    ],
+    "valid_pair_candidates": 3,
+    "pair_score": 2.3024581030927695,
+    "pair_score_margin": 1.2190756766548025,
+    "pair_evidence": {
+      "span_fraction": 0.623046875,
+      "coherent_fascicles": 13,
+      "intervening_band_fraction": 0.0,
+      "fascicle_density": 0.044852807023192415
+    },
+    "algorithm": "A_robust_inner_v1",
+    "warnings": [
+      "automatic_anatomy_not_expert_verified",
+      "multiple_boundary_pair_candidates"
+    ]
+  },
+  {
+    "image_id": "im_28_arch",
+    "variant": "B",
+    "pa_image_deg": 15.187157966968904,
+    "fl_px": 817.5240033027167,
+    "mt_px": 201.20915886520888,
+    "accepted_fascicles": 9,
+    "extrapolated_outside_image": 8,
+    "rejected_extrapolations": 4,
+    "status": "candidate_geometry_requires_review",
+    "aponeuroses": [
+      [
+        123.4375,
+        159.17995723254668,
+        626.5625,
+        142.78782655044387
+      ],
+      [
+        78.125,
+        356.4710062016577,
+        612.5,
+        349.13716407687645
+      ]
+    ],
+    "fascicles": [
+      [
+        151.5625,
+        310.9375,
+        348.4375,
+        246.875
+      ],
+      [
+        193.75,
+        334.375,
+        468.75,
+        256.25
+      ],
+      [
+        468.75,
+        293.75,
+        612.5,
+        257.8125
+      ]
+    ],
+    "mt_column_inner_px": 201.28017292522304,
+    "mt_column_samples_px": [
+      198.9746731962626,
+      201.28017292522304,
+      203.58567265418353
+    ],
+    "valid_pair_candidates": 3,
+    "pair_score": 2.2972666900016416,
+    "pair_score_margin": 1.4993987175252277,
+    "pair_evidence": {
+      "span_fraction": 0.611328125,
+      "coherent_fascicles": 13,
+      "intervening_band_fraction": 0.0,
+      "fascicle_density": 0.04648464125041045
+    },
+    "algorithm": "A_robust_inner_v1",
+    "warnings": [
+      "automatic_anatomy_not_expert_verified",
+      "multiple_boundary_pair_candidates"
+    ]
+  },
+  {
+    "image_id": "im_29_arch",
+    "variant": "baseline",
+    "status": "candidate_geometry_requires_review",
+    "aponeuroses": [
+      [
+        99.2578125,
+        75.02126456609895,
+        560.7421875,
+        67.07216473320098
+      ],
+      [
+        94.1015625,
+        175.34189035128048,
+        564.609375,
+        285.9114295461294
+      ]
+    ],
+    "fascicles": [
+      [
+        216.5625,
+        157.38283062645013,
+        482.109375,
+        119.97215777262181
+      ],
+      [
+        364.8046875,
+        199.95359628770302,
+        524.6484375,
+        178.0232018561485
+      ],
+      [
+        140.5078125,
+        138.03248259860788,
+        299.0625,
+        118.68213457076565
+      ],
+      [
+        346.7578125,
+        158.67285382830627,
+        504.0234375,
+        134.16241299303945
+      ],
+      [
+        220.4296875,
+        117.39211136890951,
+        363.515625,
+        90.30162412993039
+      ],
+      [
+        341.6015625,
+        188.34338747099767,
+        482.109375,
+        167.7030162412993
+      ],
+      [
+        126.328125,
+        107.07192575406033,
+        243.6328125,
+        92.88167053364269
+      ],
+      [
+        134.0625,
+        159.96287703016242,
+        229.453125,
+        145.77262180974478
+      ],
+      [
+        471.796875,
+        270.9048723897912,
+        545.2734375,
+        252.8445475638051
+      ],
+      [
+        417.65625,
+        208.98375870069606,
+        489.84375,
+        196.08352668213456
+      ],
+      [
+        219.140625,
+        170.2830626450116,
+        281.015625,
+        159.96287703016242
+      ],
+      [
+        388.0078125,
+        170.2830626450116,
+        439.5703125,
+        166.41299303944317
+      ],
+      [
+        500.15625,
+        243.81438515081206,
+        550.4296875,
+        232.20417633410673
+      ]
+    ],
+    "pa_image_deg": 21.685812436893002,
+    "fl_px": 746.6260989843195,
+    "mt_px": 164.74963148284033,
+    "warnings": [
+      "uncalibrated_image_coordinates",
+      "heuristic_line_selection_requires_review"
+    ],
+    "valid_pair_candidates": 1,
+    "accepted_fascicles": 7,
+    "extrapolated_outside_image": 6,
+    "rejected_extrapolations": 6,
+    "mt_column_inner_px": 156.0
+  },
+  {
+    "image_id": "im_29_arch",
+    "variant": "A",
+    "pa_image_deg": 21.785713467056258,
+    "fl_px": 798.1397030939285,
+    "mt_px": 162.26402400476508,
+    "accepted_fascicles": 6,
+    "extrapolated_outside_image": 5,
+    "rejected_extrapolations": 7,
+    "status": "candidate_geometry_requires_review",
+    "aponeuroses": [
+      [
+        99.2578125,
+        77.88523313884816,
+        560.7421875,
+        65.52853191868483
+      ],
+      [
+        94.1015625,
+        167.75533751444436,
+        564.609375,
+        287.6608793049893
+      ]
+    ],
+    "fascicles": [
+      [
+        140.5078125,
+        138.03248259860788,
+        299.0625,
+        118.68213457076565
+      ],
+      [
+        216.5625,
+        157.38283062645013,
+        482.109375,
+        119.97215777262181
+      ]
+    ],
+    "mt_column_inner_px": 156.16548004778667,
+    "mt_column_samples_px": [
+      123.67480887903687,
+      156.1654800477867,
+      188.65615121653647
+    ],
+    "valid_pair_candidates": 1,
+    "pair_score": 2.600737323437534,
+    "pair_score_margin": null,
+    "pair_evidence": {
+      "span_fraction": 0.69921875,
+      "coherent_fascicles": 13,
+      "intervening_band_fraction": 0.0,
+      "fascicle_density": 0.10037964335938365
+    },
+    "algorithm": "A_robust_inner_v1",
+    "warnings": [
+      "automatic_anatomy_not_expert_verified"
+    ]
+  },
+  {
+    "image_id": "im_29_arch",
+    "variant": "B",
+    "pa_image_deg": 20.994650873098312,
+    "fl_px": 805.6927116066665,
+    "mt_px": 159.87617015417433,
+    "accepted_fascicles": 6,
+    "extrapolated_outside_image": 5,
+    "rejected_extrapolations": 7,
+    "status": "candidate_geometry_requires_review",
+    "aponeuroses": [
+      [
+        99.2578125,
+        78.6802946025913,
+        564.609375,
+        65.69891172868523
+      ],
+      [
+        99.2578125,
+        171.2347970963845,
+        560.7421875,
+        282.07879172764797
+      ]
+    ],
+    "fascicles": [
+      [
+        140.5078125,
+        138.03248259860788,
+        299.0625,
+        118.68213457076565
+      ],
+      [
+        216.5625,
+        157.38283062645013,
+        482.109375,
+        119.97215777262181
+      ]
+    ],
+    "mt_column_inner_px": 154.41325198235896,
+    "mt_column_samples_px": [
+      123.4838772380761,
+      154.413251982359,
+      185.34262672664184
+    ],
+    "valid_pair_candidates": 1,
+    "pair_score": 2.601225285146051,
+    "pair_score_margin": null,
+    "pair_evidence": {
+      "span_fraction": 0.69921875,
+      "coherent_fascicles": 13,
+      "intervening_band_fraction": 0.0,
+      "fascicle_density": 0.10050163378651286
+    },
+    "algorithm": "A_robust_inner_v1",
+    "warnings": [
+      "automatic_anatomy_not_expert_verified"
+    ]
+  },
+  {
+    "image_id": "im_30_arch",
+    "variant": "baseline",
+    "status": "candidate_geometry_requires_review",
+    "aponeuroses": [
+      [
+        109.375,
+        128.09970598408862,
+        567.1875,
+        147.02784503631963
+      ],
+      [
+        112.5,
+        322.00464592530716,
+        562.5,
+        333.6506308913019
+      ]
+    ],
+    "fascicles": [
+      [
+        151.5625,
+        250.0,
+        309.375,
+        207.8125
+      ],
+      [
+        160.9375,
+        276.5625,
+        306.25,
+        232.8125
+      ],
+      [
+        403.125,
+        301.5625,
+        537.5,
+        260.9375
+      ],
+      [
+        276.5625,
+        260.9375,
+        406.25,
+        218.75
+      ],
+      [
+        357.8125,
+        282.8125,
+        485.9375,
+        237.5
+      ],
+      [
+        448.4375,
+        228.125,
+        562.5,
+        196.875
+      ],
+      [
+        446.875,
+        264.0625,
+        534.375,
+        234.375
+      ],
+      [
+        478.125,
+        289.0625,
+        553.125,
+        267.1875
+      ]
+    ],
+    "pa_image_deg": 18.27106135302607,
+    "fl_px": 587.148446923417,
+    "mt_px": 190.15641293641855,
+    "warnings": [
+      "uncalibrated_image_coordinates",
+      "heuristic_line_selection_requires_review"
+    ],
+    "valid_pair_candidates": 1,
+    "accepted_fascicles": 8,
+    "extrapolated_outside_image": 3,
+    "rejected_extrapolations": 0,
+    "mt_column_inner_px": 177.66666666666666
+  },
+  {
+    "image_id": "im_30_arch",
+    "variant": "A",
+    "pa_image_deg": 18.581593597710903,
+    "fl_px": 551.4012918175279,
+    "mt_px": 178.22116636177338,
+    "accepted_fascicles": 8,
+    "extrapolated_outside_image": 3,
+    "rejected_extrapolations": 0,
+    "status": "candidate_geometry_requires_review",
+    "aponeuroses": [
+      [
+        109.375,
+        133.0269433278213,
+        567.1875,
+        153.75843896643764
+      ],
+      [
+        112.5,
+        313.9764275281918,
+        562.5,
+        329.5253320194578
+      ]
+    ],
+    "fascicles": [
+      [
+        151.5625,
+        250.0,
+        309.375,
+        207.8125
+      ],
+      [
+        276.5625,
+        260.9375,
+        406.25,
+        218.75
+      ],
+      [
+        403.125,
+        301.5625,
+        537.5,
+        260.9375
+      ]
+    ],
+    "mt_column_inner_px": 178.3935666056008,
+    "mt_column_samples_px": [
+      179.60076944517468,
+      178.39356660560077,
+      177.18636376602691
+    ],
+    "valid_pair_candidates": 1,
+    "pair_score": 2.277273342637037,
+    "pair_score_margin": null,
+    "pair_evidence": {
+      "span_fraction": 0.5625,
+      "coherent_fascicles": 8,
+      "intervening_band_fraction": 0.0,
+      "fascicle_density": 0.05369333565925932
+    },
+    "algorithm": "A_robust_inner_v1",
+    "warnings": [
+      "automatic_anatomy_not_expert_verified"
+    ]
+  },
+  {
+    "image_id": "im_30_arch",
+    "variant": "B",
+    "pa_image_deg": 19.166963020202996,
+    "fl_px": 562.4295988690855,
+    "mt_px": 181.2872029957046,
+    "accepted_fascicles": 8,
+    "extrapolated_outside_image": 3,
+    "rejected_extrapolations": 0,
+    "status": "candidate_geometry_requires_review",
+    "aponeuroses": [
+      [
+        112.5,
+        133.6126308555035,
+        565.625,
+        150.41109218354373
+      ],
+      [
+        112.5,
+        313.39796148325354,
+        532.8125,
+        332.2220397180211
+      ]
+    ],
+    "fascicles": [
+      [
+        151.5625,
+        250.0,
+        309.375,
+        207.8125
+      ],
+      [
+        276.5625,
+        260.9375,
+        406.25,
+        218.75
+      ],
+      [
+        403.125,
+        301.5625,
+        537.5,
+        260.9375
+      ]
+    ],
+    "mt_column_inner_px": 181.40635923264617,
+    "mt_column_samples_px": [
+      180.5958449301981,
+      181.40635923264617,
+      182.2168735350943
+    ],
+    "valid_pair_candidates": 1,
+    "pair_score": 2.262685222862258,
+    "pair_score_margin": null,
+    "pair_evidence": {
+      "span_fraction": 0.525390625,
+      "coherent_fascicles": 8,
+      "intervening_band_fraction": 0.0,
+      "fascicle_density": 0.05932364946556444
+    },
+    "algorithm": "A_robust_inner_v1",
+    "warnings": [
+      "automatic_anatomy_not_expert_verified"
+    ]
+  },
+  {
+    "image_id": "im_31_arch",
+    "variant": "baseline",
+    "status": "candidate_geometry_requires_review",
+    "aponeuroses": [
+      [
+        94.1015625,
+        77.56237799641163,
+        562.03125,
+        96.94870025248565
+      ],
+      [
+        95.390625,
+        180.73658811717806,
+        554.296875,
+        234.58826454484432
+      ]
+    ],
+    "fascicles": [
+      [
+        212.6953125,
+        178.0232018561485,
+        345.46875,
+        154.8027842227378
+      ],
+      [
+        284.8828125,
+        183.1832946635731,
+        372.5390625,
+        174.15313225058006
+      ],
+      [
+        398.3203125,
+        125.1322505800464,
+        480.8203125,
+        109.65197215777262
+      ],
+      [
+        273.28125,
+        123.84222737819026,
+        342.890625,
+        110.94199535962878
+      ],
+      [
+        380.2734375,
+        185.76334106728538,
+        440.859375,
+        172.86310904872389
+      ],
+      [
+        474.375,
+        207.6937354988399,
+        533.671875,
+        196.08352668213456
+      ],
+      [
+        489.84375,
+        175.4431554524362,
+        543.984375,
+        163.83294663573085
+      ],
+      [
+        130.1953125,
+        118.68213457076565,
+        177.890625,
+        109.65197215777262
+      ]
+    ],
+    "pa_image_deg": 17.367084562210188,
+    "fl_px": 479.9479410736342,
+    "mt_px": 120.78031617116973,
+    "warnings": [
+      "uncalibrated_image_coordinates",
+      "heuristic_line_selection_requires_review",
+      "multiple_boundary_pair_candidates"
+    ],
+    "valid_pair_candidates": 3,
+    "accepted_fascicles": 8,
+    "extrapolated_outside_image": 5,
+    "rejected_extrapolations": 0,
+    "mt_column_inner_px": 112.33333333333333
+  },
+  {
+    "image_id": "im_31_arch",
+    "variant": "A",
+    "pa_image_deg": 17.02765366025987,
+    "fl_px": 419.9070199336297,
+    "mt_px": 113.01036804780651,
+    "accepted_fascicles": 8,
+    "extrapolated_outside_image": 5,
+    "rejected_extrapolations": 0,
+    "status": "candidate_geometry_requires_review",
+    "aponeuroses": [
+      [
+        94.1015625,
+        80.58635309008474,
+        562.03125,
+        102.46092527234296
+      ],
+      [
+        95.390625,
+        177.6724976556864,
+        554.296875,
+        230.80941732746015
+      ]
+    ],
+    "fascicles": [
+      [
+        130.1953125,
+        118.68213457076565,
+        177.890625,
+        109.65197215777262
+      ],
+      [
+        212.6953125,
+        178.0232018561485,
+        345.46875,
+        154.8027842227378
+      ],
+      [
+        398.3203125,
+        125.1322505800464,
+        480.8203125,
+        109.65197215777262
+      ]
+    ],
+    "mt_column_inner_px": 112.8679696339287,
+    "mt_column_samples_px": [
+      104.94692683505133,
+      112.86796963392871,
+      120.78901243280608
+    ],
+    "valid_pair_candidates": 3,
+    "pair_score": 2.0601013788913183,
+    "pair_score_margin": 0.4748898078248054,
+    "pair_evidence": {
+      "span_fraction": 0.6953125,
+      "coherent_fascicles": 8,
+      "intervening_band_fraction": 0.0,
+      "fascicle_density": 0.06879602843128403
+    },
+    "algorithm": "A_robust_inner_v1",
+    "warnings": [
+      "automatic_anatomy_not_expert_verified",
+      "multiple_boundary_pair_candidates"
+    ]
+  },
+  {
+    "image_id": "im_31_arch",
+    "variant": "B",
+    "pa_image_deg": 17.196273404719197,
+    "fl_px": 425.9044465255444,
+    "mt_px": 114.40589510006482,
+    "accepted_fascicles": 8,
+    "extrapolated_outside_image": 5,
+    "rejected_extrapolations": 0,
+    "status": "candidate_geometry_requires_review",
+    "aponeuroses": [
+      [
+        99.2578125,
+        82.21456838171498,
+        559.453125,
+        100.40291559407027
+      ],
+      [
+        97.96875,
+        177.9667270601688,
+        559.453125,
+        232.77898550902867
+      ]
+    ],
+    "fascicles": [
+      [
+        130.1953125,
+        118.68213457076565,
+        177.890625,
+        109.65197215777262
+      ],
+      [
+        212.6953125,
+        178.0232018561485,
+        345.46875,
+        154.8027842227378
+      ],
+      [
+        398.3203125,
+        125.1322505800464,
+        480.8203125,
+        109.65197215777262
+      ]
+    ],
+    "mt_column_inner_px": 114.1406677302939,
+    "mt_column_samples_px": [
+      105.02296663796167,
+      114.1406677302939,
+      123.25836882262614
+    ],
+    "valid_pair_candidates": 3,
+    "pair_score": 2.0285705444678683,
+    "pair_score_margin": 0.4508683549354402,
+    "pair_evidence": {
+      "span_fraction": 0.697265625,
+      "coherent_fascicles": 8,
+      "intervening_band_fraction": 0.0,
+      "fascicle_density": 0.06097798308884331
+    },
+    "algorithm": "A_robust_inner_v1",
+    "warnings": [
+      "automatic_anatomy_not_expert_verified",
+      "multiple_boundary_pair_candidates"
+    ]
+  },
+  {
+    "image_id": "im_32_arch",
+    "variant": "baseline",
+    "status": "candidate_geometry_requires_review",
+    "aponeuroses": [
+      [
+        165.71484375,
+        87.185857181299,
+        887.30859375,
+        89.04223034433463
+      ],
+      [
+        237.03515625,
+        282.6519689822116,
+        889.40625,
+        300.34224615224804
+      ]
+    ],
+    "fascicles": [
+      [
+        255.9140625,
+        197.17073170731706,
+        555.87890625,
+        127.95121951219512
+      ],
+      [
+        413.23828125,
+        272.6829268292683,
+        614.61328125,
+        220.2439024390244
+      ],
+      [
+        581.05078125,
+        207.65853658536585,
+        765.64453125,
+        167.8048780487805
+      ],
+      [
+        262.20703125,
+        228.6341463414634,
+        434.21484375,
+        186.6829268292683
+      ],
+      [
+        314.6484375,
+        264.2926829268293,
+        471.97265625,
+        220.2439024390244
+      ],
+      [
+        323.0390625,
+        228.6341463414634,
+        442.60546875,
+        199.26829268292684
+      ],
+      [
+        557.9765625,
+        249.609756097561,
+        664.95703125,
+        222.34146341463415
+      ],
+      [
+        289.4765625,
+        121.65853658536585,
+        369.1875,
+        109.07317073170732
+      ]
+    ],
+    "pa_image_deg": 15.35218545889562,
+    "fl_px": 797.9745619685395,
+    "mt_px": 203.32341793320043,
+    "warnings": [
+      "uncalibrated_image_coordinates",
+      "heuristic_line_selection_requires_review",
+      "multiple_boundary_pair_candidates"
+    ],
+    "valid_pair_candidates": 3,
+    "accepted_fascicles": 7,
+    "extrapolated_outside_image": 4,
+    "rejected_extrapolations": 1,
+    "mt_column_inner_px": 190.33333333333334
+  },
+  {
+    "image_id": "im_32_arch",
+    "variant": "A",
+    "pa_image_deg": 15.314118352759047,
+    "fl_px": 773.6826397463793,
+    "mt_px": 189.73167194793365,
+    "accepted_fascicles": 8,
+    "extrapolated_outside_image": 5,
+    "rejected_extrapolations": 0,
+    "status": "candidate_geometry_requires_review",
+    "aponeuroses": [
+      [
+        165.71484375,
+        92.82669519417672,
+        887.30859375,
+        93.86907027860391
+      ],
+      [
+        237.03515625,
+        271.3441411882635,
+        889.40625,
+        294.76860068927283
+      ]
+    ],
+    "fascicles": [
+      [
+        255.9140625,
+        197.17073170731706,
+        555.87890625,
+        127.95121951219512
+      ],
+      [
+        413.23828125,
+        272.6829268292683,
+        614.61328125,
+        220.2439024390244
+      ],
+      [
+        581.05078125,
+        207.65853658536585,
+        765.64453125,
+        167.8048780487805
+      ]
+    ],
+    "mt_column_inner_px": 189.61931557744757,
+    "mt_column_samples_px": [
+      184.01686806357168,
+      189.6193155774476,
+      195.2217630913235
+    ],
+    "valid_pair_candidates": 3,
+    "pair_score": 2.2851258690772047,
+    "pair_score_margin": 1.6768243666433773,
+    "pair_evidence": {
+      "span_fraction": 0.60546875,
+      "coherent_fascicles": 8,
+      "intervening_band_fraction": 0.0,
+      "fascicle_density": 0.04491427976930124
+    },
+    "algorithm": "A_robust_inner_v1",
+    "warnings": [
+      "automatic_anatomy_not_expert_verified",
+      "multiple_boundary_pair_candidates"
+    ]
+  },
+  {
+    "image_id": "im_32_arch",
+    "variant": "B",
+    "pa_image_deg": 15.086883338757724,
+    "fl_px": 769.6038236914143,
+    "mt_px": 189.30155754615163,
+    "accepted_fascicles": 8,
+    "extrapolated_outside_image": 5,
+    "rejected_extrapolations": 0,
+    "status": "candidate_geometry_requires_review",
+    "aponeuroses": [
+      [
+        165.71484375,
+        91.992666707599,
+        912.48046875,
+        97.24608297923356
+      ],
+      [
+        161.51953125,
+        271.8086132986468,
+        912.48046875,
+        295.79136228729067
+      ]
+    ],
+    "fascicles": [
+      [
+        255.9140625,
+        197.17073170731706,
+        555.87890625,
+        127.95121951219512
+      ],
+      [
+        413.23828125,
+        272.6829268292683,
+        614.61328125,
+        220.2439024390244
+      ],
+      [
+        581.05078125,
+        207.65853658536585,
+        765.64453125,
+        167.8048780487805
+      ]
+    ],
+    "mt_column_inner_px": 189.24760386851514,
+    "mt_column_samples_px": [
+      184.59876614874412,
+      189.24760386851517,
+      193.89644158828614
+    ],
+    "valid_pair_candidates": 1,
+    "pair_score": 2.2901836846655828,
+    "pair_score_margin": null,
+    "pair_evidence": {
+      "span_fraction": 0.6953125,
+      "coherent_fascicles": 8,
+      "intervening_band_fraction": 0.0,
+      "fascicle_density": 0.05065447752896466
+    },
+    "algorithm": "A_robust_inner_v1",
+    "warnings": [
+      "automatic_anatomy_not_expert_verified"
+    ]
+  },
+  {
+    "image_id": "im_33_arch",
+    "variant": "baseline",
+    "status": "candidate_geometry_requires_review",
+    "aponeuroses": [
+      [
+        95.390625,
+        79.38437353240391,
+        560.7421875,
+        130.35130476937397
+      ],
+      [
+        99.2578125,
+        178.25887328933257,
+        556.875,
+        250.68055869195797
+      ]
+    ],
+    "fascicles": [
+      [
+        287.4609375,
+        171.57308584686774,
+        425.390625,
+        149.64269141531324
+      ],
+      [
+        117.3046875,
+        131.58236658932714,
+        224.296875,
+        118.68213457076565
+      ],
+      [
+        311.953125,
+        196.08352668213456,
+        403.4765625,
+        183.1832946635731
+      ],
+      [
+        330.0,
+        138.03248259860788,
+        418.9453125,
+        126.42227378190255
+      ],
+      [
+        286.171875,
+        189.63341067285384,
+        375.1171875,
+        179.31322505800463
+      ],
+      [
+        197.2265625,
+        129.00232018561485,
+        275.859375,
+        126.42227378190255
+      ],
+      [
+        153.3984375,
+        168.99303944315545,
+        225.5859375,
+        152.22273781902553
+      ],
+      [
+        260.390625,
+        156.09280742459396,
+        314.53125,
+        150.93271461716938
+      ]
+    ],
+    "pa_image_deg": 16.14891929410799,
+    "fl_px": 417.38461756992797,
+    "mt_px": 109.07531305325404,
+    "warnings": [
+      "uncalibrated_image_coordinates",
+      "heuristic_line_selection_requires_review",
+      "multiple_boundary_pair_candidates"
+    ],
+    "valid_pair_candidates": 3,
+    "accepted_fascicles": 8,
+    "extrapolated_outside_image": 4,
+    "rejected_extrapolations": 0,
+    "mt_column_inner_px": 98.33333333333333
+  },
+  {
+    "image_id": "im_33_arch",
+    "variant": "A",
+    "pa_image_deg": 17.570823614509028,
+    "fl_px": 335.28881462765014,
+    "mt_px": 96.9737247021653,
+    "accepted_fascicles": 8,
+    "extrapolated_outside_image": 2,
+    "rejected_extrapolations": 0,
+    "status": "candidate_geometry_requires_review",
+    "aponeuroses": [
+      [
+        95.390625,
+        83.04223569236424,
+        560.7421875,
+        136.2817119315548
+      ],
+      [
+        99.2578125,
+        168.35988194652316,
+        556.875,
+        245.89294209039772
+      ]
+    ],
+    "fascicles": [
+      [
+        117.3046875,
+        131.58236658932714,
+        224.296875,
+        118.68213457076565
+      ],
+      [
+        287.4609375,
+        171.57308584686774,
+        425.390625,
+        149.64269141531324
+      ]
+    ],
+    "mt_column_inner_px": 97.46443820650092,
+    "mt_column_samples_px": [
+      91.16982557005626,
+      97.4644382065009,
+      103.75905084294557
+    ],
+    "valid_pair_candidates": 3,
+    "pair_score": 2.2006500939821603,
+    "pair_score_margin": 0.7863032648388808,
+    "pair_evidence": {
+      "span_fraction": 0.693359375,
+      "coherent_fascicles": 8,
+      "intervening_band_fraction": 0.0,
+      "fascicle_density": 0.06376223879221127
+    },
+    "algorithm": "A_robust_inner_v1",
+    "warnings": [
+      "automatic_anatomy_not_expert_verified",
+      "multiple_boundary_pair_candidates"
+    ]
+  },
+  {
+    "image_id": "im_33_arch",
+    "variant": "B",
+    "pa_image_deg": 17.300982165601333,
+    "fl_px": 342.4136092862573,
+    "mt_px": 97.84319664895476,
+    "accepted_fascicles": 8,
+    "extrapolated_outside_image": 3,
+    "rejected_extrapolations": 0,
+    "status": "candidate_geometry_requires_review",
+    "aponeuroses": [
+      [
+        100.546875,
+        84.42514314269715,
+        563.3203125,
+        136.26277951954424
+      ],
+      [
+        100.546875,
+        170.6866283157941,
+        559.453125,
+        246.2165317832206
+      ]
+    ],
+    "fascicles": [
+      [
+        117.3046875,
+        131.58236658932714,
+        224.296875,
+        118.68213457076565
+      ],
+      [
+        287.4609375,
+        171.57308584686774,
+        425.390625,
+        149.64269141531324
+      ]
+    ],
+    "mt_column_inner_px": 98.32421051383308,
+    "mt_column_samples_px": [
+      92.29284784346503,
+      98.3242105138331,
+      104.35557318420118
+    ],
+    "valid_pair_candidates": 1,
+    "pair_score": 2.166156730719417,
+    "pair_score_margin": null,
+    "pair_evidence": {
+      "span_fraction": 0.6953125,
+      "coherent_fascicles": 8,
+      "intervening_band_fraction": 0.0,
+      "fascicle_density": 0.055319325830327025
+    },
+    "algorithm": "A_robust_inner_v1",
+    "warnings": [
+      "automatic_anatomy_not_expert_verified"
+    ]
+  },
+  {
+    "image_id": "im_34_arch",
+    "variant": "baseline",
+    "status": "candidate_geometry_requires_review",
+    "aponeuroses": [
+      [
+        97.96875,
+        83.75628148558681,
+        562.03125,
+        116.60843472044475
+      ],
+      [
+        99.2578125,
+        199.10920550997244,
+        558.1640625,
+        283.4767566195679
+      ]
+    ],
+    "fascicles": [
+      [
+        372.5390625,
+        220.59396751740138,
+        483.3984375,
+        171.57308584686774
+      ],
+      [
+        232.03125,
+        150.93271461716938,
+        336.4453125,
+        123.84222737819026
+      ],
+      [
+        421.5234375,
+        178.0232018561485,
+        523.359375,
+        143.1925754060325
+      ],
+      [
+        271.9921875,
+        196.08352668213456,
+        367.3828125,
+        168.99303944315545
+      ],
+      [
+        123.75,
+        176.73317865429235,
+        210.1171875,
+        162.5429234338747
+      ],
+      [
+        376.40625,
+        152.22273781902553,
+        457.6171875,
+        135.4524361948956
+      ],
+      [
+        279.7265625,
+        212.8538283062645,
+        337.734375,
+        196.08352668213456
+      ],
+      [
+        479.53125,
+        234.78422273781902,
+        533.671875,
+        216.72389791183295
+      ]
+    ],
+    "pa_image_deg": 26.40675968659433,
+    "fl_px": 374.63342955508506,
+    "mt_px": 141.7237735097867,
+    "warnings": [
+      "uncalibrated_image_coordinates",
+      "heuristic_line_selection_requires_review"
+    ],
+    "valid_pair_candidates": 1,
+    "accepted_fascicles": 8,
+    "extrapolated_outside_image": 1,
+    "rejected_extrapolations": 0,
+    "mt_column_inner_px": 132.33333333333334
+  },
+  {
+    "image_id": "im_34_arch",
+    "variant": "A",
+    "pa_image_deg": 26.278299347780703,
+    "fl_px": 352.8267955658964,
+    "mt_px": 133.79742013594765,
+    "accepted_fascicles": 8,
+    "extrapolated_outside_image": 1,
+    "rejected_extrapolations": 0,
+    "status": "candidate_geometry_requires_review",
+    "aponeuroses": [
+      [
+        97.96875,
+        88.9919008929231,
+        562.03125,
+        120.71354729265943
+      ],
+      [
+        99.2578125,
+        196.04166071749248,
+        558.1640625,
+        280.0049223155987
+      ]
+    ],
+    "fascicles": [
+      [
+        123.75,
+        176.73317865429235,
+        210.1171875,
+        162.5429234338747
+      ],
+      [
+        232.03125,
+        150.93271461716938,
+        336.4453125,
+        123.84222737819026
+      ],
+      [
+        372.5390625,
+        220.59396751740138,
+        483.3984375,
+        171.57308584686774
+      ]
+    ],
+    "mt_column_inner_px": 133.25868310819806,
+    "mt_column_samples_px": [
+      120.11016362416186,
+      133.25868310819806,
+      146.40720259223423
+    ],
+    "valid_pair_candidates": 1,
+    "pair_score": 2.152851032396248,
+    "pair_score_margin": null,
+    "pair_evidence": {
+      "span_fraction": 0.6953125,
+      "coherent_fascicles": 8,
+      "intervening_band_fraction": 0.0,
+      "fascicle_density": 0.052806173981121
+    },
+    "algorithm": "A_robust_inner_v1",
+    "warnings": [
+      "automatic_anatomy_not_expert_verified"
+    ]
+  },
+  {
+    "image_id": "im_34_arch",
+    "variant": "B",
+    "pa_image_deg": 26.26850468761819,
+    "fl_px": 350.6220110458825,
+    "mt_px": 134.0634433827239,
+    "accepted_fascicles": 8,
+    "extrapolated_outside_image": 1,
+    "rejected_extrapolations": 0,
+    "status": "candidate_geometry_requires_review",
+    "aponeuroses": [
+      [
+        101.8359375,
+        86.63934699699787,
+        564.609375,
+        121.5859158986186
+      ],
+      [
+        99.2578125,
+        195.25306453617702,
+        560.7421875,
+        279.6065011612636
+      ]
+    ],
+    "fascicles": [
+      [
+        123.75,
+        176.73317865429235,
+        210.1171875,
+        162.5429234338747
+      ],
+      [
+        232.03125,
+        150.93271461716938,
+        336.4453125,
+        123.84222737819026
+      ],
+      [
+        372.5390625,
+        220.59396751740138,
+        483.3984375,
+        171.57308584686774
+      ]
+    ],
+    "mt_column_inner_px": 133.69879183016604,
+    "mt_column_samples_px": [
+      121.39187880932366,
+      133.69879183016604,
+      146.00570485100843
+    ],
+    "valid_pair_candidates": 1,
+    "pair_score": 2.129088145433072,
+    "pair_score_margin": null,
+    "pair_evidence": {
+      "span_fraction": 0.6953125,
+      "coherent_fascicles": 8,
+      "intervening_band_fraction": 0.0,
+      "fascicle_density": 0.046865452240326996
+    },
+    "algorithm": "A_robust_inner_v1",
+    "warnings": [
+      "automatic_anatomy_not_expert_verified"
+    ]
+  },
+  {
+    "image_id": "im_35_arch",
+    "variant": "baseline",
+    "status": "candidate_geometry_requires_review",
+    "aponeuroses": [
+      [
+        97.96875,
+        62.22563692435372,
+        564.609375,
+        109.87538996869495
+      ],
+      [
+        96.6796875,
+        188.81513504258643,
+        562.03125,
+        286.0021577556117
+      ]
+    ],
+    "fascicles": [
+      [
+        328.7109375,
+        216.72389791183295,
+        542.6953125,
+        181.89327146171695
+      ],
+      [
+        131.484375,
+        178.0232018561485,
+        323.5546875,
+        150.93271461716938
+      ],
+      [
+        278.4375,
+        119.97215777262181,
+        406.0546875,
+        101.91183294663573
+      ],
+      [
+        421.5234375,
+        171.57308584686774,
+        540.1171875,
+        158.67285382830627
+      ],
+      [
+        331.2890625,
+        199.95359628770302,
+        447.3046875,
+        183.1832946635731
+      ],
+      [
+        320.9765625,
+        127.7122969837587,
+        431.8359375,
+        112.23201856148492
+      ],
+      [
+        225.5859375,
+        114.81206496519721,
+        330.0,
+        99.33178654292344
+      ],
+      [
+        177.890625,
+        183.1832946635731,
+        268.125,
+        168.99303944315545
+      ],
+      [
+        292.6171875,
+        175.4431554524362,
+        380.2734375,
+        159.96287703016242
+      ],
+      [
+        149.53125,
+        101.91183294663573,
+        233.3203125,
+        91.59164733178655
+      ],
+      [
+        489.84375,
+        239.94431554524363,
+        555.5859375,
+        230.9141531322506
+      ]
+    ],
+    "pa_image_deg": 19.936579003953725,
+    "fl_px": 496.9320872710648,
+    "mt_px": 151.66146569091228,
+    "warnings": [
+      "uncalibrated_image_coordinates",
+      "heuristic_line_selection_requires_review"
+    ],
+    "valid_pair_candidates": 1,
+    "accepted_fascicles": 10,
+    "extrapolated_outside_image": 6,
+    "rejected_extrapolations": 1,
+    "mt_column_inner_px": 140.0
+  },
+  {
+    "image_id": "im_35_arch",
+    "variant": "A",
+    "pa_image_deg": 20.307561532799504,
+    "fl_px": 459.7735903630866,
+    "mt_px": 138.62974751851544,
+    "accepted_fascicles": 10,
+    "extrapolated_outside_image": 6,
+    "rejected_extrapolations": 1,
+    "status": "candidate_geometry_requires_review",
+    "aponeuroses": [
+      [
+        97.96875,
+        67.06066929798948,
+        564.609375,
+        119.50988701942686
+      ],
+      [
+        96.6796875,
+        182.9934878544206,
+        562.03125,
+        280.75972223663416
+      ]
+    ],
+    "fascicles": [
+      [
+        131.484375,
+        178.0232018561485,
+        323.5546875,
+        150.93271461716938
+      ],
+      [
+        278.4375,
+        119.97215777262181,
+        406.0546875,
+        101.91183294663573
+      ],
+      [
+        328.7109375,
+        216.72389791183295,
+        542.6953125,
+        181.89327146171695
+      ]
+    ],
+    "mt_column_inner_px": 138.87162452551942,
+    "mt_column_samples_px": [
+      127.53763183790355,
+      138.8716245255194,
+      150.2056172131353
+    ],
+    "valid_pair_candidates": 1,
+    "pair_score": 2.5099049798245883,
+    "pair_score_margin": null,
+    "pair_evidence": {
+      "span_fraction": 0.703125,
+      "coherent_fascicles": 11,
+      "intervening_band_fraction": 0.0,
+      "fascicle_density": 0.0766949949561471
+    },
+    "algorithm": "A_robust_inner_v1",
+    "warnings": [
+      "automatic_anatomy_not_expert_verified"
+    ]
+  },
+  {
+    "image_id": "im_35_arch",
+    "variant": "B",
+    "pa_image_deg": 20.222240335811257,
+    "fl_px": 472.1621525087773,
+    "mt_px": 138.98612925328396,
+    "accepted_fascicles": 10,
+    "extrapolated_outside_image": 6,
+    "rejected_extrapolations": 1,
+    "status": "candidate_geometry_requires_review",
+    "aponeuroses": [
+      [
+        99.2578125,
+        70.51532084814875,
+        563.3203125,
+        117.07076665909827
+      ],
+      [
+        99.2578125,
+        184.4511236665839,
+        560.7421875,
+        280.6875748488481
+      ]
+    ],
+    "fascicles": [
+      [
+        131.484375,
+        178.0232018561485,
+        323.5546875,
+        150.93271461716938
+      ],
+      [
+        278.4375,
+        119.97215777262181,
+        406.0546875,
+        101.91183294663573
+      ],
+      [
+        328.7109375,
+        216.72389791183295,
+        542.6953125,
+        181.89327146171695
+      ]
+    ],
+    "mt_column_inner_px": 138.9056261869007,
+    "mt_column_samples_px": [
+      126.42071450266792,
+      138.9056261869007,
+      151.3905378711335
+    ],
+    "valid_pair_candidates": 1,
+    "pair_score": 2.4810948568826823,
+    "pair_score_margin": null,
+    "pair_evidence": {
+      "span_fraction": 0.69921875,
+      "coherent_fascicles": 11,
+      "intervening_band_fraction": 0.0,
+      "fascicle_density": 0.07046902672067067
+    },
+    "algorithm": "A_robust_inner_v1",
+    "warnings": [
+      "automatic_anatomy_not_expert_verified"
+    ]
+  }
+]

@@ -1,0 +1,1 @@
+Local research candidate: frozen_tam_threshold, threshold 0.15, geometry locked_pair. Frozen A2 aponeurosis ensemble and ruler calibration; automatic line geometry and recorded fallbacks. Selected using local development/diagnostic labels; 309 images, no manual test-image edits. Public score not yet known.

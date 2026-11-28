@@ -1,0 +1,33 @@
+{
+  "source": "https://osf.io/download/p8r2u/",
+  "n_even_frames": 84,
+  "video_groups": 1,
+  "measurements": "Mean of 3 human raters; even frames only (odd frames interpolated in source)",
+  "mm_per_pixel": 0.128960943257185,
+  "tick_points": [
+    119.5,
+    197.5,
+    274.5,
+    352.5,
+    429.5,
+    507.5
+  ],
+  "tick_unit_mm": 10,
+  "calibration_evidence": "Public frame visible Telemed 0-to-60mm ruler; six internal ticks. Separate from competition A calibration.",
+  "caution": "New video stress test, not verified independent subject holdout. Does not contain MT truth; no artificial MT error reported.",
+  "fixed_configs": {
+    "A": {},
+    "median": {
+      "aggregation": "median"
+    },
+    "consensus": {
+      "aggregation": "consensus"
+    },
+    "weighted_mean": {
+      "aggregation": "weighted_mean"
+    },
+    "quadratic": {
+      "curve": true
+    }
+  }
+}

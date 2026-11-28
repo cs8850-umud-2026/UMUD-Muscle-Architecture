@@ -1,0 +1,6 @@
+Diagnostic pilot, intentionally interrupted after 4 complete epochs.
+Unweighted BCE + Dice, lr 0.0003, seed 2026, same 806/239 cohort.
+Epochs 2-4 produced all-background validation predictions at threshold 0.5.
+A new run from the same initialization seed uses foreground BCE weight 20.
+The pilot is not a completed 40-epoch baseline and is not a fair equal-budget ablation.
+The KeyboardInterrupt in the log records the intentional stop, not a delivery failure.

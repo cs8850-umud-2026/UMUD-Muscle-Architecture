@@ -1,0 +1,16 @@
+{
+  "spec": {
+    "name": "segformer_b0_topology_direction",
+    "kind": "segformer",
+    "enhanced": true,
+    "seed": 42,
+    "epochs": 30,
+    "initialization": "random; HuggingFace Transformers Apache2 implementation, no NVIDIA pretrained weights"
+  },
+  "actual_epochs": 30,
+  "seconds": 1022.6777523750206,
+  "best_checkpoint_metric": 0.14757181703849193,
+  "checkpoint_sha256": "97b32541168165c66a9774d31808344788ce7cf221586ca2b544536d2474af81",
+  "device": "mps",
+  "audit_used_for_training_selection": false
+}

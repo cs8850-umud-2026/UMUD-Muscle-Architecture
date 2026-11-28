@@ -1,0 +1,12 @@
+{
+  "selected_model_policy": "old_local_tta",
+  "combination_policies": [
+    "failure_only",
+    "weak_pair_gate",
+    "agree_blend50",
+    "blend25"
+  ],
+  "selection_basis": "Lowest screened 14-image relative-error development result among non-A2 policies; not leaderboard",
+  "weak_pair_gate": "A2 missing, or A2 margin<.1 and alternative margin>.2 with >=2 accepted fascicles",
+  "agreement_gate": "PA<3deg, FL<15mm, MT<3mm disagreement"
+}

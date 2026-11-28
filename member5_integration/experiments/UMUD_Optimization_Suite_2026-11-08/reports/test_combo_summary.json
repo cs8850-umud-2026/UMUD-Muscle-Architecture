@@ -1,0 +1,34 @@
+[
+  {
+    "variant": "failure_only",
+    "selected_model_policy": "old_local_tta",
+    "n": 309,
+    "used_alternative_images": 0,
+    "sha256": "3df4565af5a3afe48a4e45a2ce17fffa480961417c012ebeb8ffe027a8f47ece",
+    "public_score": null
+  },
+  {
+    "variant": "weak_pair_gate",
+    "selected_model_policy": "old_local_tta",
+    "n": 309,
+    "used_alternative_images": 0,
+    "sha256": "3df4565af5a3afe48a4e45a2ce17fffa480961417c012ebeb8ffe027a8f47ece",
+    "public_score": null
+  },
+  {
+    "variant": "agree_blend50",
+    "selected_model_policy": "old_local_tta",
+    "n": 309,
+    "used_alternative_images": 302,
+    "sha256": "56af6aec0b3939fcf2003403687d73812807bc3aa18a699e40ee0dad0c949081",
+    "public_score": null
+  },
+  {
+    "variant": "blend25",
+    "selected_model_policy": "old_local_tta",
+    "n": 309,
+    "used_alternative_images": 308,
+    "sha256": "07c2e771b7337502acb977af9120046eac1c73abfd35e233c7182efc81e588ef",
+    "public_score": null
+  }
+]

@@ -1,0 +1,44 @@
+[
+  {
+    "policy": "prior_threshold015_free",
+    "balanced_local_score": 0.1872509803896667,
+    "relative_gain_vs_frozen_percent": 11.240003998586767,
+    "relative_gain_vs_prior_locked_percent": 0.8311586245794422,
+    "passes_predeclared_new_method_gate": false
+  },
+  {
+    "policy": "prior_threshold015_locked",
+    "balanced_local_score": 0.1888203772400609,
+    "relative_gain_vs_frozen_percent": 10.496084485451307,
+    "relative_gain_vs_prior_locked_percent": 0.0,
+    "passes_predeclared_new_method_gate": false
+  },
+  {
+    "policy": "reference_0.51346",
+    "balanced_local_score": 0.21096325915414113,
+    "relative_gain_vs_frozen_percent": 0.0,
+    "relative_gain_vs_prior_locked_percent": -11.726955658990335,
+    "passes_predeclared_new_method_gate": false
+  },
+  {
+    "policy": "threshold_consensus",
+    "balanced_local_score": 0.21527178227774263,
+    "relative_gain_vs_frozen_percent": -2.0423097087505004,
+    "relative_gain_vs_prior_locked_percent": -14.008766121705275,
+    "passes_predeclared_new_method_gate": false
+  },
+  {
+    "policy": "guarded_tensor_hybrid",
+    "balanced_local_score": 0.28444101651105924,
+    "relative_gain_vs_frozen_percent": -34.829646475660155,
+    "relative_gain_vs_prior_locked_percent": -50.64105933303424,
+    "passes_predeclared_new_method_gate": false
+  },
+  {
+    "policy": "image_tensor",
+    "balanced_local_score": 0.7869870577592343,
+    "relative_gain_vs_frozen_percent": -273.0446054515204,
+    "relative_gain_vs_prior_locked_percent": -316.79138092107564,
+    "passes_predeclared_new_method_gate": false
+  }
+]

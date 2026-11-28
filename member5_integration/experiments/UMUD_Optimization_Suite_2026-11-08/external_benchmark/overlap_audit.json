@@ -1,0 +1,857 @@
+{
+  "method": "decoded grayscale float32 exact hash + 63-bit DCT perceptual nearest neighbors",
+  "limitation": "No subject IDs. Different crops/rotations/adjacent frames can evade this audit. Perceptual similarity is not proof of identity.",
+  "images": [
+    {
+      "image_id": "im_01_arch",
+      "exact_matches": [],
+      "nearest_phash": [
+        {
+          "path": "apo_imgs_v1/apo_images_new_model_v1/image_1029.tif",
+          "split": "validation",
+          "task": "aponeurosis",
+          "hamming63": 10
+        },
+        {
+          "path": "apo_imgs_v1/apo_images_new_model_v1/image_0432.tif",
+          "split": "validation",
+          "task": "aponeurosis",
+          "hamming63": 14
+        },
+        {
+          "path": "test_images_v2/test_set_v2/IMG_00080.tif",
+          "split": "competition_test",
+          "task": "test",
+          "hamming63": 18
+        }
+      ]
+    },
+    {
+      "image_id": "im_02_arch",
+      "exact_matches": [],
+      "nearest_phash": [
+        {
+          "path": "apo_imgs_v1/apo_images_new_model_v1/image_1045.tif",
+          "split": "train",
+          "task": "aponeurosis",
+          "hamming63": 12
+        },
+        {
+          "path": "apo_imgs_v1/apo_images_new_model_v1/image_1041.tif",
+          "split": "train",
+          "task": "aponeurosis",
+          "hamming63": 16
+        },
+        {
+          "path": "apo_imgs_v1/apo_images_new_model_v1/image_1043.tif",
+          "split": "train",
+          "task": "aponeurosis",
+          "hamming63": 16
+        }
+      ]
+    },
+    {
+      "image_id": "im_03_arch",
+      "exact_matches": [],
+      "nearest_phash": [
+        {
+          "path": "apo_imgs_v1/apo_images_new_model_v1/image_1025.tif",
+          "split": "train",
+          "task": "aponeurosis",
+          "hamming63": 12
+        },
+        {
+          "path": "apo_imgs_v1/apo_images_new_model_v1/image_1032.tif",
+          "split": "train",
+          "task": "aponeurosis",
+          "hamming63": 16
+        },
+        {
+          "path": "apo_imgs_v1/apo_images_new_model_v1/image_1044.tif",
+          "split": "validation",
+          "task": "aponeurosis",
+          "hamming63": 18
+        }
+      ]
+    },
+    {
+      "image_id": "im_04_arch",
+      "exact_matches": [],
+      "nearest_phash": [
+        {
+          "path": "apo_imgs_v1/apo_images_new_model_v1/image_0430.tif",
+          "split": "validation",
+          "task": "aponeurosis",
+          "hamming63": 6
+        },
+        {
+          "path": "test_images_v2/test_set_v2/IMG_00161.tif",
+          "split": "competition_test",
+          "task": "test",
+          "hamming63": 16
+        },
+        {
+          "path": "test_images_v2/test_set_v2/IMG_00162.tif",
+          "split": "competition_test",
+          "task": "test",
+          "hamming63": 16
+        }
+      ]
+    },
+    {
+      "image_id": "im_05_arch",
+      "exact_matches": [],
+      "nearest_phash": [
+        {
+          "path": "apo_imgs_v1/apo_images_new_model_v1/image_1039.tif",
+          "split": "train",
+          "task": "aponeurosis",
+          "hamming63": 8
+        },
+        {
+          "path": "apo_imgs_v1/apo_images_new_model_v1/image_1038.tif",
+          "split": "validation",
+          "task": "aponeurosis",
+          "hamming63": 10
+        },
+        {
+          "path": "apo_imgs_v1/apo_images_new_model_v1/image_1040.tif",
+          "split": "train",
+          "task": "aponeurosis",
+          "hamming63": 12
+        }
+      ]
+    },
+    {
+      "image_id": "im_06_arch",
+      "exact_matches": [],
+      "nearest_phash": [
+        {
+          "path": "fasc_imgs_v1/fasc_images_new_model_v1/image_2220.tif",
+          "split": "train",
+          "task": "fascicle",
+          "hamming63": 12
+        },
+        {
+          "path": "fasc_imgs_v1/fasc_images_new_model_v1/image_2225.tif",
+          "split": "train",
+          "task": "fascicle",
+          "hamming63": 12
+        },
+        {
+          "path": "test_images_v2/test_set_v2/IMG_00264.png",
+          "split": "competition_test",
+          "task": "test",
+          "hamming63": 12
+        }
+      ]
+    },
+    {
+      "image_id": "im_07_arch",
+      "exact_matches": [
+        {
+          "path": "apo_imgs_v1/apo_images_new_model_v1/image_0512.tif",
+          "split": "validation",
+          "task": "aponeurosis"
+        },
+        {
+          "path": "fasc_imgs_v1/fasc_images_new_model_v1/image_2135.tif",
+          "split": "validation",
+          "task": "fascicle"
+        }
+      ],
+      "nearest_phash": [
+        {
+          "path": "apo_imgs_v1/apo_images_new_model_v1/image_0512.tif",
+          "split": "validation",
+          "task": "aponeurosis",
+          "hamming63": 0
+        },
+        {
+          "path": "fasc_imgs_v1/fasc_images_new_model_v1/image_2135.tif",
+          "split": "validation",
+          "task": "fascicle",
+          "hamming63": 0
+        },
+        {
+          "path": "apo_imgs_v1/apo_images_new_model_v1/image_0667.tif",
+          "split": "train",
+          "task": "aponeurosis",
+          "hamming63": 12
+        }
+      ]
+    },
+    {
+      "image_id": "im_08_arch",
+      "exact_matches": [],
+      "nearest_phash": [
+        {
+          "path": "fasc_imgs_v1/fasc_images_new_model_v1/image_2247.tif",
+          "split": "train",
+          "task": "fascicle",
+          "hamming63": 6
+        },
+        {
+          "path": "fasc_imgs_v1/fasc_images_new_model_v1/image_2216.tif",
+          "split": "train",
+          "task": "fascicle",
+          "hamming63": 8
+        },
+        {
+          "path": "fasc_imgs_v1/fasc_images_new_model_v1/image_2245.tif",
+          "split": "train",
+          "task": "fascicle",
+          "hamming63": 8
+        }
+      ]
+    },
+    {
+      "image_id": "im_09_arch",
+      "exact_matches": [],
+      "nearest_phash": [
+        {
+          "path": "apo_imgs_v1/apo_images_new_model_v1/image_0535.tif",
+          "split": "validation",
+          "task": "aponeurosis",
+          "hamming63": 4
+        },
+        {
+          "path": "apo_imgs_v1/apo_images_new_model_v1/image_1007.tif",
+          "split": "train",
+          "task": "aponeurosis",
+          "hamming63": 4
+        },
+        {
+          "path": "fasc_imgs_v1/fasc_images_new_model_v1/image_2153.tif",
+          "split": "validation",
+          "task": "fascicle",
+          "hamming63": 4
+        }
+      ]
+    },
+    {
+      "image_id": "im_10_arch",
+      "exact_matches": [],
+      "nearest_phash": [
+        {
+          "path": "apo_imgs_v1/apo_images_new_model_v1/image_0452.tif",
+          "split": "train",
+          "task": "aponeurosis",
+          "hamming63": 10
+        },
+        {
+          "path": "apo_imgs_v1/apo_images_new_model_v1/image_0447.tif",
+          "split": "train",
+          "task": "aponeurosis",
+          "hamming63": 16
+        },
+        {
+          "path": "apo_imgs_v1/apo_images_new_model_v1/image_0450.tif",
+          "split": "validation",
+          "task": "aponeurosis",
+          "hamming63": 16
+        }
+      ]
+    },
+    {
+      "image_id": "im_11_arch",
+      "exact_matches": [],
+      "nearest_phash": [
+        {
+          "path": "apo_imgs_v1/apo_images_new_model_v1/image_1037.tif",
+          "split": "validation",
+          "task": "aponeurosis",
+          "hamming63": 12
+        },
+        {
+          "path": "test_images_v2/test_set_v2/IMG_00250.tif",
+          "split": "competition_test",
+          "task": "test",
+          "hamming63": 14
+        },
+        {
+          "path": "apo_imgs_v1/apo_images_new_model_v1/image_1030.tif",
+          "split": "train",
+          "task": "aponeurosis",
+          "hamming63": 16
+        }
+      ]
+    },
+    {
+      "image_id": "im_12_arch",
+      "exact_matches": [],
+      "nearest_phash": [
+        {
+          "path": "fasc_imgs_v1/fasc_images_new_model_v1/image_2235.tif",
+          "split": "validation",
+          "task": "fascicle",
+          "hamming63": 6
+        },
+        {
+          "path": "fasc_imgs_v1/fasc_images_new_model_v1/image_2265.tif",
+          "split": "train",
+          "task": "fascicle",
+          "hamming63": 8
+        },
+        {
+          "path": "fasc_imgs_v1/fasc_images_new_model_v1/image_2218.tif",
+          "split": "train",
+          "task": "fascicle",
+          "hamming63": 10
+        }
+      ]
+    },
+    {
+      "image_id": "im_13_arch",
+      "exact_matches": [],
+      "nearest_phash": [
+        {
+          "path": "fasc_imgs_v1/fasc_images_new_model_v1/image_2216.tif",
+          "split": "train",
+          "task": "fascicle",
+          "hamming63": 4
+        },
+        {
+          "path": "fasc_imgs_v1/fasc_images_new_model_v1/image_2199.tif",
+          "split": "train",
+          "task": "fascicle",
+          "hamming63": 8
+        },
+        {
+          "path": "fasc_imgs_v1/fasc_images_new_model_v1/image_2232.tif",
+          "split": "train",
+          "task": "fascicle",
+          "hamming63": 8
+        }
+      ]
+    },
+    {
+      "image_id": "im_14_arch",
+      "exact_matches": [],
+      "nearest_phash": [
+        {
+          "path": "apo_imgs_v1/apo_images_new_model_v1/image_1026.tif",
+          "split": "train",
+          "task": "aponeurosis",
+          "hamming63": 14
+        },
+        {
+          "path": "apo_imgs_v1/apo_images_new_model_v1/image_1027.tif",
+          "split": "train",
+          "task": "aponeurosis",
+          "hamming63": 18
+        },
+        {
+          "path": "apo_imgs_v1/apo_images_new_model_v1/image_1046.tif",
+          "split": "train",
+          "task": "aponeurosis",
+          "hamming63": 18
+        }
+      ]
+    },
+    {
+      "image_id": "im_15_arch",
+      "exact_matches": [],
+      "nearest_phash": [
+        {
+          "path": "apo_imgs_v1/apo_images_new_model_v1/image_0432.tif",
+          "split": "validation",
+          "task": "aponeurosis",
+          "hamming63": 18
+        },
+        {
+          "path": "apo_imgs_v1/apo_images_new_model_v1/image_0500.tif",
+          "split": "train",
+          "task": "aponeurosis",
+          "hamming63": 18
+        },
+        {
+          "path": "apo_imgs_v1/apo_images_new_model_v1/image_0590.tif",
+          "split": "validation",
+          "task": "aponeurosis",
+          "hamming63": 18
+        }
+      ]
+    },
+    {
+      "image_id": "im_16_arch",
+      "exact_matches": [],
+      "nearest_phash": [
+        {
+          "path": "apo_imgs_v1/apo_images_new_model_v1/image_1030.tif",
+          "split": "train",
+          "task": "aponeurosis",
+          "hamming63": 14
+        },
+        {
+          "path": "apo_imgs_v1/apo_images_new_model_v1/image_1035.tif",
+          "split": "train",
+          "task": "aponeurosis",
+          "hamming63": 14
+        },
+        {
+          "path": "apo_imgs_v1/apo_images_new_model_v1/image_1036.tif",
+          "split": "train",
+          "task": "aponeurosis",
+          "hamming63": 16
+        }
+      ]
+    },
+    {
+      "image_id": "im_17_arch",
+      "exact_matches": [],
+      "nearest_phash": [
+        {
+          "path": "apo_imgs_v1/apo_images_new_model_v1/image_1026.tif",
+          "split": "train",
+          "task": "aponeurosis",
+          "hamming63": 16
+        },
+        {
+          "path": "apo_imgs_v1/apo_images_new_model_v1/image_1041.tif",
+          "split": "train",
+          "task": "aponeurosis",
+          "hamming63": 20
+        },
+        {
+          "path": "apo_imgs_v1/apo_images_new_model_v1/image_1045.tif",
+          "split": "train",
+          "task": "aponeurosis",
+          "hamming63": 20
+        }
+      ]
+    },
+    {
+      "image_id": "im_18_arch",
+      "exact_matches": [],
+      "nearest_phash": [
+        {
+          "path": "apo_imgs_v1/apo_images_new_model_v1/image_0435.tif",
+          "split": "validation",
+          "task": "aponeurosis",
+          "hamming63": 10
+        },
+        {
+          "path": "test_images_v2/test_set_v2/IMG_00146.tif",
+          "split": "competition_test",
+          "task": "test",
+          "hamming63": 18
+        },
+        {
+          "path": "test_images_v2/test_set_v2/IMG_00147.tif",
+          "split": "competition_test",
+          "task": "test",
+          "hamming63": 18
+        }
+      ]
+    },
+    {
+      "image_id": "im_19_arch",
+      "exact_matches": [],
+      "nearest_phash": [
+        {
+          "path": "fasc_imgs_v1/fasc_images_new_model_v1/image_2185.tif",
+          "split": "validation",
+          "task": "fascicle",
+          "hamming63": 6
+        },
+        {
+          "path": "fasc_imgs_v1/fasc_images_new_model_v1/image_2184.tif",
+          "split": "train",
+          "task": "fascicle",
+          "hamming63": 14
+        },
+        {
+          "path": "fasc_imgs_v1/fasc_images_new_model_v1/image_2188.tif",
+          "split": "train",
+          "task": "fascicle",
+          "hamming63": 14
+        }
+      ]
+    },
+    {
+      "image_id": "im_20_arch",
+      "exact_matches": [],
+      "nearest_phash": [
+        {
+          "path": "apo_imgs_v1/apo_images_new_model_v1/image_1045.tif",
+          "split": "train",
+          "task": "aponeurosis",
+          "hamming63": 10
+        },
+        {
+          "path": "apo_imgs_v1/apo_images_new_model_v1/image_1043.tif",
+          "split": "train",
+          "task": "aponeurosis",
+          "hamming63": 14
+        },
+        {
+          "path": "apo_imgs_v1/apo_images_new_model_v1/image_1041.tif",
+          "split": "train",
+          "task": "aponeurosis",
+          "hamming63": 16
+        }
+      ]
+    },
+    {
+      "image_id": "im_21_arch",
+      "exact_matches": [],
+      "nearest_phash": [
+        {
+          "path": "apo_imgs_v1/apo_images_new_model_v1/image_1033.tif",
+          "split": "train",
+          "task": "aponeurosis",
+          "hamming63": 12
+        },
+        {
+          "path": "apo_imgs_v1/apo_images_new_model_v1/image_1031.tif",
+          "split": "train",
+          "task": "aponeurosis",
+          "hamming63": 14
+        },
+        {
+          "path": "apo_imgs_v1/apo_images_new_model_v1/image_1034.tif",
+          "split": "train",
+          "task": "aponeurosis",
+          "hamming63": 14
+        }
+      ]
+    },
+    {
+      "image_id": "im_22_arch",
+      "exact_matches": [],
+      "nearest_phash": [
+        {
+          "path": "fasc_imgs_v1/fasc_images_new_model_v1/image_2198.tif",
+          "split": "train",
+          "task": "fascicle",
+          "hamming63": 6
+        },
+        {
+          "path": "fasc_imgs_v1/fasc_images_new_model_v1/image_2231.tif",
+          "split": "train",
+          "task": "fascicle",
+          "hamming63": 10
+        },
+        {
+          "path": "fasc_imgs_v1/fasc_images_new_model_v1/image_2251.tif",
+          "split": "train",
+          "task": "fascicle",
+          "hamming63": 10
+        }
+      ]
+    },
+    {
+      "image_id": "im_23_arch",
+      "exact_matches": [],
+      "nearest_phash": [
+        {
+          "path": "test_images_v2/test_set_v2/IMG_00076.tif",
+          "split": "competition_test",
+          "task": "test",
+          "hamming63": 16
+        },
+        {
+          "path": "test_images_v2/test_set_v2/IMG_00080.tif",
+          "split": "competition_test",
+          "task": "test",
+          "hamming63": 18
+        },
+        {
+          "path": "test_images_v2/test_set_v2/IMG_00079.tif",
+          "split": "competition_test",
+          "task": "test",
+          "hamming63": 18
+        }
+      ]
+    },
+    {
+      "image_id": "im_24_arch",
+      "exact_matches": [],
+      "nearest_phash": [
+        {
+          "path": "test_images_v2/test_set_v2/IMG_00076.tif",
+          "split": "competition_test",
+          "task": "test",
+          "hamming63": 16
+        },
+        {
+          "path": "test_images_v2/test_set_v2/IMG_00080.tif",
+          "split": "competition_test",
+          "task": "test",
+          "hamming63": 18
+        },
+        {
+          "path": "test_images_v2/test_set_v2/IMG_00079.tif",
+          "split": "competition_test",
+          "task": "test",
+          "hamming63": 18
+        }
+      ]
+    },
+    {
+      "image_id": "im_25_arch",
+      "exact_matches": [],
+      "nearest_phash": [
+        {
+          "path": "fasc_imgs_v1/fasc_images_new_model_v1/image_2232.tif",
+          "split": "train",
+          "task": "fascicle",
+          "hamming63": 4
+        },
+        {
+          "path": "fasc_imgs_v1/fasc_images_new_model_v1/image_2216.tif",
+          "split": "train",
+          "task": "fascicle",
+          "hamming63": 6
+        },
+        {
+          "path": "fasc_imgs_v1/fasc_images_new_model_v1/image_2234.tif",
+          "split": "train",
+          "task": "fascicle",
+          "hamming63": 6
+        }
+      ]
+    },
+    {
+      "image_id": "im_26_arch",
+      "exact_matches": [],
+      "nearest_phash": [
+        {
+          "path": "fasc_imgs_v1/fasc_images_new_model_v1/image_2231.tif",
+          "split": "train",
+          "task": "fascicle",
+          "hamming63": 6
+        },
+        {
+          "path": "fasc_imgs_v1/fasc_images_new_model_v1/image_2251.tif",
+          "split": "train",
+          "task": "fascicle",
+          "hamming63": 6
+        },
+        {
+          "path": "fasc_imgs_v1/fasc_images_new_model_v1/image_2244.tif",
+          "split": "train",
+          "task": "fascicle",
+          "hamming63": 8
+        }
+      ]
+    },
+    {
+      "image_id": "im_27_arch",
+      "exact_matches": [],
+      "nearest_phash": [
+        {
+          "path": "apo_imgs_v1/apo_images_new_model_v1/image_1031.tif",
+          "split": "train",
+          "task": "aponeurosis",
+          "hamming63": 10
+        },
+        {
+          "path": "apo_imgs_v1/apo_images_new_model_v1/image_1032.tif",
+          "split": "train",
+          "task": "aponeurosis",
+          "hamming63": 10
+        },
+        {
+          "path": "apo_imgs_v1/apo_images_new_model_v1/image_0449.tif",
+          "split": "train",
+          "task": "aponeurosis",
+          "hamming63": 14
+        }
+      ]
+    },
+    {
+      "image_id": "im_28_arch",
+      "exact_matches": [],
+      "nearest_phash": [
+        {
+          "path": "fasc_imgs_v1/fasc_images_new_model_v1/image_2191.tif",
+          "split": "train",
+          "task": "fascicle",
+          "hamming63": 4
+        },
+        {
+          "path": "fasc_imgs_v1/fasc_images_new_model_v1/image_2185.tif",
+          "split": "validation",
+          "task": "fascicle",
+          "hamming63": 10
+        },
+        {
+          "path": "fasc_imgs_v1/fasc_images_new_model_v1/image_2211.tif",
+          "split": "validation",
+          "task": "fascicle",
+          "hamming63": 12
+        }
+      ]
+    },
+    {
+      "image_id": "im_29_arch",
+      "exact_matches": [],
+      "nearest_phash": [
+        {
+          "path": "apo_imgs_v1/apo_images_new_model_v1/image_1041.tif",
+          "split": "train",
+          "task": "aponeurosis",
+          "hamming63": 8
+        },
+        {
+          "path": "apo_imgs_v1/apo_images_new_model_v1/image_1042.tif",
+          "split": "train",
+          "task": "aponeurosis",
+          "hamming63": 10
+        },
+        {
+          "path": "apo_imgs_v1/apo_images_new_model_v1/image_1030.tif",
+          "split": "train",
+          "task": "aponeurosis",
+          "hamming63": 18
+        }
+      ]
+    },
+    {
+      "image_id": "im_30_arch",
+      "exact_matches": [],
+      "nearest_phash": [
+        {
+          "path": "fasc_imgs_v1/fasc_images_new_model_v1/image_2210.tif",
+          "split": "train",
+          "task": "fascicle",
+          "hamming63": 2
+        },
+        {
+          "path": "fasc_imgs_v1/fasc_images_new_model_v1/image_2189.tif",
+          "split": "train",
+          "task": "fascicle",
+          "hamming63": 14
+        },
+        {
+          "path": "fasc_imgs_v1/fasc_images_new_model_v1/image_2201.tif",
+          "split": "train",
+          "task": "fascicle",
+          "hamming63": 14
+        }
+      ]
+    },
+    {
+      "image_id": "im_31_arch",
+      "exact_matches": [],
+      "nearest_phash": [
+        {
+          "path": "test_images_v2/test_set_v2/IMG_00244.tif",
+          "split": "competition_test",
+          "task": "test",
+          "hamming63": 18
+        },
+        {
+          "path": "test_images_v2/test_set_v2/IMG_00076.tif",
+          "split": "competition_test",
+          "task": "test",
+          "hamming63": 18
+        },
+        {
+          "path": "test_images_v2/test_set_v2/IMG_00230.tif",
+          "split": "competition_test",
+          "task": "test",
+          "hamming63": 20
+        }
+      ]
+    },
+    {
+      "image_id": "im_32_arch",
+      "exact_matches": [],
+      "nearest_phash": [
+        {
+          "path": "apo_imgs_v1/apo_images_new_model_v1/image_0997.tif",
+          "split": "train",
+          "task": "aponeurosis",
+          "hamming63": 14
+        },
+        {
+          "path": "apo_imgs_v1/apo_images_new_model_v1/image_0445.tif",
+          "split": "validation",
+          "task": "aponeurosis",
+          "hamming63": 22
+        },
+        {
+          "path": "apo_imgs_v1/apo_images_new_model_v1/image_0653.tif",
+          "split": "validation",
+          "task": "aponeurosis",
+          "hamming63": 22
+        }
+      ]
+    },
+    {
+      "image_id": "im_33_arch",
+      "exact_matches": [],
+      "nearest_phash": [
+        {
+          "path": "apo_imgs_v1/apo_images_new_model_v1/image_1037.tif",
+          "split": "validation",
+          "task": "aponeurosis",
+          "hamming63": 12
+        },
+        {
+          "path": "apo_imgs_v1/apo_images_new_model_v1/image_1035.tif",
+          "split": "train",
+          "task": "aponeurosis",
+          "hamming63": 14
+        },
+        {
+          "path": "apo_imgs_v1/apo_images_new_model_v1/image_1036.tif",
+          "split": "train",
+          "task": "aponeurosis",
+          "hamming63": 14
+        }
+      ]
+    },
+    {
+      "image_id": "im_34_arch",
+      "exact_matches": [],
+      "nearest_phash": [
+        {
+          "path": "apo_imgs_v1/apo_images_new_model_v1/image_1025.tif",
+          "split": "train",
+          "task": "aponeurosis",
+          "hamming63": 12
+        },
+        {
+          "path": "apo_imgs_v1/apo_images_new_model_v1/image_1032.tif",
+          "split": "train",
+          "task": "aponeurosis",
+          "hamming63": 14
+        },
+        {
+          "path": "apo_imgs_v1/apo_images_new_model_v1/image_1031.tif",
+          "split": "train",
+          "task": "aponeurosis",
+          "hamming63": 16
+        }
+      ]
+    },
+    {
+      "image_id": "im_35_arch",
+      "exact_matches": [],
+      "nearest_phash": [
+        {
+          "path": "apo_imgs_v1/apo_images_new_model_v1/image_1030.tif",
+          "split": "train",
+          "task": "aponeurosis",
+          "hamming63": 12
+        },
+        {
+          "path": "apo_imgs_v1/apo_images_new_model_v1/image_1031.tif",
+          "split": "train",
+          "task": "aponeurosis",
+          "hamming63": 18
+        },
+        {
+          "path": "apo_imgs_v1/apo_images_new_model_v1/image_1035.tif",
+          "split": "train",
+          "task": "aponeurosis",
+          "hamming63": 18
+        }
+      ]
+    }
+  ]
+}

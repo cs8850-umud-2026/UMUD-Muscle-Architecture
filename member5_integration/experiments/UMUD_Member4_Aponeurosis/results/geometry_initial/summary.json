@@ -1,0 +1,66 @@
+{
+  "aponeurosis": {
+    "validation_n": 71,
+    "unique_validation_pixel_hashes": 70,
+    "selected_epoch": 34,
+    "network_256_dice": 0.7863441042169194,
+    "original_resolution_mean_dice": 0.7800142482571021,
+    "original_resolution_mean_iou": 0.6552011634420838,
+    "opencv_same_images_mean_dice": 0.37159744369205455,
+    "opencv_same_images_mean_iou": 0.24329886312622556,
+    "mean_paired_dice_difference": 0.40841680456504775,
+    "equal_pixel_group_weight_unet_dice": 0.778811130443249,
+    "equal_pixel_group_weight_opencv_dice": 0.3685916158240196,
+    "descriptive_pixel_group_bootstrap_difference_ci95": [
+      0.36638068492544446,
+      0.4544041876905917
+    ],
+    "checkpoint_sha256": "a069a2c2a4f15d74def9874a4d5ffe759334e28ce1dd721ab9c805e8abc60001"
+  },
+  "fascicle": {
+    "validation_n": 239,
+    "unique_validation_pixel_hashes": 155,
+    "selected_epoch": 23,
+    "network_256_dice": 0.28498629814161913,
+    "original_resolution_mean_dice": 0.25888284205493034,
+    "original_resolution_mean_iou": 0.15078250970898027,
+    "opencv_same_images_mean_dice": 0.0640591865346882,
+    "opencv_same_images_mean_iou": 0.033814816478100695,
+    "mean_paired_dice_difference": 0.19482365552024214,
+    "equal_pixel_group_weight_unet_dice": 0.2758265571514844,
+    "equal_pixel_group_weight_opencv_dice": 0.0758228597677378,
+    "descriptive_pixel_group_bootstrap_difference_ci95": [
+      0.1887675540402051,
+      0.2112509382767304
+    ],
+    "checkpoint_sha256": "1d02da9630ab3d1f92bce877c28719e475ad3813a8eb1dcdd15ea0ea662664eb"
+  },
+  "test": {
+    "n": 309,
+    "status_counts": {
+      "candidate_geometry_requires_review": 76,
+      "missing_aponeurosis_pair": 219,
+      "thickness_only_no_usable_fascicle": 14
+    },
+    "multiple_boundary_pair_candidates": 10,
+    "with_all_three_candidate_measurements": 76,
+    "physical_units_available": false,
+    "official_submission_created": false,
+    "official_score": null,
+    "opencv_common_geometry_status_counts": {
+      "missing_aponeurosis_pair": 300,
+      "candidate_geometry_requires_review": 4,
+      "thickness_only_no_usable_fascicle": 5
+    }
+  },
+  "limitations": [
+    "Validation selected checkpoint; not independent final test performance.",
+    "Dimension-matched cohort, non-expert sampled alignment screen, unknown subject independence.",
+    "Original-resolution metrics and 256x256 metrics differ; compare only matching resolution/cohort.",
+    "OpenCV comparison uses the identical original-resolution target and images, but development histories differ.",
+    "PA is image-space angle; FL/MT are pixels until spacing is known.",
+    "Geometry is heuristic candidate extraction; a numeric output does not establish anatomical correctness.",
+    "Test data have no supplied geometry ground truth here; this is not official UMUD evaluation."
+  ],
+  "evaluation_seconds": 32.30802479100021
+}

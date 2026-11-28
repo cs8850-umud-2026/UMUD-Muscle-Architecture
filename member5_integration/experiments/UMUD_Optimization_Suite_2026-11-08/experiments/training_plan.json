@@ -1,0 +1,35 @@
+{
+  "specs": [
+    {
+      "name": "local_aug_boundary",
+      "kind": "local",
+      "initialize": "aponeurosis_best.pt",
+      "lr": 0.0001,
+      "seed": 2026
+    },
+    {
+      "name": "resnet_aug_boundary",
+      "kind": "unet",
+      "initialize": "aponeurosis_resnet34_best.pt",
+      "lr": 0.0001,
+      "seed": 2027
+    },
+    {
+      "name": "deeplab_resnet34",
+      "kind": "deeplab",
+      "initialize": "imagenet",
+      "lr": 0.0003,
+      "seed": 2026
+    }
+  ],
+  "epochs": 40,
+  "input_size": 384,
+  "batch": 8,
+  "split": [
+    245,
+    71
+  ],
+  "augmentation": "hflip .5; affine .7: rotation +/-5deg, scale .93-1.07, shift +/-3.5%; gamma .8-1.2, Gaussian noise .015",
+  "loss": "BCE weighted 4x on 5-pixel mask contour + soft Dice",
+  "selection": "best mean validation Dice@.5; training protocol experiment, not pure architecture ablation"
+}

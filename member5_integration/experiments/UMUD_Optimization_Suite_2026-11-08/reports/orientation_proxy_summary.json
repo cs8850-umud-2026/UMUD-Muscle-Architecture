@@ -1,0 +1,13 @@
+{
+  "A": {
+    "common_n": 227,
+    "mean_abs_orientation_error_deg": 1.654242035586974,
+    "median_abs_orientation_error_deg": 1.0687638302117364
+  },
+  "consensus": {
+    "common_n": 227,
+    "mean_abs_orientation_error_deg": 1.5220629618792831,
+    "median_abs_orientation_error_deg": 0.8023419080924139
+  },
+  "scope": "239 existing validation images screened; GT annotation PCA requires elongated components. Conditional on usable target and predicted directions. This is a mask-derived image-orientation proxy, not PA ground truth. No local fascicle backup used."
+}

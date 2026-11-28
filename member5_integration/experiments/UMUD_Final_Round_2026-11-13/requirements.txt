@@ -1,0 +1,6 @@
+# Core feature replay/extraction/report environment. Inherited pipeline recheck uses its existing environment.
+numpy==2.5.4
+Pillow==13.0.0
+opencv-python-headless==5.0.0.93
+openpyxl==3.1.5
+matplotlib==3.11.2

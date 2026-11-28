@@ -1,0 +1,36 @@
+{
+  "criterion": "newly trained single-model balanced diagnostic gain >=2%, decided before audit",
+  "local_gain": -0.04293792016519271,
+  "parent": {
+    "policy": "resnet34_imagebalanced_topology_direction",
+    "geometry": "locked_probability_refine",
+    "balanced_diagnostic_objective": 0.2200215827334905,
+    "all34": {
+      "cohort": "all_diagnostic",
+      "policy": "resnet34_imagebalanced_topology_direction",
+      "geometry": "locked_probability_refine",
+      "n": 34,
+      "pa_mae_deg": 1.229810102416883,
+      "fl_mae_mm": 5.886105470100665,
+      "mt_mae_mm": 0.4988408291966716,
+      "diagnostic_mean_relative_error": 0.06281280391775652,
+      "official_formula_local_score": 0.28725268540783144,
+      "fallback_values": 6
+    },
+    "screened14": {
+      "cohort": "screened_diagnostic",
+      "policy": "resnet34_imagebalanced_topology_direction",
+      "geometry": "locked_probability_refine",
+      "n": 14,
+      "pa_mae_deg": 0.6398664283368325,
+      "fl_mae_mm": 3.1668067471840424,
+      "mt_mae_mm": 0.26347859899159715,
+      "diagnostic_mean_relative_error": 0.03946365824676169,
+      "official_formula_local_score": 0.15279048005914958,
+      "fallback_values": 6
+    }
+  },
+  "audit_used": false,
+  "status": "skipped",
+  "reason": "No new single-model candidate passed predeclared improvement gate."
+}

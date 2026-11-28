@@ -1,0 +1,68 @@
+[
+  {
+    "id": "A2_consensus",
+    "file": "submission_01_A2_consensus.csv",
+    "source": "experiments/test_geometry/consensus_angle",
+    "model_policy": null,
+    "mask_dir": "frozen_inputs/local_aponeurosis_test_masks",
+    "fallback": "reference_A/submission.csv",
+    "sha256": "3df4565af5a3afe48a4e45a2ce17fffa480961417c012ebeb8ffe027a8f47ece",
+    "public_score": null,
+    "geometry": {
+      "aggregation": "consensus"
+    }
+  },
+  {
+    "id": "A2_aponeurosis_ensemble",
+    "file": "submission_02_A2_aponeurosis_ensemble.csv",
+    "source": "experiments/test_model/ensemble_old_resnet_aug_boundary",
+    "model_policy": "ensemble_old_resnet_aug_boundary",
+    "mask_dir": "candidate_masks/ensemble",
+    "fallback": "submissions/submission_01_A2_consensus.csv",
+    "sha256": "010de4c7aca0d0c57a640e80525352ff0ffd0bc09651423c76e1f7c7391dde7a",
+    "public_score": null,
+    "geometry": {
+      "aggregation": "consensus"
+    },
+    "probability_policy": {
+      "policy": [
+        [
+          "old_local",
+          true,
+          0.5
+        ],
+        [
+          "resnet_aug_boundary",
+          true,
+          0.5
+        ]
+      ],
+      "threshold": 0.5,
+      "validation_dice": 0.8099135828069937
+    }
+  },
+  {
+    "id": "A2_flip_TTA",
+    "file": "submission_03_A2_flip_TTA.csv",
+    "source": "experiments/test_model/old_local_tta",
+    "model_policy": "old_local_tta",
+    "mask_dir": "candidate_masks/tta",
+    "fallback": "submissions/submission_01_A2_consensus.csv",
+    "sha256": "2e3c2a4e00848744751fe41a7a41f630e9c3a9a6678b49ff1d7fda8860cd2218",
+    "public_score": null,
+    "geometry": {
+      "aggregation": "consensus"
+    },
+    "probability_policy": {
+      "policy": [
+        [
+          "old_local",
+          true,
+          1.0
+        ]
+      ],
+      "threshold": 0.5,
+      "validation_dice": 0.7808785514986352
+    }
+  }
+]

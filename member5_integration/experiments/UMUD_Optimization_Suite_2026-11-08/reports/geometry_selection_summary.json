@@ -1,0 +1,23 @@
+{
+  "all_diagnostic": {
+    "n": 34,
+    "selected_counts": {
+      "weighted_mean": 27,
+      "trimmed_mean_ROI": 5,
+      "consensus_angle": 1,
+      "median_ROI": 1
+    },
+    "selected_mean_relative_error": 0.06761249401561319,
+    "A_mean_relative_error": 0.07814218843112293
+  },
+  "screened": {
+    "n": 14,
+    "selected_counts": {
+      "consensus_angle": 12,
+      "weighted_mean": 2
+    },
+    "selected_mean_relative_error": 0.051183996669848,
+    "A_mean_relative_error": 0.08223953031082407
+  },
+  "limitation": "Development-set LOO selection sensitivity only. Algorithms were developed with these public images; unknown subject dependence remains. Relative error is our transparent selection proxy, NOT the official UMUD score."
+}

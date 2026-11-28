@@ -1,0 +1,128 @@
+{
+  "target_public_score": 0.4,
+  "target_not_guarantee": true,
+  "frozen_public_reference": 0.51346,
+  "public_score_source": "previous user-supplied Kaggle result",
+  "selection": "New conservative split unions original candidate similarity groups, exact image pixel hashes, and adjacent filename blocks of 50. Entire unions assigned to training/development/audit before training. This is NOT verified subject/source separation. Existing Tam was trained on some new development/audit images, so frozen baseline is an advantaged historical comparator; scratch U-Net is matched split control. Public benchmark was previously used and is diagnostic only.",
+  "models": [
+    {
+      "name": "unet_control",
+      "kind": "tam",
+      "enhanced": false,
+      "seed": 42,
+      "epochs": 30
+    },
+    {
+      "name": "unet_topology_direction",
+      "kind": "tam",
+      "enhanced": true,
+      "seed": 42,
+      "epochs": 30
+    },
+    {
+      "name": "resnet34_topology_direction",
+      "kind": "resnet",
+      "enhanced": true,
+      "seed": 42,
+      "epochs": 30
+    },
+    {
+      "name": "segformer_b0_topology_direction",
+      "kind": "segformer",
+      "enhanced": true,
+      "seed": 42,
+      "epochs": 30,
+      "initialization": "random; HuggingFace Transformers Apache2 implementation, no NVIDIA pretrained weights"
+    },
+    {
+      "name": "segformer_pvtv2_b0_topology_direction",
+      "kind": "pvt",
+      "enhanced": true,
+      "seed": 42,
+      "epochs": 30,
+      "initialization": "ImageNet1k PVTv2-B0 Apache2; SMP SegFormer decoder, not original MiT encoder"
+    },
+    {
+      "name": "resnet34_imagebalanced_topology_direction",
+      "kind": "resnet",
+      "enhanced": true,
+      "seed": 42,
+      "epochs": 30,
+      "sampler": "inverse exact image hash frequency, replacement, 755 draws per epoch"
+    }
+  ],
+  "input_size": 512,
+  "batch_size": 4,
+  "early_stop": "patience 8 after minimum 20 epochs; max 30",
+  "loss": "0.5 BCE + soft Dice; enhanced adds 0.15 soft skeleton connectivity loss and 0.1 masked cos(2theta)/sin(2theta) direction regression",
+  "thresholds": [
+    0.05,
+    0.1,
+    0.15,
+    0.25,
+    0.35,
+    0.45,
+    0.55,
+    0.65,
+    0.75
+  ],
+  "frozen_calibration": true,
+  "training_data_policy": "Only dimension matched pairs. Recover excluded images only if source correspondence independently verified; never arbitrary resizing.",
+  "ensemble_policies": "Before final benchmark/audit: all6 new variants equal; best2 and best3 distinct newly trained variants ranked by development objective, equal weight (best TTA choice per model); old50+best2 each25; old75/new winner25, old50/new winner50. Thresholds development-selected. Never select weights from Kaggle scores.",
+  "no_auto_submission": true,
+  "split_counts": {
+    "train": 755,
+    "development": 145,
+    "audit": 145
+  },
+  "split_change": "Two initialization-only pilots stopped before any completed epoch/checkpoint to establish conservative grouping. Original split retained in split column. Giant connected group assigned to training; smaller groups balanced to development/audit.",
+  "split_groups": {
+    "image_0371.tif": {
+      "n": 755,
+      "phase": "train"
+    },
+    "image_1601.tif": {
+      "n": 25,
+      "phase": "audit"
+    },
+    "image_1651.tif": {
+      "n": 25,
+      "phase": "development"
+    },
+    "image_1701.tif": {
+      "n": 25,
+      "phase": "audit"
+    },
+    "image_1751.tif": {
+      "n": 25,
+      "phase": "development"
+    },
+    "image_1801.tif": {
+      "n": 4,
+      "phase": "audit"
+    },
+    "image_2109.tif": {
+      "n": 91,
+      "phase": "audit"
+    },
+    "image_2200.tif": {
+      "n": 95,
+      "phase": "development"
+    }
+  },
+  "cache_precision": "float32; fp16 reference inference pilot archived separately and not used for final selection. Frozen Tam baseline uses original exported binary masks on benchmark/test to isolate geometry from numerical threshold jitter.",
+  "measurement_selection": "After verifying organizer notebook v9, rank by equal average of local official-formula scores on all34 and screened14 diagnostics, before audit. Formula uses tolerance 6deg/12mm/3mm +1e-6 normalized MedAE +1e-9 normalized RMSE. Neither local cohort is independent or identical to hidden Kaggle test.",
+  "conditional_refit": "Before any audit readout, if best newly-trained single-model policy beats frozen reference balanced diagnostic score by at least 2%, fine-tune that checkpoint on train+development (900) for fixed 10 epochs, lr5e-5; preserve audit145. Threshold/TTA inherited unchanged, add a fixed50/50 old-model blend. Otherwise record skip. This rule set before new model benchmark predictions.",
+  "license_adjustment": "Made before any Transformer training and before final benchmark/audit selection. Original SMP MiT encoder excluded due NVIDIA noncommercial code/weight license. Both actual SegFormer random-init and pretrained PVTv2 SegFormer-decoder comparison will train.",
+  "multiscale": "Fixed average512/768 on development-selected NEW model, using inherited TTA flag, threshold selected on development; CPU fp32. Set before first final new model benchmark/audit selection. No audit labels or leaderboard feedback.",
+  "duplicate_balance_experiment": "Added after within-training duplicate audit and before any final new-model benchmark/audit: 755 rows represent412 distinct images. Same ResNet34 protocol, only sampling weights differ. Preserve all annotations and prior control.",
+  "initial_thresholds": [
+    0.15,
+    0.25,
+    0.35,
+    0.45,
+    0.55
+  ],
+  "threshold_grid_expansion": "Initial development-only sweep put every new single-model optimum at lower bound0.15 and old TTA at upper0.55. Expanded once to0.05..0.75 before ANY final new-model scalar benchmark or audit. Preserve narrow-grid development pilot. No leaderboard feedback.",
+  "old_model_controls": "Before scalar benchmark/audit, separate old model threshold-only search from fixed0.25 horizontal TTA, in addition to frozen original0.25 masks and development-tuned TTA. This distinguishes threshold effect from TTA effect; no weight update."
+}
