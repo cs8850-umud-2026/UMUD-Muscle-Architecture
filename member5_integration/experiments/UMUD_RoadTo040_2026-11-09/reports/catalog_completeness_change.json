@@ -1,0 +1,5 @@
+{
+  "previous_candidates_unchanged": true,
+  "addition": "Standard ResNet34 and fixed-pair alternative exported from already locked pre-audit ranking entries",
+  "no_parameter_or_ranking_changes": true
+}

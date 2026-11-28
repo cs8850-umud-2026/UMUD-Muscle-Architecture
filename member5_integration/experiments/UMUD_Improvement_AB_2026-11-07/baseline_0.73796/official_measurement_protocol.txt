@@ -1,0 +1,65 @@
+Kaggle uses cookies from Google to deliver and enhance the quality of its services and to analyze traffic.
+Learn more
+OK, Got it.
+Paul Ritsche · Community Prediction Competition · 8 days to go
+Submit Prediction
+more_horiz
+UMUD Challenge: Muscle Architecture in Ultrasound Data
+
+Retrieve information of muscle thickness, pennation angle and fascicle from ultrasound (video) frames using fully automated approaches.
+
+Overview
+Data
+Code
+Models
+Discussion
+Leaderboard
+Rules
+Team
+Submissions
+Amineeee · 65th in this Competition · Posted 4 days ago
+arrow_drop_up
+0
+more_vert
+Measurement protocol: image frame, Lumify scaling and FL/PA
+
+Hi Paul,
+
+Thanks for your help. Could you clarify these protocol details? We are not requesting any individual test values or annotations.
+
+Image frame and calibration. For Siemens Juniper, Telemed ArtUS and Philips Lumify, did you measure the distributed test_images_v2 files, pre-resize originals, or another version? For each device, could you give the measured image dimensions and say whether the vertical-ruler mm/pixel was applied to both axes or separate x/y scales were used? Were PA, FL and MT measured in the same frame?
+
+Lumify PNGs. Do the distributed PNGs have equal horizontal and vertical physical pixel spacing? If not, what x:y scale ratio applies?
+
+FL and PA. Is each FL a single straight fascicle line extrapolated to both aponeuroses? Is PA measured from that same long line, or from a separately drawn short segment at the deep insertion? Are FL and PA based on the same three fascicles?
+
+Public OSF benchmark. In Results_benchmark_architecture_v0.1.0.xlsx, which rater column, R1–R7, is yours?
+
+Brief answers would be very helpful. Thanks!
+
+add_reaction
+React
+
+Please verify your phone number to reply to this topic.
+
+comment
+1 Comment
+Hotness
+Paul Ritsche
+
+Competition Host
+
+Posted a day ago
+
+arrow_drop_up
+0
+more_vert
+
+Hi @uraiji
+
+FL, PA, MT were measured on the same image (as described in the methods) on the original scale. As stated on your other question, we used the vertical scaling ruler.
+During manual annotation, we assumed that they have. There is no horizontal ruler indicating otherwise.
+Please read the description of the challenge and have a look at the example image describing the methodology.
+Telling you this will likely make you overfit your model, so I will refrain from doing so.
+
+BW, Paul

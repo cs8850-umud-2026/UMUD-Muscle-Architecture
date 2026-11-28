@@ -1,0 +1,17 @@
+{
+  "python": "3.12.14",
+  "machine": "Apple M4 Pro, 24 GiB unified memory",
+  "dependencies": {
+    "torch": "2.14.1",
+    "numpy": "2.5.4",
+    "pillow": "13.0.0",
+    "opencv-python-headless": "5.0.0.93",
+    "matplotlib": "3.11.2"
+  },
+  "member3_notebook_sha256": "691caafe7705015ef798806ae2915b2aba879e3a69db2849f773f94dbf825782",
+  "architecture_source_commit": "6cc61071011d9b0b43d3bb492e7ce5ead8f35189",
+  "original_member3_weights_available": false,
+  "member4_original_artifacts_available": false,
+  "local_backup_training_authorized": true,
+  "prior_opencv_package_modified": false
+}

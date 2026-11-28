@@ -1,0 +1,219 @@
+[
+  {
+    "family": "model",
+    "variant": "deeplab_resnet34",
+    "n": 309,
+    "sha256": "f56927601bf27cb63f2fceb07bc373d28b9b41063471e039dd5b8165bed85d91",
+    "flags": {
+      "pa_deg_A2_fallback": 9,
+      "fl_mm_A2_fallback": 9,
+      "mt_mm_A2_fallback": 3
+    },
+    "changed_vs_A": 308,
+    "public_score": null,
+    "fallback_reference": "A2 consensus"
+  },
+  {
+    "family": "model",
+    "variant": "deeplab_resnet34_tta",
+    "n": 309,
+    "sha256": "52b178346147d7512bafb1acbaa42135a82f669b17038d61ebd4972244732213",
+    "flags": {
+      "pa_deg_A2_fallback": 10,
+      "fl_mm_A2_fallback": 10,
+      "mt_mm_A2_fallback": 2
+    },
+    "changed_vs_A": 308,
+    "public_score": null,
+    "fallback_reference": "A2 consensus"
+  },
+  {
+    "family": "model",
+    "variant": "ensemble_all",
+    "n": 309,
+    "sha256": "1a4f4b88ed6c2daa53a38f687f54a2c5f1fd9a9f72fdb3c59bc240ecdc8f7ebb",
+    "flags": {
+      "pa_deg_A2_fallback": 8,
+      "fl_mm_A2_fallback": 8,
+      "mt_mm_A2_fallback": 1
+    },
+    "changed_vs_A": 308,
+    "public_score": null,
+    "fallback_reference": "A2 consensus"
+  },
+  {
+    "family": "model",
+    "variant": "ensemble_old_deeplab_resnet34",
+    "n": 309,
+    "sha256": "8d8b3aeee674054132a3e296e7a7a819416ace8ba3ac008d9d7cc6577c423052",
+    "flags": {
+      "pa_deg_A2_fallback": 10,
+      "fl_mm_A2_fallback": 10,
+      "mt_mm_A2_fallback": 5
+    },
+    "changed_vs_A": 306,
+    "public_score": null,
+    "fallback_reference": "A2 consensus"
+  },
+  {
+    "family": "model",
+    "variant": "ensemble_old_local_aug_boundary",
+    "n": 309,
+    "sha256": "566ea64c42fb026c8b7a20bb5f3c20089d2b1e29339cd0765227566737603ca6",
+    "flags": {
+      "pa_deg_A2_fallback": 6,
+      "fl_mm_A2_fallback": 6,
+      "mt_mm_bounded": 5,
+      "mt_mm_A2_fallback": 1
+    },
+    "changed_vs_A": 308,
+    "public_score": null,
+    "fallback_reference": "A2 consensus"
+  },
+  {
+    "family": "model",
+    "variant": "ensemble_old_old_B",
+    "n": 309,
+    "sha256": "740efb99e1ca7961b9bb334aa9707b111600be53f83354c9c0e303b6e76c2794",
+    "flags": {
+      "pa_deg_A2_fallback": 8,
+      "fl_mm_A2_fallback": 8,
+      "mt_mm_A2_fallback": 2,
+      "mt_mm_bounded": 3
+    },
+    "changed_vs_A": 307,
+    "public_score": null,
+    "fallback_reference": "A2 consensus"
+  },
+  {
+    "family": "model",
+    "variant": "ensemble_old_resnet_aug_boundary",
+    "n": 309,
+    "sha256": "010de4c7aca0d0c57a640e80525352ff0ffd0bc09651423c76e1f7c7391dde7a",
+    "flags": {
+      "pa_deg_A2_fallback": 5,
+      "fl_mm_A2_fallback": 5,
+      "mt_mm_A2_fallback": 1
+    },
+    "changed_vs_A": 308,
+    "public_score": null,
+    "fallback_reference": "A2 consensus"
+  },
+  {
+    "family": "model",
+    "variant": "local_aug_boundary",
+    "n": 309,
+    "sha256": "ec41f4864ac214c053ea9eb6cbdb1dde93a936715e625dd0a5d077753a755974",
+    "flags": {
+      "pa_deg_A2_fallback": 11,
+      "fl_mm_A2_fallback": 11,
+      "mt_mm_bounded": 1,
+      "mt_mm_A2_fallback": 5
+    },
+    "changed_vs_A": 308,
+    "public_score": null,
+    "fallback_reference": "A2 consensus"
+  },
+  {
+    "family": "model",
+    "variant": "local_aug_boundary_tta",
+    "n": 309,
+    "sha256": "6d747e951ee523fe1d6a9e2167f38be3d195d7184fc4fe405ee1f59593299379",
+    "flags": {
+      "pa_deg_A2_fallback": 12,
+      "fl_mm_A2_fallback": 12,
+      "mt_mm_A2_fallback": 5
+    },
+    "changed_vs_A": 308,
+    "public_score": null,
+    "fallback_reference": "A2 consensus"
+  },
+  {
+    "family": "model",
+    "variant": "old_B",
+    "n": 309,
+    "sha256": "21dcef8d279252af68421818ea971fe6466b0bb6625eba5416e88d275b100e24",
+    "flags": {
+      "pa_deg_A2_fallback": 8,
+      "fl_mm_A2_fallback": 8,
+      "mt_mm_A2_fallback": 1
+    },
+    "changed_vs_A": 309,
+    "public_score": null,
+    "fallback_reference": "A2 consensus"
+  },
+  {
+    "family": "model",
+    "variant": "old_B_tta",
+    "n": 309,
+    "sha256": "4d24828798e7d07e1e75f91b9759a9d711e2fab1318d4228b6b5d64c09e8c9fb",
+    "flags": {
+      "pa_deg_A2_fallback": 6,
+      "fl_mm_A2_fallback": 6,
+      "pa_deg_bounded": 2
+    },
+    "changed_vs_A": 309,
+    "public_score": null,
+    "fallback_reference": "A2 consensus"
+  },
+  {
+    "family": "model",
+    "variant": "old_local",
+    "n": 309,
+    "sha256": "2054bfc01c8301afc8da4977a2974206051fde1b359f34b47256dede48cbc5bd",
+    "flags": {
+      "pa_deg_bounded": 1,
+      "mt_mm_bounded": 3,
+      "pa_deg_A2_fallback": 5,
+      "fl_mm_A2_fallback": 5,
+      "mt_mm_A2_fallback": 1
+    },
+    "changed_vs_A": 285,
+    "public_score": null,
+    "fallback_reference": "A2 consensus"
+  },
+  {
+    "family": "model",
+    "variant": "old_local_tta",
+    "n": 309,
+    "sha256": "2e3c2a4e00848744751fe41a7a41f630e9c3a9a6678b49ff1d7fda8860cd2218",
+    "flags": {
+      "pa_deg_bounded": 1,
+      "mt_mm_bounded": 3,
+      "pa_deg_A2_fallback": 5,
+      "fl_mm_A2_fallback": 5,
+      "mt_mm_A2_fallback": 1
+    },
+    "changed_vs_A": 308,
+    "public_score": null,
+    "fallback_reference": "A2 consensus"
+  },
+  {
+    "family": "model",
+    "variant": "resnet_aug_boundary",
+    "n": 309,
+    "sha256": "e0f46f9010b34ce6ebd83af100f11e073d7d1a563d2d5c9a90be525aa213329e",
+    "flags": {
+      "pa_deg_A2_fallback": 3,
+      "fl_mm_A2_fallback": 3
+    },
+    "changed_vs_A": 309,
+    "public_score": null,
+    "fallback_reference": "A2 consensus"
+  },
+  {
+    "family": "model",
+    "variant": "resnet_aug_boundary_tta",
+    "n": 309,
+    "sha256": "efcf14a4bbd30bef431f9951e1d61e59178e31fa31aa804c06aa0ba48c1cd493",
+    "flags": {
+      "fl_mm_bounded": 1,
+      "mt_mm_bounded": 1,
+      "pa_deg_A2_fallback": 3,
+      "fl_mm_A2_fallback": 3
+    },
+    "changed_vs_A": 309,
+    "public_score": null,
+    "fallback_reference": "A2 consensus"
+  }
+]

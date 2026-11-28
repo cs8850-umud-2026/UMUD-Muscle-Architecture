@@ -1,0 +1,12 @@
+{
+  "passed": true,
+  "inclined_test_column_mt_px": 150.14508878840198,
+  "inclined_test_unused_legacy_mt_px": 136.04692966665658,
+  "inclined_test_export_mt_mm": 15.014508878840198,
+  "nonparallel_three_gaps_px": [
+    160.0,
+    170.0,
+    180.0
+  ],
+  "legacy_field_not_used_on_failure": true
+}

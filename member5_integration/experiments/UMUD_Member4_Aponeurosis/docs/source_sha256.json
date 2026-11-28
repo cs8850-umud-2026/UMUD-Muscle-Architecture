@@ -1,0 +1,11 @@
+{
+  "src/model.py": "459cfa08589443420042f08894a0f4de06a9e42c829e0838227e7b952f8e1f25",
+  "src/geometry.py": "90b318b060ef63800bfa7e01cb5beda524dcd743ae8eafc3df383da765d08905",
+  "scripts/check_geometry.py": "0ea30497a08c2131ce18e2a09eb2d93244e833222e807e8af35c6af9d1717ae3",
+  "scripts/predict.py": "735bb1182c11dd1a7f1ba6eaaa35f290a7fddd5324c7060efcd2d1db28145d47",
+  "scripts/make_report.py": "2fe82b6ea424cb91bb430c81b80b576bbe014f3f3fd2bbc3a44e0bb987fd22e7",
+  "scripts/train.py": "a5465033144f51a8ca25074d63c1f21a5d1e235d849634e077119219b6b7df50",
+  "scripts/validate_delivery.py": "8553466e318bf02fe0a6498fdb9368bb626bad2d06a1ce106e626ae356cf6f72",
+  "scripts/evaluate.py": "284cac9ae15309e3f286215ebdcacd427c88b69b5feac3325e9db6aeb2532a01",
+  "scripts/prepare.py": "726bd935d0a05d3d7cb6dcf7f1d3e1825976fa7b904359896ed6a2f6c0bd2847"
+}

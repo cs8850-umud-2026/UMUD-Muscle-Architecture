@@ -1,0 +1,27 @@
+{
+  "date": "2026-11-13",
+  "new_public_scores_user_screenshot": {
+    "threshold015_locked": 0.49749,
+    "threshold015_free": 0.50739
+  },
+  "baseline": "reference/baseline_0.49749.csv",
+  "control_threshold": 0.15,
+  "new_thresholds": [
+    0.125,
+    0.175,
+    0.2
+  ],
+  "unchanged": [
+    "Tam weights",
+    "aponeurosis weights",
+    "scales",
+    "boundary pair",
+    "all 309 MT values",
+    "physiological bounds"
+  ],
+  "reject_if": "new geometry changes frozen boundary pair; keep baseline output instead",
+  "selection_gate": "Both reused cohorts no worse than .15, balanced score at least 2 percent better; select at most one candidate before test",
+  "no_leaderboard_based_threshold_search": true,
+  "scope_note": "Motivated by user-reported public result; new threshold selected locally, not by multiple leaderboard trials",
+  "no_automatic_submission_or_selection_change": true
+}

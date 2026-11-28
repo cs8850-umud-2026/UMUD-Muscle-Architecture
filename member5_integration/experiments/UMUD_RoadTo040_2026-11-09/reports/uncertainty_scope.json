@@ -1,0 +1,8 @@
+{
+  "resamples": 5000,
+  "seed": 20261109,
+  "pairing": "same diagnostic images, candidate minus frozen reference; negative better",
+  "statistic": "primary official score only, excluding tiny tie breakers",
+  "not_inferential_guarantee": "Post-selection reused small diagnostic data. Image bootstrap ignores unknown subject/source dependence and multiple candidate selection. Intervals are descriptive, not Kaggle confidence bounds or evidence of reaching0.4.",
+  "selection_use": "none; run after audit and export without modifying candidates"
+}

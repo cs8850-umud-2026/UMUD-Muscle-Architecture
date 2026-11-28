@@ -1,0 +1,64 @@
+{
+  "A_spatial3": {},
+  "median": {
+    "aggregation": "median"
+  },
+  "weighted_median": {
+    "aggregation": "weighted_median"
+  },
+  "trimmed_mean": {
+    "aggregation": "trimmed_mean"
+  },
+  "weighted_mean": {
+    "aggregation": "weighted_mean"
+  },
+  "consensus_angle": {
+    "aggregation": "consensus"
+  },
+  "median_adjacent": {
+    "aggregation": "median",
+    "intervening_weight": 2.4
+  },
+  "median_no_adjacency": {
+    "aggregation": "median",
+    "intervening_weight": 0
+  },
+  "median_fascicle_priority": {
+    "aggregation": "median",
+    "fasc_weight": 2.4
+  },
+  "median_shallow_prior": {
+    "aggregation": "median",
+    "shallow_prior": true
+  },
+  "median_ROI": {
+    "aggregation": "median",
+    "roi": true
+  },
+  "A_ROI": {
+    "roi": true
+  },
+  "median_quadratic": {
+    "aggregation": "median",
+    "curve": true
+  },
+  "A_quadratic": {
+    "curve": true
+  },
+  "median_no_inner_refit": {
+    "aggregation": "median",
+    "no_refine": true
+  },
+  "weighted_median_ROI": {
+    "aggregation": "weighted_median",
+    "roi": true
+  },
+  "weighted_median_adjacent": {
+    "aggregation": "weighted_median",
+    "intervening_weight": 2.4
+  },
+  "trimmed_mean_ROI": {
+    "aggregation": "trimmed_mean",
+    "roi": true
+  }
+}

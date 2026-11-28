@@ -1,0 +1,24 @@
+{
+  "passed": true,
+  "date": "2026-11-13",
+  "old_submission_files_unchanged": true,
+  "user_screenshot_scores": {
+    "baseline_locked": 0.49749,
+    "comparison_free": 0.50739
+  },
+  "new_thresholds_evaluated": [
+    0.125,
+    0.175,
+    0.2
+  ],
+  "control_threshold": 0.15,
+  "benchmark_images": 34,
+  "screened_subset": 14,
+  "control_reproduced_all34": true,
+  "all_mt_unchanged_in_diagnostic": true,
+  "no_new_threshold_passed_gate": true,
+  "test_prediction_export_skipped_by_predeclared_gate": true,
+  "new_submission_performed": false,
+  "kaggle_selection_changed": false,
+  "public_score_forecast": null
+}

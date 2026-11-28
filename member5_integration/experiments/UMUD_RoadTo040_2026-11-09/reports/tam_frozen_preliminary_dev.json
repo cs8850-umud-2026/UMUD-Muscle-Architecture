@@ -1,0 +1,12 @@
+[
+  {
+    "policy": "tam_frozen_preliminary",
+    "threshold": 0.25,
+    "n": 145,
+    "mean_dice": 0.38278807436481577,
+    "angle_proxy_n": 145,
+    "angle_proxy_error_with_failure_penalty": 1.2608889420267069,
+    "selection_objective": 4.346948570202628,
+    "missing_predictions": 2
+  }
+]

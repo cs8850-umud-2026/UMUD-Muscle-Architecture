@@ -1,0 +1,99 @@
+{
+  "known_public_scores": {
+    "original": 0.73796,
+    "A": 0.53152,
+    "B": 0.54454
+  },
+  "new_public_scores": {
+    "A2_consensus": null,
+    "A2_aponeurosis_ensemble": null,
+    "A2_flip_TTA": null
+  },
+  "candidate_comparison": [
+    {
+      "cohort": "all_public_diagnostic",
+      "variant": "A_0.53152",
+      "n": 34,
+      "pa_mae_deg": 2.0013735442073295,
+      "fl_mae_mm": 6.113447717687418,
+      "mt_mae_mm": 0.4977131239131033,
+      "fallback_values": 0
+    },
+    {
+      "cohort": "all_public_diagnostic",
+      "variant": "A2_consensus",
+      "n": 34,
+      "pa_mae_deg": 1.5501942796526482,
+      "fl_mae_mm": 4.628318577090453,
+      "mt_mae_mm": 0.4977131239131033,
+      "fallback_values": 0
+    },
+    {
+      "cohort": "all_public_diagnostic",
+      "variant": "A2_aponeurosis_ensemble",
+      "n": 34,
+      "pa_mae_deg": 1.4633401852361931,
+      "fl_mae_mm": 4.377585021631048,
+      "mt_mae_mm": 0.4988408291966716,
+      "fallback_values": 6
+    },
+    {
+      "cohort": "all_public_diagnostic",
+      "variant": "A2_flip_TTA",
+      "n": 34,
+      "pa_mae_deg": 1.553887661013412,
+      "fl_mae_mm": 4.616257859472064,
+      "mt_mae_mm": 0.5020596110632589,
+      "fallback_values": 0
+    },
+    {
+      "cohort": "screened",
+      "variant": "A_0.53152",
+      "n": 14,
+      "pa_mae_deg": 2.2421521159740556,
+      "fl_mae_mm": 5.255848760489488,
+      "mt_mae_mm": 0.25405866121460147,
+      "fallback_values": 0
+    },
+    {
+      "cohort": "screened",
+      "variant": "A2_consensus",
+      "n": 14,
+      "pa_mae_deg": 1.2139442062012205,
+      "fl_mae_mm": 2.707971704822888,
+      "mt_mae_mm": 0.25405866121460147,
+      "fallback_values": 0
+    },
+    {
+      "cohort": "screened",
+      "variant": "A2_aponeurosis_ensemble",
+      "n": 14,
+      "pa_mae_deg": 1.2047357483187686,
+      "fl_mae_mm": 2.4263277780615673,
+      "mt_mae_mm": 0.26347859899159715,
+      "fallback_values": 6
+    },
+    {
+      "cohort": "screened",
+      "variant": "A2_flip_TTA",
+      "n": 14,
+      "pa_mae_deg": 1.174974415154019,
+      "fl_mae_mm": 2.4604467959482172,
+      "mt_mae_mm": 0.25195650172834644,
+      "fallback_values": 0
+    }
+  ],
+  "additional_training_runs": 3,
+  "additional_epochs": 120,
+  "training_seconds": 1062.6626549999928,
+  "geometry_configs": 18,
+  "model_policies": 15,
+  "segmentation_threshold_evaluations": 45,
+  "combination_policies": 4,
+  "texture_fallback_probe": 1,
+  "complete_test_output_sets": 38,
+  "rows_per_output": 309,
+  "tam_unchanged": true,
+  "calibration_unchanged": true,
+  "scope": "Finite systematic search, not proof of global optimum; no new candidate submissions sent"
+}

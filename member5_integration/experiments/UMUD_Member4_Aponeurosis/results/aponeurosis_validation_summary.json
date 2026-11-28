@@ -1,0 +1,17 @@
+{
+  "aponeurosis": {
+    "validation_n": 71,
+    "selected_epoch": 34,
+    "network_256_dice": 0.7863441042169194,
+    "original_resolution_mean_dice": 0.7800142482571021,
+    "original_resolution_mean_iou": 0.6552011634420838,
+    "opencv_same_images_mean_dice": 0.37159744369205455,
+    "opencv_same_images_mean_iou": 0.24329886312622556,
+    "mean_paired_dice_difference": 0.40841680456504775,
+    "descriptive_image_bootstrap_difference_ci95": [
+      0.3669309761850118,
+      0.45057745779986663
+    ],
+    "checkpoint_sha256": "a069a2c2a4f15d74def9874a4d5ffe759334e28ce1dd721ab9c805e8abc60001"
+  }
+}

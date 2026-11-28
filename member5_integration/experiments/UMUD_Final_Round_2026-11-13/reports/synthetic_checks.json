@@ -1,0 +1,54 @@
+{
+  "passed": true,
+  "synthetic_tensor_orientations": [
+    {
+      "true_direction_deg": -23.0,
+      "direction_deg": -22.70602035522461,
+      "unfiltered_direction_deg": -22.70602035522461,
+      "peak_mass": 1.0,
+      "valid_pixels": 89586,
+      "spatial_bins": [
+        {
+          "angle": -22.706022262573242,
+          "peak_mass": 1.0
+        },
+        {
+          "angle": -22.706012725830078,
+          "peak_mass": 1.0
+        },
+        {
+          "angle": -22.706024169921875,
+          "peak_mass": 1.0
+        }
+      ],
+      "agreeing_spatial_bins": 3
+    },
+    {
+      "true_direction_deg": 18.0,
+      "direction_deg": 17.738468170166016,
+      "unfiltered_direction_deg": 17.738468170166016,
+      "peak_mass": 1.0,
+      "valid_pixels": 89586,
+      "spatial_bins": [
+        {
+          "angle": 17.738468170166016,
+          "peak_mass": 1.0
+        },
+        {
+          "angle": 17.738466262817383,
+          "peak_mass": 1.0
+        },
+        {
+          "angle": 17.73847770690918,
+          "peak_mass": 1.0
+        }
+      ],
+      "agreeing_spatial_bins": 3
+    }
+  ],
+  "blank_image_rejected": true,
+  "parallel_sloped_aponeuroses_expected_fl_px": 645.0289521069172,
+  "measured_fl_px": 645.0289521069182,
+  "threshold_outlier_rejected": true,
+  "missing_geometry_keeps_frozen_values": true
+}

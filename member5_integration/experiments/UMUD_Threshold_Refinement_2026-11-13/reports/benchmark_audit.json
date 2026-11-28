@@ -1,0 +1,1258 @@
+[
+  {
+    "threshold": 0.15,
+    "image_id": "im_01_arch",
+    "rejected_changed_pair": false,
+    "numeric_fallback": false,
+    "source": "tam",
+    "flags": [],
+    "mt_preservation_needed": false
+  },
+  {
+    "threshold": 0.125,
+    "image_id": "im_01_arch",
+    "rejected_changed_pair": false,
+    "numeric_fallback": false,
+    "source": "tam",
+    "flags": [],
+    "mt_preservation_needed": false
+  },
+  {
+    "threshold": 0.175,
+    "image_id": "im_01_arch",
+    "rejected_changed_pair": false,
+    "numeric_fallback": false,
+    "source": "tam",
+    "flags": [],
+    "mt_preservation_needed": false
+  },
+  {
+    "threshold": 0.2,
+    "image_id": "im_01_arch",
+    "rejected_changed_pair": false,
+    "numeric_fallback": false,
+    "source": "tam",
+    "flags": [],
+    "mt_preservation_needed": false
+  },
+  {
+    "threshold": 0.15,
+    "image_id": "im_02_arch",
+    "rejected_changed_pair": false,
+    "numeric_fallback": true,
+    "source": "tam",
+    "flags": [
+      "pa_deg_fallback",
+      "fl_mm_fallback",
+      "mt_mm_fallback"
+    ],
+    "mt_preservation_needed": false
+  },
+  {
+    "threshold": 0.125,
+    "image_id": "im_02_arch",
+    "rejected_changed_pair": false,
+    "numeric_fallback": true,
+    "source": "tam",
+    "flags": [
+      "pa_deg_fallback",
+      "fl_mm_fallback",
+      "mt_mm_fallback"
+    ],
+    "mt_preservation_needed": false
+  },
+  {
+    "threshold": 0.175,
+    "image_id": "im_02_arch",
+    "rejected_changed_pair": false,
+    "numeric_fallback": true,
+    "source": "tam",
+    "flags": [
+      "pa_deg_fallback",
+      "fl_mm_fallback",
+      "mt_mm_fallback"
+    ],
+    "mt_preservation_needed": false
+  },
+  {
+    "threshold": 0.2,
+    "image_id": "im_02_arch",
+    "rejected_changed_pair": false,
+    "numeric_fallback": true,
+    "source": "tam",
+    "flags": [
+      "pa_deg_fallback",
+      "fl_mm_fallback",
+      "mt_mm_fallback"
+    ],
+    "mt_preservation_needed": false
+  },
+  {
+    "threshold": 0.15,
+    "image_id": "im_03_arch",
+    "rejected_changed_pair": false,
+    "numeric_fallback": false,
+    "source": "tam",
+    "flags": [],
+    "mt_preservation_needed": false
+  },
+  {
+    "threshold": 0.125,
+    "image_id": "im_03_arch",
+    "rejected_changed_pair": false,
+    "numeric_fallback": false,
+    "source": "tam",
+    "flags": [],
+    "mt_preservation_needed": false
+  },
+  {
+    "threshold": 0.175,
+    "image_id": "im_03_arch",
+    "rejected_changed_pair": false,
+    "numeric_fallback": false,
+    "source": "tam",
+    "flags": [],
+    "mt_preservation_needed": false
+  },
+  {
+    "threshold": 0.2,
+    "image_id": "im_03_arch",
+    "rejected_changed_pair": false,
+    "numeric_fallback": false,
+    "source": "tam",
+    "flags": [],
+    "mt_preservation_needed": false
+  },
+  {
+    "threshold": 0.15,
+    "image_id": "im_04_arch",
+    "rejected_changed_pair": false,
+    "numeric_fallback": false,
+    "source": "tam",
+    "flags": [],
+    "mt_preservation_needed": false
+  },
+  {
+    "threshold": 0.125,
+    "image_id": "im_04_arch",
+    "rejected_changed_pair": false,
+    "numeric_fallback": false,
+    "source": "tam",
+    "flags": [],
+    "mt_preservation_needed": false
+  },
+  {
+    "threshold": 0.175,
+    "image_id": "im_04_arch",
+    "rejected_changed_pair": false,
+    "numeric_fallback": false,
+    "source": "tam",
+    "flags": [],
+    "mt_preservation_needed": false
+  },
+  {
+    "threshold": 0.2,
+    "image_id": "im_04_arch",
+    "rejected_changed_pair": false,
+    "numeric_fallback": false,
+    "source": "tam",
+    "flags": [],
+    "mt_preservation_needed": false
+  },
+  {
+    "threshold": 0.15,
+    "image_id": "im_05_arch",
+    "rejected_changed_pair": false,
+    "numeric_fallback": false,
+    "source": "tam",
+    "flags": [],
+    "mt_preservation_needed": false
+  },
+  {
+    "threshold": 0.125,
+    "image_id": "im_05_arch",
+    "rejected_changed_pair": false,
+    "numeric_fallback": false,
+    "source": "tam",
+    "flags": [],
+    "mt_preservation_needed": false
+  },
+  {
+    "threshold": 0.175,
+    "image_id": "im_05_arch",
+    "rejected_changed_pair": false,
+    "numeric_fallback": false,
+    "source": "tam",
+    "flags": [],
+    "mt_preservation_needed": false
+  },
+  {
+    "threshold": 0.2,
+    "image_id": "im_05_arch",
+    "rejected_changed_pair": false,
+    "numeric_fallback": false,
+    "source": "tam",
+    "flags": [],
+    "mt_preservation_needed": false
+  },
+  {
+    "threshold": 0.15,
+    "image_id": "im_06_arch",
+    "rejected_changed_pair": false,
+    "numeric_fallback": false,
+    "source": "tam",
+    "flags": [],
+    "mt_preservation_needed": false
+  },
+  {
+    "threshold": 0.125,
+    "image_id": "im_06_arch",
+    "rejected_changed_pair": false,
+    "numeric_fallback": false,
+    "source": "tam",
+    "flags": [],
+    "mt_preservation_needed": false
+  },
+  {
+    "threshold": 0.175,
+    "image_id": "im_06_arch",
+    "rejected_changed_pair": false,
+    "numeric_fallback": false,
+    "source": "tam",
+    "flags": [],
+    "mt_preservation_needed": false
+  },
+  {
+    "threshold": 0.2,
+    "image_id": "im_06_arch",
+    "rejected_changed_pair": false,
+    "numeric_fallback": false,
+    "source": "tam",
+    "flags": [],
+    "mt_preservation_needed": false
+  },
+  {
+    "threshold": 0.15,
+    "image_id": "im_07_arch",
+    "rejected_changed_pair": false,
+    "numeric_fallback": false,
+    "source": "tam",
+    "flags": [],
+    "mt_preservation_needed": false
+  },
+  {
+    "threshold": 0.125,
+    "image_id": "im_07_arch",
+    "rejected_changed_pair": false,
+    "numeric_fallback": false,
+    "source": "tam",
+    "flags": [],
+    "mt_preservation_needed": false
+  },
+  {
+    "threshold": 0.175,
+    "image_id": "im_07_arch",
+    "rejected_changed_pair": false,
+    "numeric_fallback": false,
+    "source": "tam",
+    "flags": [],
+    "mt_preservation_needed": false
+  },
+  {
+    "threshold": 0.2,
+    "image_id": "im_07_arch",
+    "rejected_changed_pair": false,
+    "numeric_fallback": false,
+    "source": "tam",
+    "flags": [],
+    "mt_preservation_needed": false
+  },
+  {
+    "threshold": 0.15,
+    "image_id": "im_08_arch",
+    "rejected_changed_pair": false,
+    "numeric_fallback": false,
+    "source": "tam",
+    "flags": [],
+    "mt_preservation_needed": false
+  },
+  {
+    "threshold": 0.125,
+    "image_id": "im_08_arch",
+    "rejected_changed_pair": false,
+    "numeric_fallback": false,
+    "source": "tam",
+    "flags": [],
+    "mt_preservation_needed": false
+  },
+  {
+    "threshold": 0.175,
+    "image_id": "im_08_arch",
+    "rejected_changed_pair": false,
+    "numeric_fallback": false,
+    "source": "tam",
+    "flags": [],
+    "mt_preservation_needed": false
+  },
+  {
+    "threshold": 0.2,
+    "image_id": "im_08_arch",
+    "rejected_changed_pair": false,
+    "numeric_fallback": false,
+    "source": "tam",
+    "flags": [],
+    "mt_preservation_needed": false
+  },
+  {
+    "threshold": 0.15,
+    "image_id": "im_09_arch",
+    "rejected_changed_pair": false,
+    "numeric_fallback": false,
+    "source": "tam",
+    "flags": [],
+    "mt_preservation_needed": false
+  },
+  {
+    "threshold": 0.125,
+    "image_id": "im_09_arch",
+    "rejected_changed_pair": false,
+    "numeric_fallback": false,
+    "source": "tam",
+    "flags": [],
+    "mt_preservation_needed": false
+  },
+  {
+    "threshold": 0.175,
+    "image_id": "im_09_arch",
+    "rejected_changed_pair": false,
+    "numeric_fallback": false,
+    "source": "tam",
+    "flags": [],
+    "mt_preservation_needed": false
+  },
+  {
+    "threshold": 0.2,
+    "image_id": "im_09_arch",
+    "rejected_changed_pair": false,
+    "numeric_fallback": false,
+    "source": "tam",
+    "flags": [],
+    "mt_preservation_needed": false
+  },
+  {
+    "threshold": 0.15,
+    "image_id": "im_10_arch",
+    "rejected_changed_pair": false,
+    "numeric_fallback": false,
+    "source": "tam",
+    "flags": [],
+    "mt_preservation_needed": false
+  },
+  {
+    "threshold": 0.125,
+    "image_id": "im_10_arch",
+    "rejected_changed_pair": false,
+    "numeric_fallback": false,
+    "source": "tam",
+    "flags": [],
+    "mt_preservation_needed": false
+  },
+  {
+    "threshold": 0.175,
+    "image_id": "im_10_arch",
+    "rejected_changed_pair": false,
+    "numeric_fallback": false,
+    "source": "tam",
+    "flags": [],
+    "mt_preservation_needed": false
+  },
+  {
+    "threshold": 0.2,
+    "image_id": "im_10_arch",
+    "rejected_changed_pair": false,
+    "numeric_fallback": false,
+    "source": "tam",
+    "flags": [],
+    "mt_preservation_needed": false
+  },
+  {
+    "threshold": 0.15,
+    "image_id": "im_11_arch",
+    "rejected_changed_pair": false,
+    "numeric_fallback": false,
+    "source": "tam",
+    "flags": [],
+    "mt_preservation_needed": false
+  },
+  {
+    "threshold": 0.125,
+    "image_id": "im_11_arch",
+    "rejected_changed_pair": false,
+    "numeric_fallback": false,
+    "source": "tam",
+    "flags": [],
+    "mt_preservation_needed": false
+  },
+  {
+    "threshold": 0.175,
+    "image_id": "im_11_arch",
+    "rejected_changed_pair": false,
+    "numeric_fallback": false,
+    "source": "tam",
+    "flags": [],
+    "mt_preservation_needed": false
+  },
+  {
+    "threshold": 0.2,
+    "image_id": "im_11_arch",
+    "rejected_changed_pair": false,
+    "numeric_fallback": false,
+    "source": "tam",
+    "flags": [],
+    "mt_preservation_needed": false
+  },
+  {
+    "threshold": 0.15,
+    "image_id": "im_12_arch",
+    "rejected_changed_pair": false,
+    "numeric_fallback": false,
+    "source": "tam",
+    "flags": [],
+    "mt_preservation_needed": false
+  },
+  {
+    "threshold": 0.125,
+    "image_id": "im_12_arch",
+    "rejected_changed_pair": false,
+    "numeric_fallback": false,
+    "source": "tam",
+    "flags": [],
+    "mt_preservation_needed": false
+  },
+  {
+    "threshold": 0.175,
+    "image_id": "im_12_arch",
+    "rejected_changed_pair": false,
+    "numeric_fallback": false,
+    "source": "tam",
+    "flags": [],
+    "mt_preservation_needed": false
+  },
+  {
+    "threshold": 0.2,
+    "image_id": "im_12_arch",
+    "rejected_changed_pair": false,
+    "numeric_fallback": false,
+    "source": "tam",
+    "flags": [],
+    "mt_preservation_needed": false
+  },
+  {
+    "threshold": 0.15,
+    "image_id": "im_13_arch",
+    "rejected_changed_pair": false,
+    "numeric_fallback": false,
+    "source": "tam",
+    "flags": [],
+    "mt_preservation_needed": false
+  },
+  {
+    "threshold": 0.125,
+    "image_id": "im_13_arch",
+    "rejected_changed_pair": false,
+    "numeric_fallback": false,
+    "source": "tam",
+    "flags": [],
+    "mt_preservation_needed": false
+  },
+  {
+    "threshold": 0.175,
+    "image_id": "im_13_arch",
+    "rejected_changed_pair": false,
+    "numeric_fallback": false,
+    "source": "tam",
+    "flags": [],
+    "mt_preservation_needed": false
+  },
+  {
+    "threshold": 0.2,
+    "image_id": "im_13_arch",
+    "rejected_changed_pair": false,
+    "numeric_fallback": false,
+    "source": "tam",
+    "flags": [],
+    "mt_preservation_needed": false
+  },
+  {
+    "threshold": 0.15,
+    "image_id": "im_14_arch",
+    "rejected_changed_pair": false,
+    "numeric_fallback": false,
+    "source": "tam",
+    "flags": [],
+    "mt_preservation_needed": false
+  },
+  {
+    "threshold": 0.125,
+    "image_id": "im_14_arch",
+    "rejected_changed_pair": false,
+    "numeric_fallback": false,
+    "source": "tam",
+    "flags": [],
+    "mt_preservation_needed": false
+  },
+  {
+    "threshold": 0.175,
+    "image_id": "im_14_arch",
+    "rejected_changed_pair": false,
+    "numeric_fallback": false,
+    "source": "tam",
+    "flags": [],
+    "mt_preservation_needed": false
+  },
+  {
+    "threshold": 0.2,
+    "image_id": "im_14_arch",
+    "rejected_changed_pair": false,
+    "numeric_fallback": false,
+    "source": "tam",
+    "flags": [],
+    "mt_preservation_needed": false
+  },
+  {
+    "threshold": 0.15,
+    "image_id": "im_15_arch",
+    "rejected_changed_pair": false,
+    "numeric_fallback": false,
+    "source": "tam",
+    "flags": [],
+    "mt_preservation_needed": false
+  },
+  {
+    "threshold": 0.125,
+    "image_id": "im_15_arch",
+    "rejected_changed_pair": false,
+    "numeric_fallback": false,
+    "source": "tam",
+    "flags": [],
+    "mt_preservation_needed": false
+  },
+  {
+    "threshold": 0.175,
+    "image_id": "im_15_arch",
+    "rejected_changed_pair": false,
+    "numeric_fallback": false,
+    "source": "tam",
+    "flags": [],
+    "mt_preservation_needed": false
+  },
+  {
+    "threshold": 0.2,
+    "image_id": "im_15_arch",
+    "rejected_changed_pair": false,
+    "numeric_fallback": false,
+    "source": "tam",
+    "flags": [],
+    "mt_preservation_needed": false
+  },
+  {
+    "threshold": 0.15,
+    "image_id": "im_16_arch",
+    "rejected_changed_pair": false,
+    "numeric_fallback": false,
+    "source": "tam",
+    "flags": [],
+    "mt_preservation_needed": false
+  },
+  {
+    "threshold": 0.125,
+    "image_id": "im_16_arch",
+    "rejected_changed_pair": false,
+    "numeric_fallback": false,
+    "source": "tam",
+    "flags": [],
+    "mt_preservation_needed": false
+  },
+  {
+    "threshold": 0.175,
+    "image_id": "im_16_arch",
+    "rejected_changed_pair": false,
+    "numeric_fallback": false,
+    "source": "tam",
+    "flags": [],
+    "mt_preservation_needed": false
+  },
+  {
+    "threshold": 0.2,
+    "image_id": "im_16_arch",
+    "rejected_changed_pair": false,
+    "numeric_fallback": false,
+    "source": "tam",
+    "flags": [],
+    "mt_preservation_needed": false
+  },
+  {
+    "threshold": 0.15,
+    "image_id": "im_17_arch",
+    "rejected_changed_pair": false,
+    "numeric_fallback": false,
+    "source": "tam",
+    "flags": [],
+    "mt_preservation_needed": false
+  },
+  {
+    "threshold": 0.125,
+    "image_id": "im_17_arch",
+    "rejected_changed_pair": false,
+    "numeric_fallback": false,
+    "source": "tam",
+    "flags": [],
+    "mt_preservation_needed": false
+  },
+  {
+    "threshold": 0.175,
+    "image_id": "im_17_arch",
+    "rejected_changed_pair": false,
+    "numeric_fallback": false,
+    "source": "tam",
+    "flags": [],
+    "mt_preservation_needed": false
+  },
+  {
+    "threshold": 0.2,
+    "image_id": "im_17_arch",
+    "rejected_changed_pair": false,
+    "numeric_fallback": false,
+    "source": "tam",
+    "flags": [],
+    "mt_preservation_needed": false
+  },
+  {
+    "threshold": 0.15,
+    "image_id": "im_18_arch",
+    "rejected_changed_pair": false,
+    "numeric_fallback": false,
+    "source": "tam",
+    "flags": [],
+    "mt_preservation_needed": false
+  },
+  {
+    "threshold": 0.125,
+    "image_id": "im_18_arch",
+    "rejected_changed_pair": false,
+    "numeric_fallback": false,
+    "source": "tam",
+    "flags": [],
+    "mt_preservation_needed": false
+  },
+  {
+    "threshold": 0.175,
+    "image_id": "im_18_arch",
+    "rejected_changed_pair": false,
+    "numeric_fallback": false,
+    "source": "tam",
+    "flags": [],
+    "mt_preservation_needed": false
+  },
+  {
+    "threshold": 0.2,
+    "image_id": "im_18_arch",
+    "rejected_changed_pair": false,
+    "numeric_fallback": false,
+    "source": "tam",
+    "flags": [],
+    "mt_preservation_needed": false
+  },
+  {
+    "threshold": 0.15,
+    "image_id": "im_19_arch",
+    "rejected_changed_pair": false,
+    "numeric_fallback": false,
+    "source": "tam",
+    "flags": [],
+    "mt_preservation_needed": false
+  },
+  {
+    "threshold": 0.125,
+    "image_id": "im_19_arch",
+    "rejected_changed_pair": false,
+    "numeric_fallback": false,
+    "source": "tam",
+    "flags": [],
+    "mt_preservation_needed": false
+  },
+  {
+    "threshold": 0.175,
+    "image_id": "im_19_arch",
+    "rejected_changed_pair": false,
+    "numeric_fallback": false,
+    "source": "tam",
+    "flags": [],
+    "mt_preservation_needed": false
+  },
+  {
+    "threshold": 0.2,
+    "image_id": "im_19_arch",
+    "rejected_changed_pair": false,
+    "numeric_fallback": false,
+    "source": "tam",
+    "flags": [],
+    "mt_preservation_needed": false
+  },
+  {
+    "threshold": 0.15,
+    "image_id": "im_20_arch",
+    "rejected_changed_pair": false,
+    "numeric_fallback": true,
+    "source": "tam",
+    "flags": [
+      "pa_deg_fallback",
+      "fl_mm_fallback",
+      "mt_mm_fallback"
+    ],
+    "mt_preservation_needed": false
+  },
+  {
+    "threshold": 0.125,
+    "image_id": "im_20_arch",
+    "rejected_changed_pair": false,
+    "numeric_fallback": true,
+    "source": "tam",
+    "flags": [
+      "pa_deg_fallback",
+      "fl_mm_fallback",
+      "mt_mm_fallback"
+    ],
+    "mt_preservation_needed": false
+  },
+  {
+    "threshold": 0.175,
+    "image_id": "im_20_arch",
+    "rejected_changed_pair": false,
+    "numeric_fallback": true,
+    "source": "tam",
+    "flags": [
+      "pa_deg_fallback",
+      "fl_mm_fallback",
+      "mt_mm_fallback"
+    ],
+    "mt_preservation_needed": false
+  },
+  {
+    "threshold": 0.2,
+    "image_id": "im_20_arch",
+    "rejected_changed_pair": false,
+    "numeric_fallback": true,
+    "source": "tam",
+    "flags": [
+      "pa_deg_fallback",
+      "fl_mm_fallback",
+      "mt_mm_fallback"
+    ],
+    "mt_preservation_needed": false
+  },
+  {
+    "threshold": 0.15,
+    "image_id": "im_21_arch",
+    "rejected_changed_pair": false,
+    "numeric_fallback": false,
+    "source": "tam",
+    "flags": [],
+    "mt_preservation_needed": false
+  },
+  {
+    "threshold": 0.125,
+    "image_id": "im_21_arch",
+    "rejected_changed_pair": false,
+    "numeric_fallback": false,
+    "source": "tam",
+    "flags": [],
+    "mt_preservation_needed": false
+  },
+  {
+    "threshold": 0.175,
+    "image_id": "im_21_arch",
+    "rejected_changed_pair": false,
+    "numeric_fallback": false,
+    "source": "tam",
+    "flags": [],
+    "mt_preservation_needed": false
+  },
+  {
+    "threshold": 0.2,
+    "image_id": "im_21_arch",
+    "rejected_changed_pair": false,
+    "numeric_fallback": false,
+    "source": "tam",
+    "flags": [],
+    "mt_preservation_needed": false
+  },
+  {
+    "threshold": 0.15,
+    "image_id": "im_22_arch",
+    "rejected_changed_pair": false,
+    "numeric_fallback": false,
+    "source": "tam",
+    "flags": [],
+    "mt_preservation_needed": false
+  },
+  {
+    "threshold": 0.125,
+    "image_id": "im_22_arch",
+    "rejected_changed_pair": false,
+    "numeric_fallback": false,
+    "source": "tam",
+    "flags": [],
+    "mt_preservation_needed": false
+  },
+  {
+    "threshold": 0.175,
+    "image_id": "im_22_arch",
+    "rejected_changed_pair": false,
+    "numeric_fallback": false,
+    "source": "tam",
+    "flags": [],
+    "mt_preservation_needed": false
+  },
+  {
+    "threshold": 0.2,
+    "image_id": "im_22_arch",
+    "rejected_changed_pair": false,
+    "numeric_fallback": false,
+    "source": "tam",
+    "flags": [],
+    "mt_preservation_needed": false
+  },
+  {
+    "threshold": 0.15,
+    "image_id": "im_23_arch",
+    "rejected_changed_pair": false,
+    "numeric_fallback": false,
+    "source": "tam",
+    "flags": [],
+    "mt_preservation_needed": false
+  },
+  {
+    "threshold": 0.125,
+    "image_id": "im_23_arch",
+    "rejected_changed_pair": false,
+    "numeric_fallback": false,
+    "source": "tam",
+    "flags": [],
+    "mt_preservation_needed": false
+  },
+  {
+    "threshold": 0.175,
+    "image_id": "im_23_arch",
+    "rejected_changed_pair": false,
+    "numeric_fallback": false,
+    "source": "tam",
+    "flags": [],
+    "mt_preservation_needed": false
+  },
+  {
+    "threshold": 0.2,
+    "image_id": "im_23_arch",
+    "rejected_changed_pair": false,
+    "numeric_fallback": false,
+    "source": "tam",
+    "flags": [],
+    "mt_preservation_needed": false
+  },
+  {
+    "threshold": 0.15,
+    "image_id": "im_24_arch",
+    "rejected_changed_pair": false,
+    "numeric_fallback": false,
+    "source": "tam",
+    "flags": [],
+    "mt_preservation_needed": false
+  },
+  {
+    "threshold": 0.125,
+    "image_id": "im_24_arch",
+    "rejected_changed_pair": false,
+    "numeric_fallback": false,
+    "source": "tam",
+    "flags": [],
+    "mt_preservation_needed": false
+  },
+  {
+    "threshold": 0.175,
+    "image_id": "im_24_arch",
+    "rejected_changed_pair": false,
+    "numeric_fallback": false,
+    "source": "tam",
+    "flags": [],
+    "mt_preservation_needed": false
+  },
+  {
+    "threshold": 0.2,
+    "image_id": "im_24_arch",
+    "rejected_changed_pair": false,
+    "numeric_fallback": false,
+    "source": "tam",
+    "flags": [],
+    "mt_preservation_needed": false
+  },
+  {
+    "threshold": 0.15,
+    "image_id": "im_25_arch",
+    "rejected_changed_pair": false,
+    "numeric_fallback": false,
+    "source": "tam",
+    "flags": [],
+    "mt_preservation_needed": false
+  },
+  {
+    "threshold": 0.125,
+    "image_id": "im_25_arch",
+    "rejected_changed_pair": false,
+    "numeric_fallback": false,
+    "source": "tam",
+    "flags": [],
+    "mt_preservation_needed": false
+  },
+  {
+    "threshold": 0.175,
+    "image_id": "im_25_arch",
+    "rejected_changed_pair": false,
+    "numeric_fallback": false,
+    "source": "tam",
+    "flags": [],
+    "mt_preservation_needed": false
+  },
+  {
+    "threshold": 0.2,
+    "image_id": "im_25_arch",
+    "rejected_changed_pair": false,
+    "numeric_fallback": false,
+    "source": "tam",
+    "flags": [],
+    "mt_preservation_needed": false
+  },
+  {
+    "threshold": 0.15,
+    "image_id": "im_26_arch",
+    "rejected_changed_pair": false,
+    "numeric_fallback": false,
+    "source": "tam",
+    "flags": [],
+    "mt_preservation_needed": false
+  },
+  {
+    "threshold": 0.125,
+    "image_id": "im_26_arch",
+    "rejected_changed_pair": false,
+    "numeric_fallback": false,
+    "source": "tam",
+    "flags": [],
+    "mt_preservation_needed": false
+  },
+  {
+    "threshold": 0.175,
+    "image_id": "im_26_arch",
+    "rejected_changed_pair": false,
+    "numeric_fallback": false,
+    "source": "tam",
+    "flags": [],
+    "mt_preservation_needed": false
+  },
+  {
+    "threshold": 0.2,
+    "image_id": "im_26_arch",
+    "rejected_changed_pair": false,
+    "numeric_fallback": false,
+    "source": "tam",
+    "flags": [],
+    "mt_preservation_needed": false
+  },
+  {
+    "threshold": 0.15,
+    "image_id": "im_28_arch",
+    "rejected_changed_pair": false,
+    "numeric_fallback": false,
+    "source": "tam",
+    "flags": [],
+    "mt_preservation_needed": false
+  },
+  {
+    "threshold": 0.125,
+    "image_id": "im_28_arch",
+    "rejected_changed_pair": false,
+    "numeric_fallback": false,
+    "source": "tam",
+    "flags": [],
+    "mt_preservation_needed": false
+  },
+  {
+    "threshold": 0.175,
+    "image_id": "im_28_arch",
+    "rejected_changed_pair": false,
+    "numeric_fallback": false,
+    "source": "tam",
+    "flags": [],
+    "mt_preservation_needed": false
+  },
+  {
+    "threshold": 0.2,
+    "image_id": "im_28_arch",
+    "rejected_changed_pair": false,
+    "numeric_fallback": false,
+    "source": "tam",
+    "flags": [],
+    "mt_preservation_needed": false
+  },
+  {
+    "threshold": 0.15,
+    "image_id": "im_29_arch",
+    "rejected_changed_pair": false,
+    "numeric_fallback": false,
+    "source": "tam",
+    "flags": [],
+    "mt_preservation_needed": false
+  },
+  {
+    "threshold": 0.125,
+    "image_id": "im_29_arch",
+    "rejected_changed_pair": false,
+    "numeric_fallback": false,
+    "source": "tam",
+    "flags": [],
+    "mt_preservation_needed": false
+  },
+  {
+    "threshold": 0.175,
+    "image_id": "im_29_arch",
+    "rejected_changed_pair": false,
+    "numeric_fallback": false,
+    "source": "tam",
+    "flags": [],
+    "mt_preservation_needed": false
+  },
+  {
+    "threshold": 0.2,
+    "image_id": "im_29_arch",
+    "rejected_changed_pair": false,
+    "numeric_fallback": false,
+    "source": "tam",
+    "flags": [],
+    "mt_preservation_needed": false
+  },
+  {
+    "threshold": 0.15,
+    "image_id": "im_30_arch",
+    "rejected_changed_pair": false,
+    "numeric_fallback": false,
+    "source": "tam",
+    "flags": [],
+    "mt_preservation_needed": false
+  },
+  {
+    "threshold": 0.125,
+    "image_id": "im_30_arch",
+    "rejected_changed_pair": false,
+    "numeric_fallback": false,
+    "source": "tam",
+    "flags": [],
+    "mt_preservation_needed": false
+  },
+  {
+    "threshold": 0.175,
+    "image_id": "im_30_arch",
+    "rejected_changed_pair": false,
+    "numeric_fallback": false,
+    "source": "tam",
+    "flags": [],
+    "mt_preservation_needed": false
+  },
+  {
+    "threshold": 0.2,
+    "image_id": "im_30_arch",
+    "rejected_changed_pair": false,
+    "numeric_fallback": false,
+    "source": "tam",
+    "flags": [],
+    "mt_preservation_needed": false
+  },
+  {
+    "threshold": 0.15,
+    "image_id": "im_31_arch",
+    "rejected_changed_pair": false,
+    "numeric_fallback": false,
+    "source": "tam",
+    "flags": [],
+    "mt_preservation_needed": false
+  },
+  {
+    "threshold": 0.125,
+    "image_id": "im_31_arch",
+    "rejected_changed_pair": false,
+    "numeric_fallback": false,
+    "source": "tam",
+    "flags": [],
+    "mt_preservation_needed": false
+  },
+  {
+    "threshold": 0.175,
+    "image_id": "im_31_arch",
+    "rejected_changed_pair": false,
+    "numeric_fallback": false,
+    "source": "tam",
+    "flags": [],
+    "mt_preservation_needed": false
+  },
+  {
+    "threshold": 0.2,
+    "image_id": "im_31_arch",
+    "rejected_changed_pair": false,
+    "numeric_fallback": false,
+    "source": "tam",
+    "flags": [],
+    "mt_preservation_needed": false
+  },
+  {
+    "threshold": 0.15,
+    "image_id": "im_32_arch",
+    "rejected_changed_pair": false,
+    "numeric_fallback": false,
+    "source": "tam",
+    "flags": [],
+    "mt_preservation_needed": false
+  },
+  {
+    "threshold": 0.125,
+    "image_id": "im_32_arch",
+    "rejected_changed_pair": false,
+    "numeric_fallback": false,
+    "source": "tam",
+    "flags": [],
+    "mt_preservation_needed": false
+  },
+  {
+    "threshold": 0.175,
+    "image_id": "im_32_arch",
+    "rejected_changed_pair": false,
+    "numeric_fallback": false,
+    "source": "tam",
+    "flags": [],
+    "mt_preservation_needed": false
+  },
+  {
+    "threshold": 0.2,
+    "image_id": "im_32_arch",
+    "rejected_changed_pair": false,
+    "numeric_fallback": false,
+    "source": "tam",
+    "flags": [],
+    "mt_preservation_needed": false
+  },
+  {
+    "threshold": 0.15,
+    "image_id": "im_33_arch",
+    "rejected_changed_pair": false,
+    "numeric_fallback": false,
+    "source": "tam",
+    "flags": [],
+    "mt_preservation_needed": false
+  },
+  {
+    "threshold": 0.125,
+    "image_id": "im_33_arch",
+    "rejected_changed_pair": false,
+    "numeric_fallback": false,
+    "source": "tam",
+    "flags": [],
+    "mt_preservation_needed": false
+  },
+  {
+    "threshold": 0.175,
+    "image_id": "im_33_arch",
+    "rejected_changed_pair": false,
+    "numeric_fallback": false,
+    "source": "tam",
+    "flags": [],
+    "mt_preservation_needed": false
+  },
+  {
+    "threshold": 0.2,
+    "image_id": "im_33_arch",
+    "rejected_changed_pair": false,
+    "numeric_fallback": false,
+    "source": "tam",
+    "flags": [],
+    "mt_preservation_needed": false
+  },
+  {
+    "threshold": 0.15,
+    "image_id": "im_34_arch",
+    "rejected_changed_pair": false,
+    "numeric_fallback": false,
+    "source": "tam",
+    "flags": [],
+    "mt_preservation_needed": false
+  },
+  {
+    "threshold": 0.125,
+    "image_id": "im_34_arch",
+    "rejected_changed_pair": false,
+    "numeric_fallback": false,
+    "source": "tam",
+    "flags": [],
+    "mt_preservation_needed": false
+  },
+  {
+    "threshold": 0.175,
+    "image_id": "im_34_arch",
+    "rejected_changed_pair": false,
+    "numeric_fallback": false,
+    "source": "tam",
+    "flags": [],
+    "mt_preservation_needed": false
+  },
+  {
+    "threshold": 0.2,
+    "image_id": "im_34_arch",
+    "rejected_changed_pair": false,
+    "numeric_fallback": false,
+    "source": "tam",
+    "flags": [],
+    "mt_preservation_needed": false
+  },
+  {
+    "threshold": 0.15,
+    "image_id": "im_35_arch",
+    "rejected_changed_pair": false,
+    "numeric_fallback": false,
+    "source": "tam",
+    "flags": [],
+    "mt_preservation_needed": false
+  },
+  {
+    "threshold": 0.125,
+    "image_id": "im_35_arch",
+    "rejected_changed_pair": false,
+    "numeric_fallback": false,
+    "source": "tam",
+    "flags": [],
+    "mt_preservation_needed": false
+  },
+  {
+    "threshold": 0.175,
+    "image_id": "im_35_arch",
+    "rejected_changed_pair": false,
+    "numeric_fallback": false,
+    "source": "tam",
+    "flags": [],
+    "mt_preservation_needed": false
+  },
+  {
+    "threshold": 0.2,
+    "image_id": "im_35_arch",
+    "rejected_changed_pair": false,
+    "numeric_fallback": false,
+    "source": "tam",
+    "flags": [],
+    "mt_preservation_needed": false
+  }
+]

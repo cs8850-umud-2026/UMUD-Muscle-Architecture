@@ -1,0 +1,179 @@
+{
+  "note": "Weights are NOT in this Git commit. Request these exact files from the team owner through agreed storage. Paths are relative to experiments/. No public checkpoint URL is asserted.",
+  "files": [
+    {
+      "path": "UMUD_Member4_Aponeurosis/checkpoints/aponeurosis_best.pt",
+      "bytes": 7748097,
+      "sha256": "a069a2c2a4f15d74def9874a4d5ffe759334e28ce1dd721ab9c805e8abc60001",
+      "uploaded": false
+    },
+    {
+      "path": "UMUD_Member4_Aponeurosis/checkpoints/aponeurosis_last.pt",
+      "bytes": 7747841,
+      "sha256": "730c47ea82b7de6247e485034f4e766182a8a35ab484015811088ae8afc0c433",
+      "uploaded": false
+    },
+    {
+      "path": "UMUD_Member4_Aponeurosis/checkpoints/fascicle_best.pt",
+      "bytes": 7747803,
+      "sha256": "1d02da9630ab3d1f92bce877c28719e475ad3813a8eb1dcdd15ea0ea662664eb",
+      "uploaded": false
+    },
+    {
+      "path": "UMUD_Member4_Aponeurosis/checkpoints/fascicle_last.pt",
+      "bytes": 7747547,
+      "sha256": "5071640bc482ee34af29067cc54f21292ef85677396527281d2234043ec211f1",
+      "uploaded": false
+    },
+    {
+      "path": "UMUD_Member4_Aponeurosis/results/fascicle_unweighted_pilot/fascicle_best.pt",
+      "bytes": 7747803,
+      "sha256": "e94ed49a66906f548ce2a03cdb37f86c936fed280721b7843fcd443648ae275b",
+      "uploaded": false
+    },
+    {
+      "path": "UMUD_Competition_Submission_2026-11-06/tam_original/unet512_20261101_211947/best_fascicle_unet.pt",
+      "bytes": 23204419,
+      "sha256": "9a4945ab89fbd8c2575d96bb6ecd091d5b3cea6f5783c2759a55827c97df941f",
+      "uploaded": false
+    },
+    {
+      "path": "UMUD_Improvement_AB_2026-11-07/checkpoints/aponeurosis_best.pt",
+      "bytes": 7748097,
+      "sha256": "a069a2c2a4f15d74def9874a4d5ffe759334e28ce1dd721ab9c805e8abc60001",
+      "uploaded": false
+    },
+    {
+      "path": "UMUD_Improvement_AB_2026-11-07/checkpoints/aponeurosis_resnet34_best.pt",
+      "bytes": 97896843,
+      "sha256": "8bf8fa957e0a7d9602a4ef5bca98932db38842d1b76a4c41dd5d8ba8316cb043",
+      "uploaded": false
+    },
+    {
+      "path": "UMUD_Improvement_AB_2026-11-07/checkpoints/fascicle_best.pt",
+      "bytes": 7747803,
+      "sha256": "1d02da9630ab3d1f92bce877c28719e475ad3813a8eb1dcdd15ea0ea662664eb",
+      "uploaded": false
+    },
+    {
+      "path": "UMUD_Improvement_AB_2026-11-07/checkpoints/tam_fascicle_frozen.pt",
+      "bytes": 23204419,
+      "sha256": "9a4945ab89fbd8c2575d96bb6ecd091d5b3cea6f5783c2759a55827c97df941f",
+      "uploaded": false
+    },
+    {
+      "path": "UMUD_Optimization_Suite_2026-11-08/checkpoints/aponeurosis_best.pt",
+      "bytes": 7748097,
+      "sha256": "a069a2c2a4f15d74def9874a4d5ffe759334e28ce1dd721ab9c805e8abc60001",
+      "uploaded": false
+    },
+    {
+      "path": "UMUD_Optimization_Suite_2026-11-08/checkpoints/aponeurosis_resnet34_best.pt",
+      "bytes": 97896843,
+      "sha256": "8bf8fa957e0a7d9602a4ef5bca98932db38842d1b76a4c41dd5d8ba8316cb043",
+      "uploaded": false
+    },
+    {
+      "path": "UMUD_Optimization_Suite_2026-11-08/checkpoints/deeplab_resnet34.pt",
+      "bytes": 89905160,
+      "sha256": "4cc0615d8e37ad798e610065f0c403f5a069a3ff2e3e9c2120b9b11be57879cc",
+      "uploaded": false
+    },
+    {
+      "path": "UMUD_Optimization_Suite_2026-11-08/checkpoints/fascicle_best.pt",
+      "bytes": 7747803,
+      "sha256": "1d02da9630ab3d1f92bce877c28719e475ad3813a8eb1dcdd15ea0ea662664eb",
+      "uploaded": false
+    },
+    {
+      "path": "UMUD_Optimization_Suite_2026-11-08/checkpoints/local_aug_boundary.pt",
+      "bytes": 7747589,
+      "sha256": "433b1e20c2823ad40a4180c4abbda055fa46b5fbc0571f6b74484a0b87cba242",
+      "uploaded": false
+    },
+    {
+      "path": "UMUD_Optimization_Suite_2026-11-08/checkpoints/resnet_aug_boundary.pt",
+      "bytes": 97894179,
+      "sha256": "12f79dcd09b739c0ffea2efec45e3d354d31648fbcf5c46ad887e5c741775b8b",
+      "uploaded": false
+    },
+    {
+      "path": "UMUD_Optimization_Suite_2026-11-08/checkpoints/tam_fascicle_frozen.pt",
+      "bytes": 23204419,
+      "sha256": "9a4945ab89fbd8c2575d96bb6ecd091d5b3cea6f5783c2759a55827c97df941f",
+      "uploaded": false
+    },
+    {
+      "path": "UMUD_Tam_Update_Review_2026-11-09/source/unet512_half_bce_20261108_220830/best_fascicle_unet.pt",
+      "bytes": 7748677,
+      "sha256": "4a141d6a64920bbf7b7fa37472f723b648506d6b9a1ed3e644846f5ed04f1a52",
+      "uploaded": false
+    },
+    {
+      "path": "UMUD_RoadTo040_2026-11-09/checkpoints/resnet34_imagebalanced_topology_direction.pt",
+      "bytes": 97914955,
+      "sha256": "418081efac857793c0f2398a6edbcc090b94f74dda731eb7a4b3e3403fbab489",
+      "uploaded": false
+    },
+    {
+      "path": "UMUD_RoadTo040_2026-11-09/checkpoints/resnet34_topology_direction.pt",
+      "bytes": 97910851,
+      "sha256": "2b5ff84b1837d50b10e831584730017f7e670383faf726ee14f31c000f820bec",
+      "uploaded": false
+    },
+    {
+      "path": "UMUD_RoadTo040_2026-11-09/checkpoints/segformer_b0_topology_direction.pt",
+      "bytes": 13891119,
+      "sha256": "97b32541168165c66a9774d31808344788ce7cf221586ca2b544536d2474af81",
+      "uploaded": false
+    },
+    {
+      "path": "UMUD_RoadTo040_2026-11-09/checkpoints/segformer_pvtv2_b0_topology_direction.pt",
+      "bytes": 14246387,
+      "sha256": "9fba6053c7dfa6a1887a1095d19321e7c1f9876feacaa64fc10e39114199fa67",
+      "uploaded": false
+    },
+    {
+      "path": "UMUD_RoadTo040_2026-11-09/checkpoints/tam_half_bce.pt",
+      "bytes": 7748677,
+      "sha256": "4a141d6a64920bbf7b7fa37472f723b648506d6b9a1ed3e644846f5ed04f1a52",
+      "uploaded": false
+    },
+    {
+      "path": "UMUD_RoadTo040_2026-11-09/checkpoints/unet_control.pt",
+      "bytes": 7766841,
+      "sha256": "c564b44843e155ae672baae4cfd5c5e5582823a7ecaecff8fa8c2e0e7e4a8807",
+      "uploaded": false
+    },
+    {
+      "path": "UMUD_RoadTo040_2026-11-09/checkpoints/unet_topology_direction.pt",
+      "bytes": 7768303,
+      "sha256": "50229435eff81ac57edc34dc2746ac8df2797eb1856d5d42eae91d656e2e7f55",
+      "uploaded": false
+    },
+    {
+      "path": "UMUD_RoadTo040_2026-11-09/reference/checkpoints/aponeurosis_best.pt",
+      "bytes": 7748097,
+      "sha256": "a069a2c2a4f15d74def9874a4d5ffe759334e28ce1dd721ab9c805e8abc60001",
+      "uploaded": false
+    },
+    {
+      "path": "UMUD_RoadTo040_2026-11-09/reference/checkpoints/fascicle_best.pt",
+      "bytes": 7747803,
+      "sha256": "1d02da9630ab3d1f92bce877c28719e475ad3813a8eb1dcdd15ea0ea662664eb",
+      "uploaded": false
+    },
+    {
+      "path": "UMUD_RoadTo040_2026-11-09/reference/checkpoints/resnet_aug_boundary.pt",
+      "bytes": 97894179,
+      "sha256": "12f79dcd09b739c0ffea2efec45e3d354d31648fbcf5c46ad887e5c741775b8b",
+      "uploaded": false
+    },
+    {
+      "path": "UMUD_RoadTo040_2026-11-09/reference/checkpoints/tam_fascicle_frozen.pt",
+      "bytes": 23204419,
+      "sha256": "9a4945ab89fbd8c2575d96bb6ecd091d5b3cea6f5783c2759a55827c97df941f",
+      "uploaded": false
+    }
+  ]
+}

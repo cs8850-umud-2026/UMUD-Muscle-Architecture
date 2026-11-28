@@ -1,0 +1,20 @@
+[
+  {
+    "name": "multiscale_segformer_pvtv2_b0_topology_direction",
+    "parent": "segformer_pvtv2_b0_topology_direction",
+    "parent_checkpoint_sha256": "9fba6053c7dfa6a1887a1095d19321e7c1f9876feacaa64fc10e39114199fa67",
+    "sizes": [
+      512,
+      768
+    ],
+    "weights": [
+      0.5,
+      0.5
+    ],
+    "device": "cpu",
+    "seconds": 420.08647741703317,
+    "new_images_computed": 0,
+    "latest_cache_check_seconds": 3.152342375018634,
+    "direction_head_used": false
+  }
+]

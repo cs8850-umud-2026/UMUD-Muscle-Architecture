@@ -1,0 +1,13 @@
+# Shared source/results only. Obtain data and weights separately.
+.venv/
+__pycache__/
+*.pyc
+*.pt
+*.pth
+*.safetensors
+*.npz
+*.tif
+*.tiff
+*.zip
+.env
+kaggle.json

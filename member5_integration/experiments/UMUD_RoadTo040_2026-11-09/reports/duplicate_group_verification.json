@@ -1,0 +1,6 @@
+{
+  "manifest_hash_groups_equal_decoded_pixel_groups": true,
+  "unique_images_all_splits": 702,
+  "sampler_rule": "Within training, each record weight = 1 / count of its exact decoded image group; weighted random sampling with replacement,755 draws per epoch",
+  "all_annotations_retained": true
+}

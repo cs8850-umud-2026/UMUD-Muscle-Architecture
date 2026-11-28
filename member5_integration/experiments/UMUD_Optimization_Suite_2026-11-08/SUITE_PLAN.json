@@ -1,0 +1,22 @@
+{
+  "reference_public_score": 0.53152,
+  "B_public_score": 0.54454,
+  "tam_frozen": true,
+  "scope": [
+    "geometry ablations",
+    "aponeurosis pair selection",
+    "boundary curve refinement",
+    "image ROI filtering",
+    "fallback policies",
+    "probability ensembles",
+    "flip TTA",
+    "threshold sensitivity",
+    "aponeurosis augmentation and boundary loss",
+    "DeepLabV3Plus comparison",
+    "alignment audit",
+    "calibration audit"
+  ],
+  "selection": "local geometry development set, honest leave-one-image-out selection sensitivity; no new leaderboard results used",
+  "not_promised": "Global optimum or guaranteed leaderboard gain",
+  "submission": "User only"
+}

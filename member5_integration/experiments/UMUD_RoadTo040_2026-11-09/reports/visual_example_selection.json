@@ -1,0 +1,15 @@
+{
+  "selection": "first manifest entry per development group, no cherry-picking by score",
+  "filenames": [
+    "image_1651.tif",
+    "image_1751.tif",
+    "image_2200.tif"
+  ],
+  "policies": [
+    "frozen_tam25",
+    "frozen_tam_threshold",
+    "segformer_b0_topology_direction",
+    "segformer_pvtv2_b0_topology_direction"
+  ],
+  "audit_images_shown": false
+}

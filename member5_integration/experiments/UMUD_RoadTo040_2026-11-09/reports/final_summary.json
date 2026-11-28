@@ -1,0 +1,12 @@
+{
+  "target_public_score": 0.4,
+  "actual_new_public_score": null,
+  "frozen_public_score": 0.51346,
+  "training_epochs": 132,
+  "training_minutes": 108.70434014581649,
+  "best_local_candidate": "candidate_01_frozen_tam_threshold_frozen.csv",
+  "local_balanced_relative_gain": 0.11240003998586769,
+  "candidate_count": 10,
+  "submitted": false,
+  "conclusion": "本地诊断综合比较中，第一候选比冻结参考降低约 11.24%。这不是排行榜改善幅度。"
+}

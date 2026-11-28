@@ -1,0 +1,16 @@
+[
+  {
+    "file": "candidate_01_frozen_tam_threshold_frozen.csv",
+    "rows": 309,
+    "sha256": "282092b4c5131b169dce0f342f3dafdd6506e399af1a6d32c4bbafa3c2628feb",
+    "recomputed_from_probability_and_masks": true,
+    "byte_identical": true
+  },
+  {
+    "file": "candidate_10_frozen_tam_threshold_locked_pair.csv",
+    "rows": 309,
+    "sha256": "53dfa5435b257892561b1d8a70497ab69de72d964a97103140ff9097afb2e02d",
+    "recomputed_from_probability_and_masks": true,
+    "byte_identical": true
+  }
+]

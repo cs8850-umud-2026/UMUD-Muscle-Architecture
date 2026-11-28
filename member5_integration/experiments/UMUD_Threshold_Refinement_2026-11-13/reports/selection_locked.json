@@ -1,0 +1,7 @@
+{
+  "threshold": null,
+  "code_sha256": "d7747412472c4090f71bb00d00512db9dc0cd8a84ec960f17b5aa55b9fa0e034",
+  "plan_sha256": "8b62df8e94ee9ec82d431b329049ca975164ddb9a9e7d1deb752ff9f9c12a506",
+  "ranking_sha256": "e8eb18c0f481fb23473d89ba9b4bb2ea031222a8a76dc21550547e3f23aeb549",
+  "locked_before_test": true
+}

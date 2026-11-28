@@ -1,0 +1,37 @@
+[
+  {
+    "filename": "image_0086.tif",
+    "mask_unique_values": [
+      0
+    ],
+    "reason": "constant_mask_not_in_inherited_manifest"
+  },
+  {
+    "filename": "image_0231.tif",
+    "mask_unique_values": [
+      0
+    ],
+    "reason": "constant_mask_not_in_inherited_manifest"
+  },
+  {
+    "filename": "image_0392.tif",
+    "mask_unique_values": [
+      0
+    ],
+    "reason": "constant_mask_not_in_inherited_manifest"
+  },
+  {
+    "filename": "image_0818.tif",
+    "mask_unique_values": [
+      0
+    ],
+    "reason": "constant_mask_not_in_inherited_manifest"
+  },
+  {
+    "filename": "image_1183.tif",
+    "mask_unique_values": [
+      0
+    ],
+    "reason": "constant_mask_not_in_inherited_manifest"
+  }
+]

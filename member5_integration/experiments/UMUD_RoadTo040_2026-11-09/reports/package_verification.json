@@ -1,0 +1,82 @@
+{
+  "frozen_sha256_unchanged": true,
+  "audit_selection_hashes_unchanged": true,
+  "new_models": [
+    {
+      "model": "unet_control",
+      "epochs": 20,
+      "train_count": 755,
+      "cache_counts": {
+        "development": 145,
+        "audit": 145,
+        "benchmark": 35,
+        "test": 309
+      },
+      "audit_training_overlap": 0
+    },
+    {
+      "model": "unet_topology_direction",
+      "epochs": 20,
+      "train_count": 755,
+      "cache_counts": {
+        "development": 145,
+        "audit": 145,
+        "benchmark": 35,
+        "test": 309
+      },
+      "audit_training_overlap": 0
+    },
+    {
+      "model": "resnet34_topology_direction",
+      "epochs": 20,
+      "train_count": 755,
+      "cache_counts": {
+        "development": 145,
+        "audit": 145,
+        "benchmark": 35,
+        "test": 309
+      },
+      "audit_training_overlap": 0
+    },
+    {
+      "model": "segformer_b0_topology_direction",
+      "epochs": 30,
+      "train_count": 755,
+      "cache_counts": {
+        "development": 145,
+        "audit": 145,
+        "benchmark": 35,
+        "test": 309
+      },
+      "audit_training_overlap": 0
+    },
+    {
+      "model": "segformer_pvtv2_b0_topology_direction",
+      "epochs": 22,
+      "train_count": 755,
+      "cache_counts": {
+        "development": 145,
+        "audit": 145,
+        "benchmark": 35,
+        "test": 309
+      },
+      "audit_training_overlap": 0
+    },
+    {
+      "model": "resnet34_imagebalanced_topology_direction",
+      "epochs": 20,
+      "train_count": 755,
+      "cache_counts": {
+        "development": 145,
+        "audit": 145,
+        "benchmark": 35,
+        "test": 309
+      },
+      "audit_training_overlap": 0
+    }
+  ],
+  "candidate_count": 10,
+  "all309rows_order_finite_bounds": true,
+  "all_candidate_masks_present": true,
+  "submitted": false
+}

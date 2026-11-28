@@ -1,0 +1,231 @@
+{
+  "passed": true,
+  "test_output_sets": 38,
+  "rows_per_set": 309,
+  "numeric_rows_checked": 11742,
+  "unique_output_hashes": 36,
+  "selected_candidates_reproduced": [
+    {
+      "candidate": "A2_consensus",
+      "rows": 309,
+      "byte_identical": true,
+      "sha256": "3df4565af5a3afe48a4e45a2ce17fffa480961417c012ebeb8ffe027a8f47ece"
+    },
+    {
+      "candidate": "A2_aponeurosis_ensemble",
+      "rows": 309,
+      "byte_identical": true,
+      "sha256": "010de4c7aca0d0c57a640e80525352ff0ffd0bc09651423c76e1f7c7391dde7a"
+    },
+    {
+      "candidate": "A2_flip_TTA",
+      "rows": 309,
+      "byte_identical": true,
+      "sha256": "2e3c2a4e00848744751fe41a7a41f630e9c3a9a6678b49ff1d7fda8860cd2218"
+    }
+  ],
+  "immutable_hashes": {
+    "reference_A/submission.csv": "afa692b599da7b06e820782d673855bd0c46a1bc708ab81658cf503ae4d7a315",
+    "reference_B/submission.csv": "63d48a9ebb9c990ac1cebdd46577c87415728e65287f096416cde7b032ce4a14",
+    "baseline_0.73796/submission.csv": "d6ae63d1229cfa2c4f4eefb9aefc810a32e8d33263488185e691c10a306b9866",
+    "checkpoints/tam_fascicle_frozen.pt": "9a4945ab89fbd8c2575d96bb6ecd091d5b3cea6f5783c2759a55827c97df941f",
+    "checkpoints/aponeurosis_best.pt": "a069a2c2a4f15d74def9874a4d5ffe759334e28ce1dd721ab9c805e8abc60001"
+  },
+  "tam_masks_unchanged": 309,
+  "other_masks_checked": 1236,
+  "calibration_unchanged": true,
+  "new_kaggle_submissions": 0,
+  "output_checks": [
+    {
+      "path": "experiments/test_geometry/weighted_mean/submission.csv",
+      "n": 309,
+      "sha256": "cd896964a231b86721c7be22f27442cc48944ff74e40a17c33eab7810b739414"
+    },
+    {
+      "path": "experiments/test_geometry/weighted_median_ROI/submission.csv",
+      "n": 309,
+      "sha256": "3b002fd51dd0954b780eac7cc819a5a97c4c49555e211868b494e82582fbd56a"
+    },
+    {
+      "path": "experiments/test_geometry/A_quadratic/submission.csv",
+      "n": 309,
+      "sha256": "22e3404f54df2beb1ca60d1519841ce61117774757af61c81d643a3ae47cbc71"
+    },
+    {
+      "path": "experiments/test_geometry/median_no_adjacency/submission.csv",
+      "n": 309,
+      "sha256": "13bef839ff8bbe4b5a4de76bae30f52f2857bda7c1d5a272ba5333481761b4a8"
+    },
+    {
+      "path": "experiments/test_geometry/median/submission.csv",
+      "n": 309,
+      "sha256": "92c6205aa6084f7ddb32ab84e6e50c13eda31839dd7f581c9d14e5e5ffef847e"
+    },
+    {
+      "path": "experiments/test_geometry/median_shallow_prior/submission.csv",
+      "n": 309,
+      "sha256": "01eff45a16f4c55da7981f7131484107a4c8b6de33bfdcfc70c9787ccc0f738f"
+    },
+    {
+      "path": "experiments/test_geometry/A_ROI/submission.csv",
+      "n": 309,
+      "sha256": "7a832cfeb895638151ec49a6851e3f20f8ed519b491aabeceed711395d88532a"
+    },
+    {
+      "path": "experiments/test_geometry/weighted_median/submission.csv",
+      "n": 309,
+      "sha256": "aaf8039236ab126bbcd592921243c85878d4dc77957337f85abaa829aea34d5e"
+    },
+    {
+      "path": "experiments/test_geometry/median_no_inner_refit/submission.csv",
+      "n": 309,
+      "sha256": "2b3d85ea0461b8a23a18f4361cc5eeba574f65724e1b852b3f76ffb080caeff9"
+    },
+    {
+      "path": "experiments/test_geometry/weighted_median_adjacent/submission.csv",
+      "n": 309,
+      "sha256": "2ae4165d4d2ede54c1cf0d0b855f2fd05591301daf9cb529dc00ed575d044cba"
+    },
+    {
+      "path": "experiments/test_geometry/median_fascicle_priority/submission.csv",
+      "n": 309,
+      "sha256": "832d5aa23a9420ef46f9429d09b0b2fbddf38c873d3eab2dc3152e27078f4402"
+    },
+    {
+      "path": "experiments/test_geometry/trimmed_mean/submission.csv",
+      "n": 309,
+      "sha256": "fa16991b7157a61f93155bc5ede73f3bfb319a6b3f18fb7a9f7944815a26f085"
+    },
+    {
+      "path": "experiments/test_geometry/median_quadratic/submission.csv",
+      "n": 309,
+      "sha256": "eec488f6780c4baa8b7887cab00c0b906582148fd777084023211e859bee93c7"
+    },
+    {
+      "path": "experiments/test_geometry/trimmed_mean_ROI/submission.csv",
+      "n": 309,
+      "sha256": "70e405b61084f0289aa709afb316cca4fa6b49486d132dae91764a55c0a948d2"
+    },
+    {
+      "path": "experiments/test_geometry/A_spatial3/submission.csv",
+      "n": 309,
+      "sha256": "afa692b599da7b06e820782d673855bd0c46a1bc708ab81658cf503ae4d7a315"
+    },
+    {
+      "path": "experiments/test_geometry/median_ROI/submission.csv",
+      "n": 309,
+      "sha256": "9fd8efa80bf24d316b853ffe69be43d4d7c2bdd027b34871c7d2e7661cd528a9"
+    },
+    {
+      "path": "experiments/test_geometry/median_adjacent/submission.csv",
+      "n": 309,
+      "sha256": "79cc2a477c456a5865a63472f501d3e432cae814b9fdbeb35bd72b5260908a76"
+    },
+    {
+      "path": "experiments/test_geometry/consensus_angle/submission.csv",
+      "n": 309,
+      "sha256": "3df4565af5a3afe48a4e45a2ce17fffa480961417c012ebeb8ffe027a8f47ece"
+    },
+    {
+      "path": "experiments/test_model/old_local/submission.csv",
+      "n": 309,
+      "sha256": "2054bfc01c8301afc8da4977a2974206051fde1b359f34b47256dede48cbc5bd"
+    },
+    {
+      "path": "experiments/test_model/ensemble_old_deeplab_resnet34/submission.csv",
+      "n": 309,
+      "sha256": "8d8b3aeee674054132a3e296e7a7a819416ace8ba3ac008d9d7cc6577c423052"
+    },
+    {
+      "path": "experiments/test_model/ensemble_old_old_B/submission.csv",
+      "n": 309,
+      "sha256": "740efb99e1ca7961b9bb334aa9707b111600be53f83354c9c0e303b6e76c2794"
+    },
+    {
+      "path": "experiments/test_model/deeplab_resnet34_tta/submission.csv",
+      "n": 309,
+      "sha256": "52b178346147d7512bafb1acbaa42135a82f669b17038d61ebd4972244732213"
+    },
+    {
+      "path": "experiments/test_model/ensemble_old_local_aug_boundary/submission.csv",
+      "n": 309,
+      "sha256": "566ea64c42fb026c8b7a20bb5f3c20089d2b1e29339cd0765227566737603ca6"
+    },
+    {
+      "path": "experiments/test_model/resnet_aug_boundary_tta/submission.csv",
+      "n": 309,
+      "sha256": "efcf14a4bbd30bef431f9951e1d61e59178e31fa31aa804c06aa0ba48c1cd493"
+    },
+    {
+      "path": "experiments/test_model/deeplab_resnet34/submission.csv",
+      "n": 309,
+      "sha256": "f56927601bf27cb63f2fceb07bc373d28b9b41063471e039dd5b8165bed85d91"
+    },
+    {
+      "path": "experiments/test_model/ensemble_old_resnet_aug_boundary/submission.csv",
+      "n": 309,
+      "sha256": "010de4c7aca0d0c57a640e80525352ff0ffd0bc09651423c76e1f7c7391dde7a"
+    },
+    {
+      "path": "experiments/test_model/resnet_aug_boundary/submission.csv",
+      "n": 309,
+      "sha256": "e0f46f9010b34ce6ebd83af100f11e073d7d1a563d2d5c9a90be525aa213329e"
+    },
+    {
+      "path": "experiments/test_model/old_B_tta/submission.csv",
+      "n": 309,
+      "sha256": "4d24828798e7d07e1e75f91b9759a9d711e2fab1318d4228b6b5d64c09e8c9fb"
+    },
+    {
+      "path": "experiments/test_model/old_B/submission.csv",
+      "n": 309,
+      "sha256": "21dcef8d279252af68421818ea971fe6466b0bb6625eba5416e88d275b100e24"
+    },
+    {
+      "path": "experiments/test_model/local_aug_boundary_tta/submission.csv",
+      "n": 309,
+      "sha256": "6d747e951ee523fe1d6a9e2167f38be3d195d7184fc4fe405ee1f59593299379"
+    },
+    {
+      "path": "experiments/test_model/ensemble_all/submission.csv",
+      "n": 309,
+      "sha256": "1a4f4b88ed6c2daa53a38f687f54a2c5f1fd9a9f72fdb3c59bc240ecdc8f7ebb"
+    },
+    {
+      "path": "experiments/test_model/old_local_tta/submission.csv",
+      "n": 309,
+      "sha256": "2e3c2a4e00848744751fe41a7a41f630e9c3a9a6678b49ff1d7fda8860cd2218"
+    },
+    {
+      "path": "experiments/test_model/local_aug_boundary/submission.csv",
+      "n": 309,
+      "sha256": "ec41f4864ac214c053ea9eb6cbdb1dde93a936715e625dd0a5d077753a755974"
+    },
+    {
+      "path": "experiments/test_combo/weak_pair_gate/submission.csv",
+      "n": 309,
+      "sha256": "3df4565af5a3afe48a4e45a2ce17fffa480961417c012ebeb8ffe027a8f47ece"
+    },
+    {
+      "path": "experiments/test_combo/agree_blend50/submission.csv",
+      "n": 309,
+      "sha256": "56af6aec0b3939fcf2003403687d73812807bc3aa18a699e40ee0dad0c949081"
+    },
+    {
+      "path": "experiments/test_combo/blend25/submission.csv",
+      "n": 309,
+      "sha256": "07c2e771b7337502acb977af9120046eac1c73abfd35e233c7182efc81e588ef"
+    },
+    {
+      "path": "experiments/test_combo/failure_only/submission.csv",
+      "n": 309,
+      "sha256": "3df4565af5a3afe48a4e45a2ce17fffa480961417c012ebeb8ffe027a8f47ece"
+    },
+    {
+      "path": "experiments/test_texture_fallback/submission.csv",
+      "n": 309,
+      "sha256": "336b7896b82ec190f4b58f9f73ff7f98b85d052057bb43f8d74922486a22b663"
+    }
+  ],
+  "meaning": "Implementation and file validation; does not establish independent accuracy or new leaderboard scores."
+}

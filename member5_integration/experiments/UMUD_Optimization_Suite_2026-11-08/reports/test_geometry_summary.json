@@ -1,0 +1,272 @@
+[
+  {
+    "family": "geometry",
+    "variant": "A_spatial3",
+    "n": 309,
+    "sha256": "afa692b599da7b06e820782d673855bd0c46a1bc708ab81658cf503ae4d7a315",
+    "flags": {
+      "pa_deg_bounded": 1,
+      "mt_mm_bounded": 3,
+      "pa_deg_A_fallback": 5,
+      "fl_mm_A_fallback": 5,
+      "mt_mm_A_fallback": 1
+    },
+    "changed_vs_A": 0,
+    "public_score": null
+  },
+  {
+    "family": "geometry",
+    "variant": "median",
+    "n": 309,
+    "sha256": "92c6205aa6084f7ddb32ab84e6e50c13eda31839dd7f581c9d14e5e5ffef847e",
+    "flags": {
+      "pa_deg_bounded": 1,
+      "mt_mm_bounded": 3,
+      "pa_deg_A_fallback": 5,
+      "fl_mm_A_fallback": 5,
+      "mt_mm_A_fallback": 1
+    },
+    "changed_vs_A": 264,
+    "public_score": null
+  },
+  {
+    "family": "geometry",
+    "variant": "weighted_median",
+    "n": 309,
+    "sha256": "aaf8039236ab126bbcd592921243c85878d4dc77957337f85abaa829aea34d5e",
+    "flags": {
+      "pa_deg_bounded": 1,
+      "mt_mm_bounded": 3,
+      "pa_deg_A_fallback": 5,
+      "fl_mm_A_fallback": 5,
+      "mt_mm_A_fallback": 1
+    },
+    "changed_vs_A": 259,
+    "public_score": null
+  },
+  {
+    "family": "geometry",
+    "variant": "trimmed_mean",
+    "n": 309,
+    "sha256": "fa16991b7157a61f93155bc5ede73f3bfb319a6b3f18fb7a9f7944815a26f085",
+    "flags": {
+      "pa_deg_bounded": 1,
+      "mt_mm_bounded": 3,
+      "pa_deg_A_fallback": 5,
+      "fl_mm_A_fallback": 5,
+      "mt_mm_A_fallback": 1
+    },
+    "changed_vs_A": 273,
+    "public_score": null
+  },
+  {
+    "family": "geometry",
+    "variant": "weighted_mean",
+    "n": 309,
+    "sha256": "cd896964a231b86721c7be22f27442cc48944ff74e40a17c33eab7810b739414",
+    "flags": {
+      "pa_deg_bounded": 1,
+      "mt_mm_bounded": 3,
+      "pa_deg_A_fallback": 5,
+      "fl_mm_A_fallback": 5,
+      "mt_mm_A_fallback": 1
+    },
+    "changed_vs_A": 281,
+    "public_score": null
+  },
+  {
+    "family": "geometry",
+    "variant": "consensus_angle",
+    "n": 309,
+    "sha256": "3df4565af5a3afe48a4e45a2ce17fffa480961417c012ebeb8ffe027a8f47ece",
+    "flags": {
+      "pa_deg_bounded": 1,
+      "mt_mm_bounded": 3,
+      "pa_deg_A_fallback": 5,
+      "fl_mm_A_fallback": 5,
+      "mt_mm_A_fallback": 1
+    },
+    "changed_vs_A": 284,
+    "public_score": null
+  },
+  {
+    "family": "geometry",
+    "variant": "median_adjacent",
+    "n": 309,
+    "sha256": "79cc2a477c456a5865a63472f501d3e432cae814b9fdbeb35bd72b5260908a76",
+    "flags": {
+      "mt_mm_bounded": 5,
+      "pa_deg_bounded": 1,
+      "pa_deg_A_fallback": 5,
+      "fl_mm_A_fallback": 5,
+      "mt_mm_A_fallback": 1
+    },
+    "changed_vs_A": 264,
+    "public_score": null
+  },
+  {
+    "family": "geometry",
+    "variant": "median_no_adjacency",
+    "n": 309,
+    "sha256": "13bef839ff8bbe4b5a4de76bae30f52f2857bda7c1d5a272ba5333481761b4a8",
+    "flags": {
+      "pa_deg_bounded": 1,
+      "pa_deg_A_fallback": 7,
+      "fl_mm_A_fallback": 7,
+      "mt_mm_bounded": 3,
+      "mt_mm_A_fallback": 1
+    },
+    "changed_vs_A": 272,
+    "public_score": null
+  },
+  {
+    "family": "geometry",
+    "variant": "median_fascicle_priority",
+    "n": 309,
+    "sha256": "832d5aa23a9420ef46f9429d09b0b2fbddf38c873d3eab2dc3152e27078f4402",
+    "flags": {
+      "pa_deg_bounded": 1,
+      "pa_deg_A_fallback": 6,
+      "fl_mm_A_fallback": 6,
+      "mt_mm_bounded": 3,
+      "mt_mm_A_fallback": 1
+    },
+    "changed_vs_A": 264,
+    "public_score": null
+  },
+  {
+    "family": "geometry",
+    "variant": "median_shallow_prior",
+    "n": 309,
+    "sha256": "01eff45a16f4c55da7981f7131484107a4c8b6de33bfdcfc70c9787ccc0f738f",
+    "flags": {
+      "pa_deg_bounded": 1,
+      "mt_mm_bounded": 3,
+      "pa_deg_A_fallback": 5,
+      "fl_mm_A_fallback": 5,
+      "mt_mm_A_fallback": 1
+    },
+    "changed_vs_A": 267,
+    "public_score": null
+  },
+  {
+    "family": "geometry",
+    "variant": "median_ROI",
+    "n": 309,
+    "sha256": "9fd8efa80bf24d316b853ffe69be43d4d7c2bdd027b34871c7d2e7661cd528a9",
+    "flags": {
+      "pa_deg_bounded": 1,
+      "mt_mm_bounded": 3,
+      "pa_deg_A_fallback": 5,
+      "fl_mm_A_fallback": 5,
+      "mt_mm_A_fallback": 1
+    },
+    "changed_vs_A": 275,
+    "public_score": null
+  },
+  {
+    "family": "geometry",
+    "variant": "A_ROI",
+    "n": 309,
+    "sha256": "7a832cfeb895638151ec49a6851e3f20f8ed519b491aabeceed711395d88532a",
+    "flags": {
+      "pa_deg_bounded": 1,
+      "mt_mm_bounded": 3,
+      "pa_deg_A_fallback": 5,
+      "fl_mm_A_fallback": 5,
+      "mt_mm_A_fallback": 1
+    },
+    "changed_vs_A": 78,
+    "public_score": null
+  },
+  {
+    "family": "geometry",
+    "variant": "median_quadratic",
+    "n": 309,
+    "sha256": "eec488f6780c4baa8b7887cab00c0b906582148fd777084023211e859bee93c7",
+    "flags": {
+      "mt_mm_bounded": 3,
+      "pa_deg_bounded": 2,
+      "pa_deg_A_fallback": 5,
+      "fl_mm_A_fallback": 5,
+      "mt_mm_A_fallback": 1
+    },
+    "changed_vs_A": 290,
+    "public_score": null
+  },
+  {
+    "family": "geometry",
+    "variant": "A_quadratic",
+    "n": 309,
+    "sha256": "22e3404f54df2beb1ca60d1519841ce61117774757af61c81d643a3ae47cbc71",
+    "flags": {
+      "mt_mm_bounded": 3,
+      "pa_deg_bounded": 2,
+      "pa_deg_A_fallback": 5,
+      "fl_mm_A_fallback": 5,
+      "mt_mm_A_fallback": 1
+    },
+    "changed_vs_A": 276,
+    "public_score": null
+  },
+  {
+    "family": "geometry",
+    "variant": "median_no_inner_refit",
+    "n": 309,
+    "sha256": "2b3d85ea0461b8a23a18f4361cc5eeba574f65724e1b852b3f76ffb080caeff9",
+    "flags": {
+      "pa_deg_A_fallback": 6,
+      "fl_mm_A_fallback": 6,
+      "mt_mm_bounded": 3,
+      "mt_mm_A_fallback": 1
+    },
+    "changed_vs_A": 308,
+    "public_score": null
+  },
+  {
+    "family": "geometry",
+    "variant": "weighted_median_ROI",
+    "n": 309,
+    "sha256": "3b002fd51dd0954b780eac7cc819a5a97c4c49555e211868b494e82582fbd56a",
+    "flags": {
+      "pa_deg_bounded": 1,
+      "mt_mm_bounded": 3,
+      "pa_deg_A_fallback": 5,
+      "fl_mm_A_fallback": 5,
+      "mt_mm_A_fallback": 1
+    },
+    "changed_vs_A": 270,
+    "public_score": null
+  },
+  {
+    "family": "geometry",
+    "variant": "weighted_median_adjacent",
+    "n": 309,
+    "sha256": "2ae4165d4d2ede54c1cf0d0b855f2fd05591301daf9cb529dc00ed575d044cba",
+    "flags": {
+      "mt_mm_bounded": 5,
+      "fl_mm_bounded": 1,
+      "pa_deg_bounded": 1,
+      "pa_deg_A_fallback": 5,
+      "fl_mm_A_fallback": 5,
+      "mt_mm_A_fallback": 1
+    },
+    "changed_vs_A": 259,
+    "public_score": null
+  },
+  {
+    "family": "geometry",
+    "variant": "trimmed_mean_ROI",
+    "n": 309,
+    "sha256": "70e405b61084f0289aa709afb316cca4fa6b49486d132dae91764a55c0a948d2",
+    "flags": {
+      "pa_deg_bounded": 1,
+      "mt_mm_bounded": 3,
+      "pa_deg_A_fallback": 5,
+      "fl_mm_A_fallback": 5,
+      "mt_mm_A_fallback": 1
+    },
+    "changed_vs_A": 283,
+    "public_score": null
+  }
+]

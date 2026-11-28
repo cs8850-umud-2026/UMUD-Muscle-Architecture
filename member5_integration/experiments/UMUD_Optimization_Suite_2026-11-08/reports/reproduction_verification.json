@@ -1,0 +1,20 @@
+[
+  {
+    "candidate": "A2_consensus",
+    "rows": 309,
+    "byte_identical": true,
+    "sha256": "3df4565af5a3afe48a4e45a2ce17fffa480961417c012ebeb8ffe027a8f47ece"
+  },
+  {
+    "candidate": "A2_aponeurosis_ensemble",
+    "rows": 309,
+    "byte_identical": true,
+    "sha256": "010de4c7aca0d0c57a640e80525352ff0ffd0bc09651423c76e1f7c7391dde7a"
+  },
+  {
+    "candidate": "A2_flip_TTA",
+    "rows": 309,
+    "byte_identical": true,
+    "sha256": "2e3c2a4e00848744751fe41a7a41f630e9c3a9a6678b49ff1d7fda8860cd2218"
+  }
+]

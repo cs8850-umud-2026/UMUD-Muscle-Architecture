@@ -1,0 +1,6 @@
+{
+  "audit_started_at": "2026-11-10T02:49:29.937945+00:00",
+  "policy_sha256": "f5edd955d958ca1216ec80e9df5c48b76e62475231d51859aa1025a8ea2e0931",
+  "measurement_selection_sha256": "855e252b9e85c6befed5f200aa120bd403e4ef999f18a4e5a27b3fdf3b4fb685",
+  "audit_not_used_to_change_parameters": true
+}

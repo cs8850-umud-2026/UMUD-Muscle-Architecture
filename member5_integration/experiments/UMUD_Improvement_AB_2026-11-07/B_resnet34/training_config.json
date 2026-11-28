@@ -1,0 +1,23 @@
+{
+  "seed": 2026,
+  "architecture": "SMP Unet / ResNet34",
+  "encoder_pretrained": "torchvision ResNet34 IMAGENET1K_V1, conv1 channel sum",
+  "train_n": 245,
+  "validation_n": 71,
+  "input_size": 384,
+  "epochs": 40,
+  "batch": 8,
+  "device": "mps",
+  "encoder_lr": 3e-05,
+  "decoder_lr": 0.0003,
+  "optimizer": "AdamW weight_decay=0.0001",
+  "loss": "BCE + soft Dice",
+  "augmentation": "horizontal flip probability 0.5",
+  "normalization": "percentile1/99 uint8, resize384 square, /255 then (x-.449)/.226",
+  "threshold": 0.5,
+  "checkpoint_selection": "max validation mean per-image Dice at 384 grid",
+  "manifest_sha256": "1d2855e909eaac37c549b65e350e6a46d7a6423fe6c253a30ebaad6c8c64a808",
+  "smp_version": "0.6.0",
+  "torch_version": "2.14.1",
+  "scope": "B combines pretrained encoder, architecture, resolution and optimizer changes; not an isolated pretraining ablation"
+}

@@ -1,0 +1,9 @@
+{
+  "matched_images": 78,
+  "source": "Exact cross-dataset image pixel match independently verified via array equality",
+  "targets": "Annotation-derived PA and FL/MT pixels using PCA line fits, not expert scalar labels; no mm calibration assumed",
+  "selection_use": "Additional post-lock diagnostic only; no candidate re-selection from these results",
+  "coverage": "MAE conditional on valid geometry; coverage reported, not silently omitted",
+  "apo_model_exposure": "Frozen aponeurosis models may have trained on these images; not independent end-to-end holdout",
+  "historical_tam_exposure": "Frozen Tam previously trained on some of these images; new models use conservative grouping"
+}

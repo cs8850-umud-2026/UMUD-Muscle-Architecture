@@ -1,0 +1,16 @@
+{
+  "spec": {
+    "name": "segformer_pvtv2_b0_topology_direction",
+    "kind": "pvt",
+    "enhanced": true,
+    "seed": 42,
+    "epochs": 30,
+    "initialization": "ImageNet1k PVTv2-B0 Apache2; SMP SegFormer decoder, not original MiT encoder"
+  },
+  "actual_epochs": 22,
+  "seconds": 809.4643604999874,
+  "best_checkpoint_metric": 0.22279018054003247,
+  "checkpoint_sha256": "9fba6053c7dfa6a1887a1095d19321e7c1f9876feacaa64fc10e39114199fa67",
+  "device": "mps",
+  "audit_used_for_training_selection": false
+}

@@ -1,0 +1,1438 @@
+[
+  {
+    "image_id": "im_01_arch",
+    "image_path": "UMUD_Optimization_Suite_2026-11-08/external_benchmark/architecture/benchmark_dataset_architecture_v0.1.0/im_01_arch.tif",
+    "probability_path": "UMUD_RoadTo040_2026-11-09/cache/probabilities/tam_frozen/benchmark/im_01_arch.npz",
+    "aponeuroses": [
+      [
+        97.96875,
+        70.78889022494263,
+        563.3203125,
+        114.84933223053835
+      ],
+      [
+        99.2578125,
+        164.09853700306212,
+        559.453125,
+        264.7062772754979
+      ]
+    ],
+    "mm_per_pixel": 0.12987012987012986,
+    "truth": {
+      "pa_deg": 27.487619047619045,
+      "fl_mm": 35.711966604935064,
+      "mt_mm": 14.861781076734692
+    },
+    "screened": true,
+    "controls": {
+      "reference_0.51346": {
+        "pa_deg": 27.27400747893545,
+        "fl_mm": 44.28813889173382,
+        "mt_mm": 15.805889220445136
+      },
+      "prior_threshold015_free": {
+        "pa_deg": 28.288634647219162,
+        "fl_mm": 42.900420349253515,
+        "mt_mm": 15.805889220445136
+      },
+      "prior_threshold015_locked": {
+        "pa_deg": 28.288634647219162,
+        "fl_mm": 42.900420349253515,
+        "mt_mm": 15.805889220445136
+      }
+    }
+  },
+  {
+    "image_id": "im_02_arch",
+    "image_path": "UMUD_Optimization_Suite_2026-11-08/external_benchmark/architecture/benchmark_dataset_architecture_v0.1.0/im_02_arch.tif",
+    "probability_path": "UMUD_RoadTo040_2026-11-09/cache/probabilities/tam_frozen/benchmark/im_02_arch.npz",
+    "aponeuroses": [],
+    "mm_per_pixel": 0.12987012987012986,
+    "truth": {
+      "pa_deg": 16.07957142857143,
+      "fl_mm": 74.70148422988868,
+      "mt_mm": 21.538089053988877
+    },
+    "screened": true,
+    "controls": {
+      "reference_0.51346": {
+        "pa_deg": 16.163923329285364,
+        "fl_mm": 75.14060050786154,
+        "mt_mm": 21.764041043177045
+      },
+      "prior_threshold015_free": {
+        "pa_deg": 16.163923329285364,
+        "fl_mm": 75.14060050786154,
+        "mt_mm": 21.764041043177045
+      },
+      "prior_threshold015_locked": {
+        "pa_deg": 16.163923329285364,
+        "fl_mm": 75.14060050786154,
+        "mt_mm": 21.764041043177045
+      }
+    }
+  },
+  {
+    "image_id": "im_03_arch",
+    "image_path": "UMUD_Optimization_Suite_2026-11-08/external_benchmark/architecture/benchmark_dataset_architecture_v0.1.0/im_03_arch.tif",
+    "probability_path": "UMUD_RoadTo040_2026-11-09/cache/probabilities/tam_frozen/benchmark/im_03_arch.npz",
+    "aponeuroses": [
+      [
+        99.2578125,
+        90.40348617428893,
+        563.3203125,
+        122.61008036170604
+      ],
+      [
+        99.2578125,
+        198.6810405187428,
+        559.453125,
+        275.2432598154904
+      ]
+    ],
+    "mm_per_pixel": 0.12987012987012986,
+    "truth": {
+      "pa_deg": 23.80866666666667,
+      "fl_mm": 44.371150278812614,
+      "mt_mm": 16.74379097048857
+    },
+    "screened": true,
+    "controls": {
+      "reference_0.51346": {
+        "pa_deg": 25.124988890134034,
+        "fl_mm": 46.925328686753865,
+        "mt_mm": 16.959683252151514
+      },
+      "prior_threshold015_free": {
+        "pa_deg": 24.629426970913194,
+        "fl_mm": 48.44265008483482,
+        "mt_mm": 16.959683252151514
+      },
+      "prior_threshold015_locked": {
+        "pa_deg": 24.629426970913194,
+        "fl_mm": 48.44265008483482,
+        "mt_mm": 16.959683252151514
+      }
+    }
+  },
+  {
+    "image_id": "im_04_arch",
+    "image_path": "UMUD_Optimization_Suite_2026-11-08/external_benchmark/architecture/benchmark_dataset_architecture_v0.1.0/im_04_arch.tif",
+    "probability_path": "UMUD_RoadTo040_2026-11-09/cache/probabilities/tam_frozen/benchmark/im_04_arch.npz",
+    "aponeuroses": [
+      [
+        236.1953125,
+        77.63635419333872,
+        995.39453125,
+        86.55343608286931
+      ],
+      [
+        238.60546875,
+        247.36949316575996,
+        990.57421875,
+        342.3778715151667
+      ]
+    ],
+    "mm_per_pixel": 0.07936507936507936,
+    "truth": {
+      "pa_deg": 19.396761904761906,
+      "fl_mm": 61.317267573219944,
+      "mt_mm": 16.60306500425548
+    },
+    "screened": false,
+    "controls": {
+      "reference_0.51346": {
+        "pa_deg": 18.987646539083904,
+        "fl_mm": 70.59418024090573,
+        "mt_mm": 16.88832867465053
+      },
+      "prior_threshold015_free": {
+        "pa_deg": 18.7657207077973,
+        "fl_mm": 72.23973496786681,
+        "mt_mm": 16.88832867465053
+      },
+      "prior_threshold015_locked": {
+        "pa_deg": 18.7657207077973,
+        "fl_mm": 72.23973496786681,
+        "mt_mm": 16.88832867465053
+      }
+    }
+  },
+  {
+    "image_id": "im_05_arch",
+    "image_path": "UMUD_Optimization_Suite_2026-11-08/external_benchmark/architecture/benchmark_dataset_architecture_v0.1.0/im_05_arch.tif",
+    "probability_path": "UMUD_RoadTo040_2026-11-09/cache/probabilities/tam_frozen/benchmark/im_05_arch.npz",
+    "aponeuroses": [
+      [
+        99.2578125,
+        76.05809353533769,
+        565.8984375,
+        85.24731654136735
+      ],
+      [
+        99.2578125,
+        210.77062076127467,
+        564.609375,
+        276.35613608294443
+      ]
+    ],
+    "mm_per_pixel": 0.12987012987012986,
+    "truth": {
+      "pa_deg": 24.281047619047623,
+      "fl_mm": 71.82484848438466,
+      "mt_mm": 20.8842547930303
+    },
+    "screened": false,
+    "controls": {
+      "reference_0.51346": {
+        "pa_deg": 20.969663260954682,
+        "fl_mm": 78.12635543312017,
+        "mt_mm": 21.15887865983463
+      },
+      "prior_threshold015_free": {
+        "pa_deg": 22.96433696752777,
+        "fl_mm": 67.46781894383898,
+        "mt_mm": 21.15887865983463
+      },
+      "prior_threshold015_locked": {
+        "pa_deg": 22.96433696752777,
+        "fl_mm": 67.46781894383898,
+        "mt_mm": 21.15887865983463
+      }
+    }
+  },
+  {
+    "image_id": "im_06_arch",
+    "image_path": "UMUD_Optimization_Suite_2026-11-08/external_benchmark/architecture/benchmark_dataset_architecture_v0.1.0/im_06_arch.tif",
+    "probability_path": "UMUD_RoadTo040_2026-11-09/cache/probabilities/tam_frozen/benchmark/im_06_arch.npz",
+    "aponeuroses": [
+      [
+        151.5625,
+        148.79276750903523,
+        529.6875,
+        151.54310583971528
+      ],
+      [
+        190.625,
+        290.87462023806967,
+        529.6875,
+        288.1924344076899
+      ]
+    ],
+    "mm_per_pixel": 0.13513513513513514,
+    "truth": {
+      "pa_deg": 14.24709523809524,
+      "fl_mm": 81.57555341036036,
+      "mt_mm": 18.712078506576578
+    },
+    "screened": false,
+    "controls": {
+      "reference_0.51346": {
+        "pa_deg": 12.511274455877604,
+        "fl_mm": 84.21574225510831,
+        "mt_mm": 18.8139902321893
+      },
+      "prior_threshold015_free": {
+        "pa_deg": 13.307550907249606,
+        "fl_mm": 79.47825362502587,
+        "mt_mm": 18.8139902321893
+      },
+      "prior_threshold015_locked": {
+        "pa_deg": 13.307550907249606,
+        "fl_mm": 79.47825362502587,
+        "mt_mm": 18.8139902321893
+      }
+    }
+  },
+  {
+    "image_id": "im_07_arch",
+    "image_path": "UMUD_Optimization_Suite_2026-11-08/external_benchmark/architecture/benchmark_dataset_architecture_v0.1.0/im_07_arch.tif",
+    "probability_path": "UMUD_RoadTo040_2026-11-09/cache/probabilities/tam_frozen/benchmark/im_07_arch.npz",
+    "aponeuroses": [
+      [
+        1.0,
+        37.65960060530052,
+        510.0,
+        50.92624231770941
+      ],
+      [
+        1.0,
+        157.8337265046548,
+        510.0,
+        160.5108055906328
+      ]
+    ],
+    "mm_per_pixel": 0.11764705882352941,
+    "truth": {
+      "pa_deg": 16.52466666666667,
+      "fl_mm": 46.17257142831933,
+      "mt_mm": 13.541725490616255
+    },
+    "screened": false,
+    "controls": {
+      "reference_0.51346": {
+        "pa_deg": 14.601621100948078,
+        "fl_mm": 52.146933438626895,
+        "mt_mm": 13.515217010133979
+      },
+      "prior_threshold015_free": {
+        "pa_deg": 14.551376349566075,
+        "fl_mm": 52.31529730411897,
+        "mt_mm": 13.515217010133979
+      },
+      "prior_threshold015_locked": {
+        "pa_deg": 14.551376349566075,
+        "fl_mm": 52.31529730411897,
+        "mt_mm": 13.515217010133979
+      }
+    }
+  },
+  {
+    "image_id": "im_08_arch",
+    "image_path": "UMUD_Optimization_Suite_2026-11-08/external_benchmark/architecture/benchmark_dataset_architecture_v0.1.0/im_08_arch.tif",
+    "probability_path": "UMUD_RoadTo040_2026-11-09/cache/probabilities/tam_frozen/benchmark/im_08_arch.npz",
+    "aponeuroses": [
+      [
+        110.9375,
+        118.62953538873569,
+        568.75,
+        132.51083489790923
+      ],
+      [
+        110.9375,
+        336.38042136164546,
+        568.75,
+        348.222936890104
+      ]
+    ],
+    "mm_per_pixel": 0.11235955056179775,
+    "truth": {
+      "pa_deg": 23.02914285714286,
+      "fl_mm": 63.253900481605136,
+      "mt_mm": 24.358314606308188
+    },
+    "screened": false,
+    "controls": {
+      "reference_0.51346": {
+        "pa_deg": 21.773542145212247,
+        "fl_mm": 65.34039548591795,
+        "mt_mm": 24.351853256466544
+      },
+      "prior_threshold015_free": {
+        "pa_deg": 21.34881948430487,
+        "fl_mm": 66.61967568529884,
+        "mt_mm": 24.351853256466544
+      },
+      "prior_threshold015_locked": {
+        "pa_deg": 21.34881948430487,
+        "fl_mm": 66.61967568529884,
+        "mt_mm": 24.351853256466544
+      }
+    }
+  },
+  {
+    "image_id": "im_09_arch",
+    "image_path": "UMUD_Optimization_Suite_2026-11-08/external_benchmark/architecture/benchmark_dataset_architecture_v0.1.0/im_09_arch.tif",
+    "probability_path": "UMUD_RoadTo040_2026-11-09/cache/probabilities/tam_frozen/benchmark/im_09_arch.npz",
+    "aponeuroses": [
+      [
+        106.25,
+        197.6866335253095,
+        540.625,
+        253.27083713489287
+      ],
+      [
+        106.25,
+        355.85158651955356,
+        540.625,
+        388.4485889803095
+      ]
+    ],
+    "mm_per_pixel": 0.10638297872340426,
+    "truth": {
+      "pa_deg": 15.231285714285717,
+      "fl_mm": 56.38369300924012,
+      "mt_mm": 15.497831813789249
+    },
+    "screened": false,
+    "controls": {
+      "reference_0.51346": {
+        "pa_deg": 11.682577193013941,
+        "fl_mm": 62.71271110342842,
+        "mt_mm": 15.60333536381174
+      },
+      "prior_threshold015_free": {
+        "pa_deg": 16.82858386503947,
+        "fl_mm": 46.053137482730484,
+        "mt_mm": 15.60333536381174
+      },
+      "prior_threshold015_locked": {
+        "pa_deg": 16.82858386503947,
+        "fl_mm": 46.053137482730484,
+        "mt_mm": 15.60333536381174
+      }
+    }
+  },
+  {
+    "image_id": "im_10_arch",
+    "image_path": "UMUD_Optimization_Suite_2026-11-08/external_benchmark/architecture/benchmark_dataset_architecture_v0.1.0/im_10_arch.tif",
+    "probability_path": "UMUD_RoadTo040_2026-11-09/cache/probabilities/tam_frozen/benchmark/im_10_arch.npz",
+    "aponeuroses": [
+      [
+        68.75,
+        110.59623968398097,
+        640.625,
+        117.74308575714815
+      ],
+      [
+        128.125,
+        342.88357645754587,
+        676.5625,
+        343.02461258451854
+      ]
+    ],
+    "mm_per_pixel": 0.08928571428571429,
+    "truth": {
+      "pa_deg": 24.390190476190476,
+      "fl_mm": 50.179409013605444,
+      "mt_mm": 20.1561224489796
+    },
+    "screened": false,
+    "controls": {
+      "reference_0.51346": {
+        "pa_deg": 19.99784069791142,
+        "fl_mm": 58.80756650100724,
+        "mt_mm": 20.393642841406688
+      },
+      "prior_threshold015_free": {
+        "pa_deg": 20.86919221558978,
+        "fl_mm": 56.75677200347927,
+        "mt_mm": 20.393642841406688
+      },
+      "prior_threshold015_locked": {
+        "pa_deg": 20.86919221558978,
+        "fl_mm": 56.75677200347927,
+        "mt_mm": 20.393642841406688
+      }
+    }
+  },
+  {
+    "image_id": "im_11_arch",
+    "image_path": "UMUD_Optimization_Suite_2026-11-08/external_benchmark/architecture/benchmark_dataset_architecture_v0.1.0/im_11_arch.tif",
+    "probability_path": "UMUD_RoadTo040_2026-11-09/cache/probabilities/tam_frozen/benchmark/im_11_arch.npz",
+    "aponeuroses": [
+      [
+        99.2578125,
+        85.75072924890952,
+        563.3203125,
+        132.4652452206073
+      ],
+      [
+        101.8359375,
+        172.13161186850735,
+        560.7421875,
+        239.65261940044803
+      ]
+    ],
+    "mm_per_pixel": 0.12987012987012986,
+    "truth": {
+      "pa_deg": 14.863666666666669,
+      "fl_mm": 50.554808287006814,
+      "mt_mm": 12.359907235936927
+    },
+    "screened": true,
+    "controls": {
+      "reference_0.51346": {
+        "pa_deg": 16.345611808102028,
+        "fl_mm": 48.077909681570965,
+        "mt_mm": 12.569367324638868
+      },
+      "prior_threshold015_free": {
+        "pa_deg": 16.36534230729162,
+        "fl_mm": 50.80615189750793,
+        "mt_mm": 12.569367324638868
+      },
+      "prior_threshold015_locked": {
+        "pa_deg": 16.36534230729162,
+        "fl_mm": 50.80615189750793,
+        "mt_mm": 12.569367324638868
+      }
+    }
+  },
+  {
+    "image_id": "im_12_arch",
+    "image_path": "UMUD_Optimization_Suite_2026-11-08/external_benchmark/architecture/benchmark_dataset_architecture_v0.1.0/im_12_arch.tif",
+    "probability_path": "UMUD_RoadTo040_2026-11-09/cache/probabilities/tam_frozen/benchmark/im_12_arch.npz",
+    "aponeuroses": [
+      [
+        110.9375,
+        125.63965502494932,
+        528.125,
+        150.94142109398197
+      ],
+      [
+        112.5,
+        261.531555378493,
+        564.0625,
+        316.17051076080253
+      ]
+    ],
+    "mm_per_pixel": 0.11235955056179775,
+    "truth": {
+      "pa_deg": 17.38052380952381,
+      "fl_mm": 67.48514178682717,
+      "mt_mm": 16.470390582910657
+    },
+    "screened": false,
+    "controls": {
+      "reference_0.51346": {
+        "pa_deg": 16.863039940513055,
+        "fl_mm": 64.15110247874705,
+        "mt_mm": 16.667292015533913
+      },
+      "prior_threshold015_free": {
+        "pa_deg": 15.973993771614557,
+        "fl_mm": 68.25177816709699,
+        "mt_mm": 16.667292015533913
+      },
+      "prior_threshold015_locked": {
+        "pa_deg": 15.973993771614557,
+        "fl_mm": 68.25177816709699,
+        "mt_mm": 16.667292015533913
+      }
+    }
+  },
+  {
+    "image_id": "im_13_arch",
+    "image_path": "UMUD_Optimization_Suite_2026-11-08/external_benchmark/architecture/benchmark_dataset_architecture_v0.1.0/im_13_arch.tif",
+    "probability_path": "UMUD_RoadTo040_2026-11-09/cache/probabilities/tam_frozen/benchmark/im_13_arch.npz",
+    "aponeuroses": [
+      [
+        110.9375,
+        130.49840270182784,
+        565.625,
+        153.63698485623723
+      ],
+      [
+        112.5,
+        284.7721686116227,
+        565.625,
+        315.94711595619464
+      ]
+    ],
+    "mm_per_pixel": 0.11235955056179775,
+    "truth": {
+      "pa_deg": 13.733666666666668,
+      "fl_mm": 67.67349384643124,
+      "mt_mm": 17.71453718583734
+    },
+    "screened": false,
+    "controls": {
+      "reference_0.51346": {
+        "pa_deg": 15.172685207194867,
+        "fl_mm": 70.85279801612593,
+        "mt_mm": 17.78114511133316
+      },
+      "prior_threshold015_free": {
+        "pa_deg": 15.113655730356134,
+        "fl_mm": 70.83384320699776,
+        "mt_mm": 17.78114511133316
+      },
+      "prior_threshold015_locked": {
+        "pa_deg": 15.113655730356134,
+        "fl_mm": 70.83384320699776,
+        "mt_mm": 17.78114511133316
+      }
+    }
+  },
+  {
+    "image_id": "im_14_arch",
+    "image_path": "UMUD_Optimization_Suite_2026-11-08/external_benchmark/architecture/benchmark_dataset_architecture_v0.1.0/im_14_arch.tif",
+    "probability_path": "UMUD_RoadTo040_2026-11-09/cache/probabilities/tam_frozen/benchmark/im_14_arch.npz",
+    "aponeuroses": [
+      [
+        97.96875,
+        81.8755053600452,
+        565.8984375,
+        123.91429957221452
+      ],
+      [
+        97.96875,
+        242.58563117797482,
+        532.3828125,
+        293.3381218253672
+      ]
+    ],
+    "mm_per_pixel": 0.12987012987012986,
+    "truth": {
+      "pa_deg": 23.626809523809523,
+      "fl_mm": 54.0052319109462,
+      "mt_mm": 21.36098948690786
+    },
+    "screened": false,
+    "controls": {
+      "reference_0.51346": {
+        "pa_deg": 19.9136836979208,
+        "fl_mm": 66.49565094922066,
+        "mt_mm": 21.632791635240114
+      },
+      "prior_threshold015_free": {
+        "pa_deg": 19.667616208723516,
+        "fl_mm": 66.28858946179605,
+        "mt_mm": 21.632791635240114
+      },
+      "prior_threshold015_locked": {
+        "pa_deg": 19.667616208723516,
+        "fl_mm": 66.28858946179605,
+        "mt_mm": 21.632791635240114
+      }
+    }
+  },
+  {
+    "image_id": "im_15_arch",
+    "image_path": "UMUD_Optimization_Suite_2026-11-08/external_benchmark/architecture/benchmark_dataset_architecture_v0.1.0/im_15_arch.tif",
+    "probability_path": "UMUD_RoadTo040_2026-11-09/cache/probabilities/tam_frozen/benchmark/im_15_arch.npz",
+    "aponeuroses": [
+      [
+        294.0390625,
+        78.36900406338037,
+        995.39453125,
+        85.51627540369441
+      ],
+      [
+        236.1953125,
+        255.48461913878538,
+        995.39453125,
+        317.43219626671726
+      ]
+    ],
+    "mm_per_pixel": 0.07936507936507936,
+    "truth": {
+      "pa_deg": 17.19461904761905,
+      "fl_mm": 59.5659410436508,
+      "mt_mm": 16.054195010907033
+    },
+    "screened": true,
+    "controls": {
+      "reference_0.51346": {
+        "pa_deg": 17.310272610465056,
+        "fl_mm": 61.74817312647083,
+        "mt_mm": 16.41870441820045
+      },
+      "prior_threshold015_free": {
+        "pa_deg": 17.408934668352906,
+        "fl_mm": 62.58987859007506,
+        "mt_mm": 16.41870441820045
+      },
+      "prior_threshold015_locked": {
+        "pa_deg": 17.408934668352906,
+        "fl_mm": 62.58987859007506,
+        "mt_mm": 16.41870441820045
+      }
+    }
+  },
+  {
+    "image_id": "im_16_arch",
+    "image_path": "UMUD_Optimization_Suite_2026-11-08/external_benchmark/architecture/benchmark_dataset_architecture_v0.1.0/im_16_arch.tif",
+    "probability_path": "UMUD_RoadTo040_2026-11-09/cache/probabilities/tam_frozen/benchmark/im_16_arch.npz",
+    "aponeuroses": [
+      [
+        99.2578125,
+        84.27372938341183,
+        563.3203125,
+        132.1227090577025
+      ],
+      [
+        99.2578125,
+        171.54430583010836,
+        560.7421875,
+        234.93870827375451
+      ]
+    ],
+    "mm_per_pixel": 0.12987012987012986,
+    "truth": {
+      "pa_deg": 14.795238095238096,
+      "fl_mm": 49.514403216481135,
+      "mt_mm": 12.084935065250459
+    },
+    "screened": true,
+    "controls": {
+      "reference_0.51346": {
+        "pa_deg": 16.047052957015833,
+        "fl_mm": 48.57608324522663,
+        "mt_mm": 12.360545670623745
+      },
+      "prior_threshold015_free": {
+        "pa_deg": 15.422039250580259,
+        "fl_mm": 49.17318097974846,
+        "mt_mm": 12.360545670623745
+      },
+      "prior_threshold015_locked": {
+        "pa_deg": 15.422039250580259,
+        "fl_mm": 49.17318097974846,
+        "mt_mm": 12.360545670623745
+      }
+    }
+  },
+  {
+    "image_id": "im_17_arch",
+    "image_path": "UMUD_Optimization_Suite_2026-11-08/external_benchmark/architecture/benchmark_dataset_architecture_v0.1.0/im_17_arch.tif",
+    "probability_path": "UMUD_RoadTo040_2026-11-09/cache/probabilities/tam_frozen/benchmark/im_17_arch.npz",
+    "aponeuroses": [
+      [
+        96.6796875,
+        88.25563158687683,
+        563.3203125,
+        125.02512105506639
+      ],
+      [
+        99.2578125,
+        240.1225425424995,
+        556.875,
+        287.63425355421106
+      ]
+    ],
+    "mm_per_pixel": 0.12987012987012986,
+    "truth": {
+      "pa_deg": 17.18542857142857,
+      "fl_mm": 69.30585652453927,
+      "mt_mm": 20.124279529993828
+    },
+    "screened": false,
+    "controls": {
+      "reference_0.51346": {
+        "pa_deg": 18.161407107036084,
+        "fl_mm": 67.79114791229117,
+        "mt_mm": 20.440309284464078
+      },
+      "prior_threshold015_free": {
+        "pa_deg": 17.966748364653107,
+        "fl_mm": 68.54148813693438,
+        "mt_mm": 20.440309284464078
+      },
+      "prior_threshold015_locked": {
+        "pa_deg": 17.966748364653107,
+        "fl_mm": 68.54148813693438,
+        "mt_mm": 20.440309284464078
+      }
+    }
+  },
+  {
+    "image_id": "im_18_arch",
+    "image_path": "UMUD_Optimization_Suite_2026-11-08/external_benchmark/architecture/benchmark_dataset_architecture_v0.1.0/im_18_arch.tif",
+    "probability_path": "UMUD_RoadTo040_2026-11-09/cache/probabilities/tam_frozen/benchmark/im_18_arch.npz",
+    "aponeuroses": [
+      [
+        245.8359375,
+        89.97875704497092,
+        992.984375,
+        104.71757656689753
+      ],
+      [
+        238.60546875,
+        332.38611685005753,
+        961.65234375,
+        401.93138701977387
+      ]
+    ],
+    "mm_per_pixel": 0.07936507936507936,
+    "truth": {
+      "pa_deg": 19.602166666666665,
+      "fl_mm": 68.81871913545855,
+      "mt_mm": 21.46139329850971
+    },
+    "screened": false,
+    "controls": {
+      "reference_0.51346": {
+        "pa_deg": 18.508833687564046,
+        "fl_mm": 79.73280419035423,
+        "mt_mm": 21.465662797142816
+      },
+      "prior_threshold015_free": {
+        "pa_deg": 18.813225674166258,
+        "fl_mm": 77.428829708914,
+        "mt_mm": 21.465662797142816
+      },
+      "prior_threshold015_locked": {
+        "pa_deg": 18.813225674166258,
+        "fl_mm": 77.428829708914,
+        "mt_mm": 21.465662797142816
+      }
+    }
+  },
+  {
+    "image_id": "im_19_arch",
+    "image_path": "UMUD_Optimization_Suite_2026-11-08/external_benchmark/architecture/benchmark_dataset_architecture_v0.1.0/im_19_arch.tif",
+    "probability_path": "UMUD_RoadTo040_2026-11-09/cache/probabilities/tam_frozen/benchmark/im_19_arch.npz",
+    "aponeuroses": [
+      [
+        53.125,
+        143.42511004560566,
+        623.4375,
+        161.15413277555257
+      ],
+      [
+        53.125,
+        364.20820109988773,
+        625.0,
+        388.85749579737745
+      ]
+    ],
+    "mm_per_pixel": 0.08928571428571429,
+    "truth": {
+      "pa_deg": 16.017277777777778,
+      "fl_mm": 68.74328125023808,
+      "mt_mm": 30.027802579365083
+    },
+    "screened": false,
+    "controls": {
+      "reference_0.51346": {
+        "pa_deg": 16.296719905844228,
+        "fl_mm": 72.98282359447498,
+        "mt_mm": 20.018710101624425
+      },
+      "prior_threshold015_free": {
+        "pa_deg": 16.504312401490566,
+        "fl_mm": 72.20053584939986,
+        "mt_mm": 20.018710101624425
+      },
+      "prior_threshold015_locked": {
+        "pa_deg": 16.504312401490566,
+        "fl_mm": 72.20053584939986,
+        "mt_mm": 20.018710101624425
+      }
+    }
+  },
+  {
+    "image_id": "im_20_arch",
+    "image_path": "UMUD_Optimization_Suite_2026-11-08/external_benchmark/architecture/benchmark_dataset_architecture_v0.1.0/im_20_arch.tif",
+    "probability_path": "UMUD_RoadTo040_2026-11-09/cache/probabilities/tam_frozen/benchmark/im_20_arch.npz",
+    "aponeuroses": [],
+    "mm_per_pixel": 0.12987012987012986,
+    "truth": {
+      "pa_deg": 18.196555555555555,
+      "fl_mm": 65.27404761976192,
+      "mt_mm": 21.670021645303034
+    },
+    "screened": true,
+    "controls": {
+      "reference_0.51346": {
+        "pa_deg": 18.83427474706754,
+        "fl_mm": 64.66084082353778,
+        "mt_mm": 21.333566372045627
+      },
+      "prior_threshold015_free": {
+        "pa_deg": 18.83427474706754,
+        "fl_mm": 64.66084082353778,
+        "mt_mm": 21.333566372045627
+      },
+      "prior_threshold015_locked": {
+        "pa_deg": 18.83427474706754,
+        "fl_mm": 64.66084082353778,
+        "mt_mm": 21.333566372045627
+      }
+    }
+  },
+  {
+    "image_id": "im_21_arch",
+    "image_path": "UMUD_Optimization_Suite_2026-11-08/external_benchmark/architecture/benchmark_dataset_architecture_v0.1.0/im_21_arch.tif",
+    "probability_path": "UMUD_RoadTo040_2026-11-09/cache/probabilities/tam_frozen/benchmark/im_21_arch.npz",
+    "aponeuroses": [
+      [
+        99.2578125,
+        59.580675489464355,
+        564.609375,
+        70.49197873714239
+      ],
+      [
+        99.2578125,
+        167.66046348397663,
+        562.03125,
+        220.16476373563762
+      ]
+    ],
+    "mm_per_pixel": 0.12987012987012986,
+    "truth": {
+      "pa_deg": 16.36438888888889,
+      "fl_mm": 70.22052669541847,
+      "mt_mm": 16.447445886839837
+    },
+    "screened": true,
+    "controls": {
+      "reference_0.51346": {
+        "pa_deg": 15.709502634902107,
+        "fl_mm": 72.26599040484783,
+        "mt_mm": 16.741105417306013
+      },
+      "prior_threshold015_free": {
+        "pa_deg": 16.153284481175135,
+        "fl_mm": 68.68390665448757,
+        "mt_mm": 16.741105417306013
+      },
+      "prior_threshold015_locked": {
+        "pa_deg": 16.153284481175135,
+        "fl_mm": 68.68390665448757,
+        "mt_mm": 16.741105417306013
+      }
+    }
+  },
+  {
+    "image_id": "im_22_arch",
+    "image_path": "UMUD_Optimization_Suite_2026-11-08/external_benchmark/architecture/benchmark_dataset_architecture_v0.1.0/im_22_arch.tif",
+    "probability_path": "UMUD_RoadTo040_2026-11-09/cache/probabilities/tam_frozen/benchmark/im_22_arch.npz",
+    "aponeuroses": [
+      [
+        112.5,
+        114.10448564009972,
+        568.75,
+        117.64783489166726
+      ],
+      [
+        112.5,
+        294.9933975984595,
+        567.1875,
+        294.8066911563901
+      ]
+    ],
+    "mm_per_pixel": 0.11235955056179775,
+    "truth": {
+      "pa_deg": 17.363722222222222,
+      "fl_mm": 73.51382022458802,
+      "mt_mm": 20.126429463077397
+    },
+    "screened": false,
+    "controls": {
+      "reference_0.51346": {
+        "pa_deg": 15.06282688151038,
+        "fl_mm": 76.16340292830017,
+        "mt_mm": 20.115724886561427
+      },
+      "prior_threshold015_free": {
+        "pa_deg": 15.549016469855523,
+        "fl_mm": 73.80811862687858,
+        "mt_mm": 20.115724886561427
+      },
+      "prior_threshold015_locked": {
+        "pa_deg": 15.549016469855523,
+        "fl_mm": 73.80811862687858,
+        "mt_mm": 20.115724886561427
+      }
+    }
+  },
+  {
+    "image_id": "im_23_arch",
+    "image_path": "UMUD_Optimization_Suite_2026-11-08/external_benchmark/architecture/benchmark_dataset_architecture_v0.1.0/im_23_arch.tif",
+    "probability_path": "UMUD_RoadTo040_2026-11-09/cache/probabilities/tam_frozen/benchmark/im_23_arch.npz",
+    "aponeuroses": [
+      [
+        97.96875,
+        77.39863449743257,
+        560.7421875,
+        104.6847062460046
+      ],
+      [
+        96.6796875,
+        173.81159259067266,
+        560.7421875,
+        239.03774728104204
+      ]
+    ],
+    "mm_per_pixel": 0.12987012987012986,
+    "truth": {
+      "pa_deg": 16.605833333333333,
+      "fl_mm": 55.67121212140692,
+      "mt_mm": 14.764285715086574
+    },
+    "screened": true,
+    "controls": {
+      "reference_0.51346": {
+        "pa_deg": 18.84897052648803,
+        "fl_mm": 52.28282559562217,
+        "mt_mm": 14.996570317617294
+      },
+      "prior_threshold015_free": {
+        "pa_deg": 17.87379274422254,
+        "fl_mm": 55.774451892952726,
+        "mt_mm": 14.996570317617294
+      },
+      "prior_threshold015_locked": {
+        "pa_deg": 17.87379274422254,
+        "fl_mm": 55.774451892952726,
+        "mt_mm": 14.996570317617294
+      }
+    }
+  },
+  {
+    "image_id": "im_24_arch",
+    "image_path": "UMUD_Optimization_Suite_2026-11-08/external_benchmark/architecture/benchmark_dataset_architecture_v0.1.0/im_24_arch.tif",
+    "probability_path": "UMUD_RoadTo040_2026-11-09/cache/probabilities/tam_frozen/benchmark/im_24_arch.npz",
+    "aponeuroses": [
+      [
+        96.6796875,
+        78.5221732000585,
+        560.7421875,
+        103.59010892016302
+      ],
+      [
+        96.6796875,
+        172.12282470183047,
+        556.875,
+        241.78864922004047
+      ]
+    ],
+    "mm_per_pixel": 0.12987012987012986,
+    "truth": {
+      "pa_deg": 16.597666666666665,
+      "fl_mm": 55.91611111039683,
+      "mt_mm": 14.844523810324683
+    },
+    "screened": true,
+    "controls": {
+      "reference_0.51346": {
+        "pa_deg": 17.86114014230374,
+        "fl_mm": 56.857529356150316,
+        "mt_mm": 15.065460471817117
+      },
+      "prior_threshold015_free": {
+        "pa_deg": 18.623543186659063,
+        "fl_mm": 54.03742379170289,
+        "mt_mm": 15.065460471817117
+      },
+      "prior_threshold015_locked": {
+        "pa_deg": 18.623543186659063,
+        "fl_mm": 54.03742379170289,
+        "mt_mm": 15.065460471817117
+      }
+    }
+  },
+  {
+    "image_id": "im_25_arch",
+    "image_path": "UMUD_Optimization_Suite_2026-11-08/external_benchmark/architecture/benchmark_dataset_architecture_v0.1.0/im_25_arch.tif",
+    "probability_path": "UMUD_RoadTo040_2026-11-09/cache/probabilities/tam_frozen/benchmark/im_25_arch.npz",
+    "aponeuroses": [
+      [
+        110.9375,
+        124.67225377579021,
+        568.75,
+        140.09497199788177
+      ],
+      [
+        110.9375,
+        296.1791957321567,
+        567.1875,
+        321.31802762988866
+      ]
+    ],
+    "mm_per_pixel": 0.11235955056179775,
+    "truth": {
+      "pa_deg": 17.859888888888886,
+      "fl_mm": 57.998133582665425,
+      "mt_mm": 19.53791510686641
+    },
+    "screened": false,
+    "controls": {
+      "reference_0.51346": {
+        "pa_deg": 19.50955747125111,
+        "fl_mm": 61.35156352052682,
+        "mt_mm": 19.81924914898483
+      },
+      "prior_threshold015_free": {
+        "pa_deg": 19.543280704268636,
+        "fl_mm": 61.206816258025974,
+        "mt_mm": 19.81924914898483
+      },
+      "prior_threshold015_locked": {
+        "pa_deg": 19.543280704268636,
+        "fl_mm": 61.206816258025974,
+        "mt_mm": 19.81924914898483
+      }
+    }
+  },
+  {
+    "image_id": "im_26_arch",
+    "image_path": "UMUD_Optimization_Suite_2026-11-08/external_benchmark/architecture/benchmark_dataset_architecture_v0.1.0/im_26_arch.tif",
+    "probability_path": "UMUD_RoadTo040_2026-11-09/cache/probabilities/tam_frozen/benchmark/im_26_arch.npz",
+    "aponeuroses": [
+      [
+        114.0625,
+        145.36027155432015,
+        568.75,
+        135.59722145131076
+      ],
+      [
+        117.1875,
+        345.74321284067054,
+        565.625,
+        342.80667540127916
+      ]
+    ],
+    "mm_per_pixel": 0.11235955056179775,
+    "truth": {
+      "pa_deg": 18.414166666666663,
+      "fl_mm": 64.11328183460675,
+      "mt_mm": 22.847078652397006
+    },
+    "screened": false,
+    "controls": {
+      "reference_0.51346": {
+        "pa_deg": 18.220251828261002,
+        "fl_mm": 75.41721300008258,
+        "mt_mm": 22.89844917057971
+      },
+      "prior_threshold015_free": {
+        "pa_deg": 18.477969809923483,
+        "fl_mm": 74.29306338890733,
+        "mt_mm": 22.89844917057971
+      },
+      "prior_threshold015_locked": {
+        "pa_deg": 18.477969809923483,
+        "fl_mm": 74.29306338890733,
+        "mt_mm": 22.89844917057971
+      }
+    }
+  },
+  {
+    "image_id": "im_28_arch",
+    "image_path": "UMUD_Optimization_Suite_2026-11-08/external_benchmark/architecture/benchmark_dataset_architecture_v0.1.0/im_28_arch.tif",
+    "probability_path": "UMUD_RoadTo040_2026-11-09/cache/probabilities/tam_frozen/benchmark/im_28_arch.npz",
+    "aponeuroses": [
+      [
+        67.1875,
+        163.26653670434067,
+        625.0,
+        142.87749898637563
+      ],
+      [
+        81.25,
+        356.69460493294434,
+        623.4375,
+        347.62359527442203
+      ]
+    ],
+    "mm_per_pixel": 0.08928571428571429,
+    "truth": {
+      "pa_deg": 14.782777777777776,
+      "fl_mm": 66.58127976238093,
+      "mt_mm": 17.72562500047619
+    },
+    "screened": false,
+    "controls": {
+      "reference_0.51346": {
+        "pa_deg": 14.900874811913463,
+        "fl_mm": 71.89199653638545,
+        "mt_mm": 17.79602954108991
+      },
+      "prior_threshold015_free": {
+        "pa_deg": 16.03233183729393,
+        "fl_mm": 66.39333581611444,
+        "mt_mm": 17.79602954108991
+      },
+      "prior_threshold015_locked": {
+        "pa_deg": 16.03233183729393,
+        "fl_mm": 66.39333581611444,
+        "mt_mm": 17.79602954108991
+      }
+    }
+  },
+  {
+    "image_id": "im_29_arch",
+    "image_path": "UMUD_Optimization_Suite_2026-11-08/external_benchmark/architecture/benchmark_dataset_architecture_v0.1.0/im_29_arch.tif",
+    "probability_path": "UMUD_RoadTo040_2026-11-09/cache/probabilities/tam_frozen/benchmark/im_29_arch.npz",
+    "aponeuroses": [
+      [
+        99.2578125,
+        78.65147702419623,
+        562.03125,
+        65.85411105847449
+      ],
+      [
+        96.6796875,
+        169.3761041861484,
+        563.3203125,
+        283.82966143197393
+      ]
+    ],
+    "mm_per_pixel": 0.12987012987012986,
+    "truth": {
+      "pa_deg": 20.359833333333334,
+      "fl_mm": 75.30166666744589,
+      "mt_mm": 20.761594516594517
+    },
+    "screened": false,
+    "controls": {
+      "reference_0.51346": {
+        "pa_deg": 21.80011065649719,
+        "fl_mm": 85.6219215068946,
+        "mt_mm": 20.065996596304675
+      },
+      "prior_threshold015_free": {
+        "pa_deg": 21.761871166743354,
+        "fl_mm": 76.14637017321712,
+        "mt_mm": 20.065996596304675
+      },
+      "prior_threshold015_locked": {
+        "pa_deg": 21.761871166743354,
+        "fl_mm": 79.98825052023479,
+        "mt_mm": 20.065996596304675
+      }
+    }
+  },
+  {
+    "image_id": "im_30_arch",
+    "image_path": "UMUD_Optimization_Suite_2026-11-08/external_benchmark/architecture/benchmark_dataset_architecture_v0.1.0/im_30_arch.tif",
+    "probability_path": "UMUD_RoadTo040_2026-11-09/cache/probabilities/tam_frozen/benchmark/im_30_arch.npz",
+    "aponeuroses": [
+      [
+        110.9375,
+        133.54475003150904,
+        567.1875,
+        153.49964387385927
+      ],
+      [
+        112.5,
+        313.18305123936995,
+        560.9375,
+        330.40934310478826
+      ]
+    ],
+    "mm_per_pixel": 0.11235955056179775,
+    "truth": {
+      "pa_deg": 21.05461111111111,
+      "fl_mm": 57.13619226014358,
+      "mt_mm": 19.907684145099882
+    },
+    "screened": false,
+    "controls": {
+      "reference_0.51346": {
+        "pa_deg": 18.95562910905324,
+        "fl_mm": 60.95467017079372,
+        "mt_mm": 20.042304296147012
+      },
+      "prior_threshold015_free": {
+        "pa_deg": 18.281532136667963,
+        "fl_mm": 63.099717589014865,
+        "mt_mm": 20.042304296147012
+      },
+      "prior_threshold015_locked": {
+        "pa_deg": 18.281532136667963,
+        "fl_mm": 63.099717589014865,
+        "mt_mm": 20.042304296147012
+      }
+    }
+  },
+  {
+    "image_id": "im_31_arch",
+    "image_path": "UMUD_Optimization_Suite_2026-11-08/external_benchmark/architecture/benchmark_dataset_architecture_v0.1.0/im_31_arch.tif",
+    "probability_path": "UMUD_RoadTo040_2026-11-09/cache/probabilities/tam_frozen/benchmark/im_31_arch.npz",
+    "aponeuroses": [
+      [
+        96.6796875,
+        81.52714545593949,
+        560.7421875,
+        102.83767679129565
+      ],
+      [
+        96.6796875,
+        177.78196348752954,
+        556.875,
+        231.7036492802374
+      ]
+    ],
+    "mm_per_pixel": 0.12987012987012986,
+    "truth": {
+      "pa_deg": 15.358222222222222,
+      "fl_mm": 58.548470418448765,
+      "mt_mm": 14.596269842027409
+    },
+    "screened": true,
+    "controls": {
+      "reference_0.51346": {
+        "pa_deg": 17.31033841697549,
+        "fl_mm": 58.90462261761331,
+        "mt_mm": 14.6297648234844
+      },
+      "prior_threshold015_free": {
+        "pa_deg": 16.47250540038972,
+        "fl_mm": 57.52437277091148,
+        "mt_mm": 14.6297648234844
+      },
+      "prior_threshold015_locked": {
+        "pa_deg": 16.47250540038972,
+        "fl_mm": 57.52437277091148,
+        "mt_mm": 14.6297648234844
+      }
+    }
+  },
+  {
+    "image_id": "im_32_arch",
+    "image_path": "UMUD_Optimization_Suite_2026-11-08/external_benchmark/architecture/benchmark_dataset_architecture_v0.1.0/im_32_arch.tif",
+    "probability_path": "UMUD_RoadTo040_2026-11-09/cache/probabilities/tam_frozen/benchmark/im_32_arch.npz",
+    "aponeuroses": [
+      [
+        161.51953125,
+        93.33251826664907,
+        910.3828125,
+        95.0915814601667
+      ],
+      [
+        192.984375,
+        271.04916515677075,
+        904.08984375,
+        295.0118641962447
+      ]
+    ],
+    "mm_per_pixel": 0.07936507936507936,
+    "truth": {
+      "pa_deg": 14.691222222222223,
+      "fl_mm": 62.02304232791004,
+      "mt_mm": 14.706141975097012
+    },
+    "screened": true,
+    "controls": {
+      "reference_0.51346": {
+        "pa_deg": 15.636374065282263,
+        "fl_mm": 59.107655102088465,
+        "mt_mm": 14.983246089350304
+      },
+      "prior_threshold015_free": {
+        "pa_deg": 13.980265684104094,
+        "fl_mm": 67.70330593216556,
+        "mt_mm": 14.983246089350304
+      },
+      "prior_threshold015_locked": {
+        "pa_deg": 13.980265684104094,
+        "fl_mm": 67.70330593216556,
+        "mt_mm": 14.983246089350304
+      }
+    }
+  },
+  {
+    "image_id": "im_33_arch",
+    "image_path": "UMUD_Optimization_Suite_2026-11-08/external_benchmark/architecture/benchmark_dataset_architecture_v0.1.0/im_33_arch.tif",
+    "probability_path": "UMUD_RoadTo040_2026-11-09/cache/probabilities/tam_frozen/benchmark/im_33_arch.npz",
+    "aponeuroses": [
+      [
+        97.96875,
+        84.28508579629923,
+        562.03125,
+        136.3090676127774
+      ],
+      [
+        100.546875,
+        169.9383179282683,
+        556.875,
+        245.5527468249981
+      ]
+    ],
+    "mm_per_pixel": 0.12987012987012986,
+    "truth": {
+      "pa_deg": 15.16977777777778,
+      "fl_mm": 52.74053391120492,
+      "mt_mm": 12.691536796991334
+    },
+    "screened": true,
+    "controls": {
+      "reference_0.51346": {
+        "pa_deg": 16.845414108881897,
+        "fl_mm": 46.57886660811396,
+        "mt_mm": 12.674411263986519
+      },
+      "prior_threshold015_free": {
+        "pa_deg": 16.366618224793623,
+        "fl_mm": 48.56789900778978,
+        "mt_mm": 12.674411263986519
+      },
+      "prior_threshold015_locked": {
+        "pa_deg": 16.366618224793623,
+        "fl_mm": 48.56789900778978,
+        "mt_mm": 12.674411263986519
+      }
+    }
+  },
+  {
+    "image_id": "im_34_arch",
+    "image_path": "UMUD_Optimization_Suite_2026-11-08/external_benchmark/architecture/benchmark_dataset_architecture_v0.1.0/im_34_arch.tif",
+    "probability_path": "UMUD_RoadTo040_2026-11-09/cache/probabilities/tam_frozen/benchmark/im_34_arch.npz",
+    "aponeuroses": [
+      [
+        99.2578125,
+        90.91244291444417,
+        562.03125,
+        121.25382402592535
+      ],
+      [
+        100.546875,
+        195.70268485700828,
+        560.7421875,
+        280.85792143500123
+      ]
+    ],
+    "mm_per_pixel": 0.12987012987012986,
+    "truth": {
+      "pa_deg": 23.307333333333332,
+      "fl_mm": 46.57240259718615,
+      "mt_mm": 17.126356420772012
+    },
+    "screened": true,
+    "controls": {
+      "reference_0.51346": {
+        "pa_deg": 26.337814067664134,
+        "fl_mm": 46.19241334181626,
+        "mt_mm": 17.168463594262334
+      },
+      "prior_threshold015_free": {
+        "pa_deg": 25.702365755394144,
+        "fl_mm": 47.553143125918254,
+        "mt_mm": 17.168463594262334
+      },
+      "prior_threshold015_locked": {
+        "pa_deg": 25.702365755394144,
+        "fl_mm": 47.553143125918254,
+        "mt_mm": 17.168463594262334
+      }
+    }
+  },
+  {
+    "image_id": "im_35_arch",
+    "image_path": "UMUD_Optimization_Suite_2026-11-08/external_benchmark/architecture/benchmark_dataset_architecture_v0.1.0/im_35_arch.tif",
+    "probability_path": "UMUD_RoadTo040_2026-11-09/cache/probabilities/tam_frozen/benchmark/im_35_arch.npz",
+    "aponeuroses": [
+      [
+        99.2578125,
+        68.54467717654263,
+        564.609375,
+        119.58426343631447
+      ],
+      [
+        99.2578125,
+        184.89750820231214,
+        560.7421875,
+        280.3551547439075
+      ]
+    ],
+    "mm_per_pixel": 0.12987012987012986,
+    "truth": {
+      "pa_deg": 19.25072222222222,
+      "fl_mm": 60.0183694088023,
+      "mt_mm": 17.897229436904766
+    },
+    "screened": false,
+    "controls": {
+      "reference_0.51346": {
+        "pa_deg": 19.741745961560014,
+        "fl_mm": 61.22253833543359,
+        "mt_mm": 18.02258922206051
+      },
+      "prior_threshold015_free": {
+        "pa_deg": 19.7097544397904,
+        "fl_mm": 60.75471930826392,
+        "mt_mm": 18.02258922206051
+      },
+      "prior_threshold015_locked": {
+        "pa_deg": 19.7097544397904,
+        "fl_mm": 60.75471930826392,
+        "mt_mm": 18.02258922206051
+      }
+    }
+  }
+]

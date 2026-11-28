@@ -1,0 +1,113 @@
+Kaggle uses cookies from Google to deliver and enhance the quality of its services and to analyze traffic.
+Learn more
+OK, Got it.
+Paul Ritsche · Community Prediction Competition · 8 days to go
+Submit Prediction
+more_horiz
+UMUD Challenge: Muscle Architecture in Ultrasound Data
+
+Retrieve information of muscle thickness, pennation angle and fascicle from ultrasound (video) frames using fully automated approaches.
+
+Overview
+Data
+Code
+Models
+Discussion
+Leaderboard
+Rules
+Team
+Submissions
+emoji_people
+GAURAV PARKHEDKAR · 139th in this Competition · Posted 8 days ago
+arrow_drop_up
+0
+more_vert
+Clarification on standard annotation protocol for MT, PA, and FL
+
+Hi Organizers,
+
+Thank you for organizing this interesting challenge!
+
+In reviewing the musculoskeletal ultrasound literature (such as DL_Track and standard manual measurement protocols in ImageJ/Fiji), different conventions are sometimes adopted. To ensure our pipeline aligns with the ground truth annotation conventions used for this dataset, could you clarify a few protocol details?
+
+Muscle Thickness (MT) Orientation: When measuring thickness between the two aponeuroses, is the distance defined along the vertical image axis (column distance), or as the orthogonal/perpendicular distance normal to the deep aponeurosis?
+
+Pennation Angle (PA) Reference Horizon: Is the pennation angle defined strictly relative to the slope of the deep aponeurosis, or relative to the horizontal probe/image frame?
+
+Fascicle Sampling & Aggregation (PA / FL): In frames where several fascicle fragments are visible across the muscle belly, does the ground truth represent a single representative fascicle (e.g., from the central region), or an average/median of all visible fascicles?
+
+Fascicle Extrapolation (FL): For fascicles that extend beyond the ultrasound probe's field of view, was linear extrapolation to the aponeuroses used (as in DL_Track/SMA), or a standard trigonometric relation based on thickness and pennation angle?
+
+Thank you for your time and guidance!
+
+add_reaction
+React
+
+Please verify your phone number to reply to this topic.
+
+comment
+2 Comments
+Hotness
+Paul Ritsche
+
+Competition Host
+
+Posted 8 days ago
+
+arrow_drop_up
+0
+more_vert
+
+Hi @gauravparkhedkar,
+
+Column distance. But that doesn’t mean it’s physiologically the best approach. However, it’s the most feasible.
+Slope of the deep aponeurosis.
+Linear extrapolation.
+
+Hope that helps.
+
+BW, Paul
+
+emoji_people
+GAURAV PARKHEDKAR
+
+Topic Author
+
+Posted 8 days ago
+
+· 139th in this Competition
+
+arrow_drop_up
+0
+more_vert
+
+Hi Paul,
+
+Thank you so much for the quick and clear clarification—that is extremely helpful!
+
+Just two brief follow-ups to make sure our pipeline aligns with the dataset's ground truth:
+
+Fascicle Sampling & Aggregation (PA & FL):
+When multiple fascicles are visible in a frame, was a single representative fascicle selected (e.g., from the central region of the muscle belly), or was the mean/median taken across all visible fascicles?
+
+Column Distance Location for MT:
+Is the column thickness evaluated at the center column of the image (or averaged across multiple positions, like 3 discrete points / across the frame)? And was it measured between the inner borders of the aponeuroses (facing the muscle belly) or their midlines?
+
+Really appreciate your time and help!
+
+Paul Ritsche
+
+Competition Host
+
+Posted 5 days ago
+
+arrow_drop_up
+0
+more_vert
+
+Hi @gauravparkhedkar,
+
+Always 3 fascicles, by both raters, not the same fascicles. Then the mean of both averaged.
+As written in the data/overview page, again 3 discrete locations and always the inner borders.
+
+To state this again, just because this is the approach we used, doesnt mean it is the best one. I think selecting as many fascicles as possible (like DLTrack does) is probably the best approach, but this is too much manual effort.

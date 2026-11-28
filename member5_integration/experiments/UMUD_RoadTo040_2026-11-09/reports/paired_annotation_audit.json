@@ -1,0 +1,553 @@
+{
+  "dimension_matched_fascicle_images": 1045,
+  "dimension_matched_aponeurosis_images": 316,
+  "fascicle_images_with_exact_cross_dataset_pixel_hash": 78,
+  "matched": [
+    {
+      "fascicle_filename": "image_2109.tif",
+      "phase": "audit",
+      "aponeurosis_filenames": [
+        "image_0457.tif"
+      ]
+    },
+    {
+      "fascicle_filename": "image_2116.tif",
+      "phase": "audit",
+      "aponeurosis_filenames": [
+        "image_0468.tif"
+      ]
+    },
+    {
+      "fascicle_filename": "image_2119.tif",
+      "phase": "audit",
+      "aponeurosis_filenames": [
+        "image_0478.tif"
+      ]
+    },
+    {
+      "fascicle_filename": "image_2120.tif",
+      "phase": "audit",
+      "aponeurosis_filenames": [
+        "image_0482.tif"
+      ]
+    },
+    {
+      "fascicle_filename": "image_2121.tif",
+      "phase": "audit",
+      "aponeurosis_filenames": [
+        "image_0484.tif"
+      ]
+    },
+    {
+      "fascicle_filename": "image_2122.tif",
+      "phase": "audit",
+      "aponeurosis_filenames": [
+        "image_0485.tif"
+      ]
+    },
+    {
+      "fascicle_filename": "image_2123.tif",
+      "phase": "audit",
+      "aponeurosis_filenames": [
+        "image_0486.tif"
+      ]
+    },
+    {
+      "fascicle_filename": "image_2124.tif",
+      "phase": "audit",
+      "aponeurosis_filenames": [
+        "image_0489.tif"
+      ]
+    },
+    {
+      "fascicle_filename": "image_2126.tif",
+      "phase": "audit",
+      "aponeurosis_filenames": [
+        "image_0495.tif"
+      ]
+    },
+    {
+      "fascicle_filename": "image_2127.tif",
+      "phase": "audit",
+      "aponeurosis_filenames": [
+        "image_0499.tif"
+      ]
+    },
+    {
+      "fascicle_filename": "image_2130.tif",
+      "phase": "audit",
+      "aponeurosis_filenames": [
+        "image_1000.tif"
+      ]
+    },
+    {
+      "fascicle_filename": "image_2134.tif",
+      "phase": "audit",
+      "aponeurosis_filenames": [
+        "image_0510.tif"
+      ]
+    },
+    {
+      "fascicle_filename": "image_2135.tif",
+      "phase": "audit",
+      "aponeurosis_filenames": [
+        "image_0512.tif"
+      ]
+    },
+    {
+      "fascicle_filename": "image_2136.tif",
+      "phase": "audit",
+      "aponeurosis_filenames": [
+        "image_0514.tif"
+      ]
+    },
+    {
+      "fascicle_filename": "image_2137.tif",
+      "phase": "audit",
+      "aponeurosis_filenames": [
+        "image_0515.tif"
+      ]
+    },
+    {
+      "fascicle_filename": "image_2139.tif",
+      "phase": "audit",
+      "aponeurosis_filenames": [
+        "image_0518.tif"
+      ]
+    },
+    {
+      "fascicle_filename": "image_2141.tif",
+      "phase": "audit",
+      "aponeurosis_filenames": [
+        "image_0521.tif"
+      ]
+    },
+    {
+      "fascicle_filename": "image_2142.tif",
+      "phase": "audit",
+      "aponeurosis_filenames": [
+        "image_0522.tif"
+      ]
+    },
+    {
+      "fascicle_filename": "image_2146.tif",
+      "phase": "audit",
+      "aponeurosis_filenames": [
+        "image_0527.tif"
+      ]
+    },
+    {
+      "fascicle_filename": "image_2147.tif",
+      "phase": "audit",
+      "aponeurosis_filenames": [
+        "image_0529.tif"
+      ]
+    },
+    {
+      "fascicle_filename": "image_2148.tif",
+      "phase": "audit",
+      "aponeurosis_filenames": [
+        "image_0530.tif"
+      ]
+    },
+    {
+      "fascicle_filename": "image_2151.tif",
+      "phase": "audit",
+      "aponeurosis_filenames": [
+        "image_0533.tif"
+      ]
+    },
+    {
+      "fascicle_filename": "image_2152.tif",
+      "phase": "audit",
+      "aponeurosis_filenames": [
+        "image_0534.tif"
+      ]
+    },
+    {
+      "fascicle_filename": "image_2155.tif",
+      "phase": "audit",
+      "aponeurosis_filenames": [
+        "image_0537.tif"
+      ]
+    },
+    {
+      "fascicle_filename": "image_2156.tif",
+      "phase": "audit",
+      "aponeurosis_filenames": [
+        "image_0540.tif"
+      ]
+    },
+    {
+      "fascicle_filename": "image_2157.tif",
+      "phase": "audit",
+      "aponeurosis_filenames": [
+        "image_0544.tif"
+      ]
+    },
+    {
+      "fascicle_filename": "image_2159.tif",
+      "phase": "audit",
+      "aponeurosis_filenames": [
+        "image_0552.tif"
+      ]
+    },
+    {
+      "fascicle_filename": "image_2160.tif",
+      "phase": "audit",
+      "aponeurosis_filenames": [
+        "image_0554.tif"
+      ]
+    },
+    {
+      "fascicle_filename": "image_2161.tif",
+      "phase": "audit",
+      "aponeurosis_filenames": [
+        "image_0555.tif"
+      ]
+    },
+    {
+      "fascicle_filename": "image_2162.tif",
+      "phase": "audit",
+      "aponeurosis_filenames": [
+        "image_0557.tif"
+      ]
+    },
+    {
+      "fascicle_filename": "image_2163.tif",
+      "phase": "audit",
+      "aponeurosis_filenames": [
+        "image_0558.tif"
+      ]
+    },
+    {
+      "fascicle_filename": "image_2164.tif",
+      "phase": "audit",
+      "aponeurosis_filenames": [
+        "image_0559.tif"
+      ]
+    },
+    {
+      "fascicle_filename": "image_2167.tif",
+      "phase": "audit",
+      "aponeurosis_filenames": [
+        "image_0566.tif"
+      ]
+    },
+    {
+      "fascicle_filename": "image_2168.tif",
+      "phase": "audit",
+      "aponeurosis_filenames": [
+        "image_0567.tif"
+      ]
+    },
+    {
+      "fascicle_filename": "image_2171.tif",
+      "phase": "audit",
+      "aponeurosis_filenames": [
+        "image_0573.tif"
+      ]
+    },
+    {
+      "fascicle_filename": "image_2172.tif",
+      "phase": "audit",
+      "aponeurosis_filenames": [
+        "image_0574.tif"
+      ]
+    },
+    {
+      "fascicle_filename": "image_2173.tif",
+      "phase": "audit",
+      "aponeurosis_filenames": [
+        "image_1005.tif"
+      ]
+    },
+    {
+      "fascicle_filename": "image_2175.tif",
+      "phase": "audit",
+      "aponeurosis_filenames": [
+        "image_0578.tif"
+      ]
+    },
+    {
+      "fascicle_filename": "image_2176.tif",
+      "phase": "audit",
+      "aponeurosis_filenames": [
+        "image_0579.tif"
+      ]
+    },
+    {
+      "fascicle_filename": "image_2177.tif",
+      "phase": "audit",
+      "aponeurosis_filenames": [
+        "image_0581.tif"
+      ]
+    },
+    {
+      "fascicle_filename": "image_2178.tif",
+      "phase": "audit",
+      "aponeurosis_filenames": [
+        "image_0582.tif"
+      ]
+    },
+    {
+      "fascicle_filename": "image_2179.tif",
+      "phase": "audit",
+      "aponeurosis_filenames": [
+        "image_1006.tif"
+      ]
+    },
+    {
+      "fascicle_filename": "image_2187.tif",
+      "phase": "audit",
+      "aponeurosis_filenames": [
+        "image_0592.tif"
+      ]
+    },
+    {
+      "fascicle_filename": "image_2192.tif",
+      "phase": "audit",
+      "aponeurosis_filenames": [
+        "image_0593.tif"
+      ]
+    },
+    {
+      "fascicle_filename": "image_2196.tif",
+      "phase": "audit",
+      "aponeurosis_filenames": [
+        "image_0594.tif"
+      ]
+    },
+    {
+      "fascicle_filename": "image_2204.tif",
+      "phase": "development",
+      "aponeurosis_filenames": [
+        "image_0598.tif"
+      ]
+    },
+    {
+      "fascicle_filename": "image_2207.tif",
+      "phase": "development",
+      "aponeurosis_filenames": [
+        "image_0599.tif"
+      ]
+    },
+    {
+      "fascicle_filename": "image_2209.tif",
+      "phase": "development",
+      "aponeurosis_filenames": [
+        "image_0600.tif"
+      ]
+    },
+    {
+      "fascicle_filename": "image_2212.tif",
+      "phase": "development",
+      "aponeurosis_filenames": [
+        "image_0601.tif"
+      ]
+    },
+    {
+      "fascicle_filename": "image_2217.tif",
+      "phase": "development",
+      "aponeurosis_filenames": [
+        "image_0604.tif"
+      ]
+    },
+    {
+      "fascicle_filename": "image_2223.tif",
+      "phase": "development",
+      "aponeurosis_filenames": [
+        "image_0605.tif"
+      ]
+    },
+    {
+      "fascicle_filename": "image_2224.tif",
+      "phase": "development",
+      "aponeurosis_filenames": [
+        "image_0606.tif"
+      ]
+    },
+    {
+      "fascicle_filename": "image_2230.tif",
+      "phase": "development",
+      "aponeurosis_filenames": [
+        "image_0609.tif"
+      ]
+    },
+    {
+      "fascicle_filename": "image_2233.tif",
+      "phase": "development",
+      "aponeurosis_filenames": [
+        "image_0611.tif"
+      ]
+    },
+    {
+      "fascicle_filename": "image_2240.tif",
+      "phase": "development",
+      "aponeurosis_filenames": [
+        "image_0613.tif"
+      ]
+    },
+    {
+      "fascicle_filename": "image_2246.tif",
+      "phase": "development",
+      "aponeurosis_filenames": [
+        "image_0615.tif"
+      ]
+    },
+    {
+      "fascicle_filename": "image_2248.tif",
+      "phase": "development",
+      "aponeurosis_filenames": [
+        "image_1010.tif"
+      ]
+    },
+    {
+      "fascicle_filename": "image_2249.tif",
+      "phase": "development",
+      "aponeurosis_filenames": [
+        "image_0617.tif"
+      ]
+    },
+    {
+      "fascicle_filename": "image_2261.tif",
+      "phase": "development",
+      "aponeurosis_filenames": [
+        "image_0621.tif"
+      ]
+    },
+    {
+      "fascicle_filename": "image_2263.tif",
+      "phase": "development",
+      "aponeurosis_filenames": [
+        "image_0623.tif"
+      ]
+    },
+    {
+      "fascicle_filename": "image_2275.tif",
+      "phase": "development",
+      "aponeurosis_filenames": [
+        "image_0636.tif"
+      ]
+    },
+    {
+      "fascicle_filename": "image_2276.tif",
+      "phase": "development",
+      "aponeurosis_filenames": [
+        "image_0638.tif"
+      ]
+    },
+    {
+      "fascicle_filename": "image_2277.tif",
+      "phase": "development",
+      "aponeurosis_filenames": [
+        "image_0640.tif"
+      ]
+    },
+    {
+      "fascicle_filename": "image_2278.tif",
+      "phase": "development",
+      "aponeurosis_filenames": [
+        "image_1016.tif"
+      ]
+    },
+    {
+      "fascicle_filename": "image_2280.tif",
+      "phase": "development",
+      "aponeurosis_filenames": [
+        "image_1018.tif"
+      ]
+    },
+    {
+      "fascicle_filename": "image_2281.tif",
+      "phase": "development",
+      "aponeurosis_filenames": [
+        "image_1019.tif"
+      ]
+    },
+    {
+      "fascicle_filename": "image_2282.tif",
+      "phase": "development",
+      "aponeurosis_filenames": [
+        "image_0647.tif"
+      ]
+    },
+    {
+      "fascicle_filename": "image_2283.tif",
+      "phase": "development",
+      "aponeurosis_filenames": [
+        "image_0648.tif"
+      ]
+    },
+    {
+      "fascicle_filename": "image_2285.tif",
+      "phase": "development",
+      "aponeurosis_filenames": [
+        "image_0654.tif"
+      ]
+    },
+    {
+      "fascicle_filename": "image_2286.tif",
+      "phase": "development",
+      "aponeurosis_filenames": [
+        "image_0666.tif"
+      ]
+    },
+    {
+      "fascicle_filename": "image_2287.tif",
+      "phase": "development",
+      "aponeurosis_filenames": [
+        "image_0667.tif"
+      ]
+    },
+    {
+      "fascicle_filename": "image_2288.tif",
+      "phase": "development",
+      "aponeurosis_filenames": [
+        "image_0668.tif"
+      ]
+    },
+    {
+      "fascicle_filename": "image_2289.tif",
+      "phase": "development",
+      "aponeurosis_filenames": [
+        "image_0670.tif"
+      ]
+    },
+    {
+      "fascicle_filename": "image_2290.tif",
+      "phase": "development",
+      "aponeurosis_filenames": [
+        "image_0672.tif"
+      ]
+    },
+    {
+      "fascicle_filename": "image_2291.tif",
+      "phase": "development",
+      "aponeurosis_filenames": [
+        "image_0675.tif"
+      ]
+    },
+    {
+      "fascicle_filename": "image_2292.tif",
+      "phase": "development",
+      "aponeurosis_filenames": [
+        "image_1023.tif"
+      ]
+    },
+    {
+      "fascicle_filename": "image_2293.tif",
+      "phase": "development",
+      "aponeurosis_filenames": [
+        "image_0681.tif"
+      ]
+    },
+    {
+      "fascicle_filename": "image_2294.tif",
+      "phase": "development",
+      "aponeurosis_filenames": [
+        "image_0684.tif"
+      ]
+    }
+  ]
+}

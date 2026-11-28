@@ -1,0 +1,63 @@
+{
+  "Aponeurosis": {
+    "selected": {
+      "train": 245,
+      "validation": 71
+    },
+    "excluded": {
+      "dimension_mismatch_no_verified_transform": 732
+    },
+    "mean_original_foreground_fraction": 0.041908927500105456,
+    "screened_examples": [
+      "image_0995.tif",
+      "image_0490.tif",
+      "image_0546.tif",
+      "image_0456.tif",
+      "image_0627.tif",
+      "image_0544.tif",
+      "image_0439.tif",
+      "image_0575.tif",
+      "image_0658.tif",
+      "image_0464.tif",
+      "image_0535.tif",
+      "image_0440.tif",
+      "image_0619.tif",
+      "image_0532.tif",
+      "image_0432.tif",
+      "image_0571.tif"
+    ]
+  },
+  "Fascicle": {
+    "selected": {
+      "train": 806,
+      "validation": 239
+    },
+    "excluded": {
+      "dimension_mismatch_no_verified_transform": 1711
+    },
+    "mean_original_foreground_fraction": 0.002562513112605459,
+    "screened_examples": [
+      "image_2136.tif",
+      "image_0551.tif",
+      "image_0856.tif",
+      "image_0453.tif",
+      "image_1510.tif",
+      "image_0850.tif",
+      "image_0402.tif",
+      "image_0945.tif",
+      "image_1771.tif",
+      "image_0568.tif",
+      "image_0804.tif",
+      "image_0457.tif",
+      "image_1052.tif",
+      "image_0781.tif",
+      "image_0391.tif",
+      "image_0923.tif"
+    ]
+  },
+  "limitations": [
+    "Dimension agreement is not proof of registration or anatomical correctness.",
+    "Fixed 16-example visual screen per task is non-expert and does not validate every label.",
+    "Subject identities unavailable; shared provisional similarity grouped split retained."
+  ]
+}

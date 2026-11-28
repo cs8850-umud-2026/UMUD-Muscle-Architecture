@@ -1,0 +1,36 @@
+{
+  "n": 71,
+  "selected_epoch": 26,
+  "checkpoint_sha256": "8bf8fa957e0a7d9602a4ef5bca98932db38842d1b76a4c41dd5d8ba8316cb043",
+  "baseline": {
+    "dice": 0.7800142482571021,
+    "dice_n": 71,
+    "iou": 0.6552011634420838,
+    "iou_n": 71,
+    "symmetric_boundary_distance_px": 10.032004390536649,
+    "symmetric_boundary_distance_px_n": 71,
+    "hd95_px": 82.88342187994618,
+    "hd95_px_n": 71
+  },
+  "B": {
+    "dice": 0.7902751847618903,
+    "dice_n": 71,
+    "iou": 0.6666795655711337,
+    "iou_n": 71,
+    "symmetric_boundary_distance_px": 8.605941456914962,
+    "symmetric_boundary_distance_px_n": 71,
+    "hd95_px": 70.83859612082286,
+    "hd95_px_n": 71
+  },
+  "caution": "Same validation set selects checkpoints for both; not an untouched holdout. Boundary errors are mask-outline distances in original pixels, not expert anatomical measurement errors.",
+  "paired_dice": {
+    "improved_images": 39,
+    "mean_delta": 0.010260936504788197,
+    "candidate_groups": 68,
+    "group_weighted_delta_ci95": [
+      -0.0028329001318120792,
+      0.025872338667723097
+    ],
+    "interpretation": "Descriptive bootstrap, candidate groups are not verified subject IDs"
+  }
+}

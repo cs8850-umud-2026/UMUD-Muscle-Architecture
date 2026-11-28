@@ -1,0 +1,45 @@
+{
+  "date": "2026-11-13",
+  "passed": true,
+  "new_methods_tested": 3,
+  "benchmark_images": 34,
+  "screened_subset_images": 14,
+  "competition_test_images": 309,
+  "all_three_new_methods_tested_on_all_test_images": true,
+  "new_methods_passing_predeclared_gate": [],
+  "prior_candidates_recomputed_from_probability_and_masks": [
+    {
+      "file": "candidate_01_frozen_tam_threshold_frozen.csv",
+      "rows": 309,
+      "sha256": "282092b4c5131b169dce0f342f3dafdd6506e399af1a6d32c4bbafa3c2628feb",
+      "recomputed_from_probability_and_masks": true,
+      "byte_identical": true
+    },
+    {
+      "file": "candidate_10_frozen_tam_threshold_locked_pair.csv",
+      "rows": 309,
+      "sha256": "53dfa5435b257892561b1d8a70497ab69de72d964a97103140ff9097afb2e02d",
+      "recomputed_from_probability_and_masks": true,
+      "byte_identical": true
+    }
+  ],
+  "standalone_replay_from_bundled_features_verified_in_separate_temp_directory": true,
+  "original_best_submissions_unchanged": true,
+  "pre_evaluation_config_and_source_hashes_unchanged": true,
+  "kaggle_upload_performed": false,
+  "kaggle_selection_changed": false,
+  "environment": {
+    "numpy": "2.5.4",
+    "Pillow": "13.0.0",
+    "opencv-python-headless": "5.0.0.93",
+    "openpyxl": "3.1.5",
+    "matplotlib": "3.11.2"
+  },
+  "image_render_visually_checked": "figures/local_comparison.png",
+  "limitations": [
+    "Reused small diagnostic datasets; no independent validation claim",
+    "No new Kaggle scores",
+    "Source-image feature extraction requires existing local image/probability folders",
+    "Selected output files are identical to prior candidates, not new winners"
+  ]
+}

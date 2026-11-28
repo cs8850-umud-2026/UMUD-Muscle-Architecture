@@ -1,0 +1,7 @@
+{
+  "threshold": 0.25,
+  "validation_dice": 0.28496965765953064,
+  "validation_iou": 0.16857460141181946,
+  "checkpoint": "/content/drive/MyDrive/UMUD/unet_runs/unet512_20261101_211947/best_fascicle_unet.pt",
+  "empty_mask_policy": "both empty = 1, one empty = 0"
+}

@@ -1,0 +1,13 @@
+{
+  "spec": {
+    "name": "deeplab_resnet34",
+    "kind": "deeplab",
+    "initialize": "imagenet",
+    "lr": 0.0003,
+    "seed": 2026
+  },
+  "best_grid_dice": 0.8072603231584522,
+  "epochs": 40,
+  "elapsed_seconds": 319.95993970893323,
+  "checkpoint_sha256": "4cc0615d8e37ad798e610065f0c403f5a069a3ff2e3e9c2120b9b11be57879cc"
+}

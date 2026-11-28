@@ -1,0 +1,9 @@
+{
+  "test_images": 309,
+  "file_resolution_metadata_counts": {
+    "('None', 'None', 'None')": 239,
+    "('72.0', '72.0', '2')": 12,
+    "PNG dpi absent": 58
+  },
+  "conclusion": "File display-resolution metadata alone does not establish ultrasound tissue pixel spacing. No validated per-image mm-per-pixel table has been supplied."
+}

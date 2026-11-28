@@ -1,0 +1,92 @@
+{
+  "device": "mps",
+  "checkpoint_sha256": "4a141d6a64920bbf7b7fa37472f723b648506d6b9a1ed3e644846f5ed04f1a52",
+  "checkpoint_metadata": {
+    "epoch": 25,
+    "val_dice": 0.28561787475601896,
+    "size": 512,
+    "bce_weight": 0.5,
+    "checkpoint_threshold": 0.3
+  },
+  "validation_same_239_filenames": true,
+  "paired_dice": [
+    {
+      "reference": "old_0.25",
+      "mean_difference": 0.006381074776517475,
+      "improved": 153,
+      "worsened": 86,
+      "descriptive_image_bootstrap95": [
+        0.0032743760810482092,
+        0.009511078422733342
+      ]
+    },
+    {
+      "reference": "old_0.40",
+      "mean_difference": 0.0008569071818141084,
+      "improved": 125,
+      "worsened": 114,
+      "descriptive_image_bootstrap95": [
+        -0.002153303646365512,
+        0.00389521634169503
+      ]
+    }
+  ],
+  "frozen_0.51346_reproduced_all309": true,
+  "shipped_mask_agreement": {
+    "0.25": {
+      "mean_pixel_agreement": 0.9999934054408455,
+      "mean_foreground_dice": 0.999675626556452
+    },
+    "0.45": {
+      "mean_pixel_agreement": 0.9971473345239122,
+      "mean_foreground_dice": 0.8417359045294849
+    }
+  },
+  "test_changes": {
+    "0.25": {
+      "pa_deg": {
+        "changed": 296,
+        "mean_absolute_change": 1.2416906882596137
+      },
+      "fl_mm": {
+        "changed": 299,
+        "mean_absolute_change": 7.08346315521981
+      },
+      "mt_mm": {
+        "changed": 7,
+        "mean_absolute_change": 0.045021385213830575
+      }
+    },
+    "0.45": {
+      "pa_deg": {
+        "changed": 294,
+        "mean_absolute_change": 1.2779390220768507
+      },
+      "fl_mm": {
+        "changed": 298,
+        "mean_absolute_change": 7.363635161286918
+      },
+      "mt_mm": {
+        "changed": 7,
+        "mean_absolute_change": 0.06259267188095277
+      }
+    }
+  },
+  "submissions": {
+    "reference_public_0.51346.csv": {
+      "sha256": "010de4c7aca0d0c57a640e80525352ff0ffd0bc09651423c76e1f7c7391dde7a",
+      "rows": 309,
+      "public_score": 0.51346
+    },
+    "candidate_Tam_epoch25_threshold0.25.csv": {
+      "sha256": "b7f0af1340a04ecf21434e3e4a0c90d34bbd8ae995d3d2ddf339ac7c31d17920",
+      "rows": 309,
+      "public_score": null
+    },
+    "candidate_Tam_epoch25_threshold0.45.csv": {
+      "sha256": "7006a91fb7ab6d2cc103cb584161ceeab5c3519f7ab11d84e1bfa32ceb9abd27",
+      "rows": 309,
+      "public_score": null
+    }
+  }
+}

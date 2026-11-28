@@ -1,0 +1,55 @@
+{
+  "aponeurosis": {
+    "train": {
+      "images": 245,
+      "unique_pixel_hashes": 245,
+      "unique_candidate_groups": 235,
+      "original_size_distribution": {
+        "600x800": 11,
+        "688x1234": 8,
+        "512x512": 149,
+        "652x800": 57,
+        "688x1074": 1,
+        "556x660": 19
+      }
+    },
+    "validation": {
+      "images": 71,
+      "unique_pixel_hashes": 70,
+      "unique_candidate_groups": 68,
+      "original_size_distribution": {
+        "688x1234": 5,
+        "600x800": 4,
+        "652x800": 19,
+        "512x512": 39,
+        "556x660": 4
+      }
+    }
+  },
+  "fascicle": {
+    "train": {
+      "images": 806,
+      "unique_pixel_hashes": 547,
+      "unique_candidate_groups": 431,
+      "original_size_distribution": {
+        "1080x1640": 482,
+        "500x760": 174,
+        "512x512": 67,
+        "652x800": 29,
+        "600x800": 54
+      }
+    },
+    "validation": {
+      "images": 239,
+      "unique_pixel_hashes": 155,
+      "unique_candidate_groups": 103,
+      "original_size_distribution": {
+        "1080x1640": 161,
+        "500x760": 42,
+        "652x800": 13,
+        "512x512": 12,
+        "600x800": 11
+      }
+    }
+  }
+}

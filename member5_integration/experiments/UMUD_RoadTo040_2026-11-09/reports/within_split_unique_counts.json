@@ -1,0 +1,14 @@
+{
+  "train": {
+    "rows": 755,
+    "unique_decoded_images": 412
+  },
+  "development": {
+    "rows": 145,
+    "unique_decoded_images": 145
+  },
+  "audit": {
+    "rows": 145,
+    "unique_decoded_images": 145
+  }
+}

@@ -1,0 +1,207 @@
+{
+  "old_local": {
+    "policy": [
+      [
+        "old_local",
+        false,
+        1.0
+      ]
+    ],
+    "threshold": 0.5,
+    "validation_dice": 0.7800134002243957
+  },
+  "old_B": {
+    "policy": [
+      [
+        "old_B",
+        false,
+        1.0
+      ]
+    ],
+    "threshold": 0.35,
+    "validation_dice": 0.7934079458756309
+  },
+  "local_aug_boundary": {
+    "policy": [
+      [
+        "local_aug_boundary",
+        false,
+        1.0
+      ]
+    ],
+    "threshold": 0.5,
+    "validation_dice": 0.7778957043313879
+  },
+  "resnet_aug_boundary": {
+    "policy": [
+      [
+        "resnet_aug_boundary",
+        false,
+        1.0
+      ]
+    ],
+    "threshold": 0.35,
+    "validation_dice": 0.7956233392751276
+  },
+  "deeplab_resnet34": {
+    "policy": [
+      [
+        "deeplab_resnet34",
+        false,
+        1.0
+      ]
+    ],
+    "threshold": 0.5,
+    "validation_dice": 0.8041364524787953
+  },
+  "old_local_tta": {
+    "policy": [
+      [
+        "old_local",
+        true,
+        1.0
+      ]
+    ],
+    "threshold": 0.5,
+    "validation_dice": 0.7808785514986352
+  },
+  "old_B_tta": {
+    "policy": [
+      [
+        "old_B",
+        true,
+        1.0
+      ]
+    ],
+    "threshold": 0.35,
+    "validation_dice": 0.7982023076273579
+  },
+  "local_aug_boundary_tta": {
+    "policy": [
+      [
+        "local_aug_boundary",
+        true,
+        1.0
+      ]
+    ],
+    "threshold": 0.5,
+    "validation_dice": 0.7796431015614403
+  },
+  "resnet_aug_boundary_tta": {
+    "policy": [
+      [
+        "resnet_aug_boundary",
+        true,
+        1.0
+      ]
+    ],
+    "threshold": 0.35,
+    "validation_dice": 0.7992854141028006
+  },
+  "deeplab_resnet34_tta": {
+    "policy": [
+      [
+        "deeplab_resnet34",
+        true,
+        1.0
+      ]
+    ],
+    "threshold": 0.5,
+    "validation_dice": 0.8062753333478818
+  },
+  "ensemble_old_old_B": {
+    "policy": [
+      [
+        "old_local",
+        true,
+        0.5
+      ],
+      [
+        "old_B",
+        true,
+        0.5
+      ]
+    ],
+    "threshold": 0.5,
+    "validation_dice": 0.8060326522143497
+  },
+  "ensemble_old_local_aug_boundary": {
+    "policy": [
+      [
+        "old_local",
+        true,
+        0.5
+      ],
+      [
+        "local_aug_boundary",
+        true,
+        0.5
+      ]
+    ],
+    "threshold": 0.5,
+    "validation_dice": 0.7960740181074253
+  },
+  "ensemble_old_resnet_aug_boundary": {
+    "policy": [
+      [
+        "old_local",
+        true,
+        0.5
+      ],
+      [
+        "resnet_aug_boundary",
+        true,
+        0.5
+      ]
+    ],
+    "threshold": 0.5,
+    "validation_dice": 0.8099135828069937
+  },
+  "ensemble_old_deeplab_resnet34": {
+    "policy": [
+      [
+        "old_local",
+        true,
+        0.5
+      ],
+      [
+        "deeplab_resnet34",
+        true,
+        0.5
+      ]
+    ],
+    "threshold": 0.5,
+    "validation_dice": 0.8135484422098388
+  },
+  "ensemble_all": {
+    "policy": [
+      [
+        "old_local",
+        true,
+        0.2
+      ],
+      [
+        "old_B",
+        true,
+        0.2
+      ],
+      [
+        "local_aug_boundary",
+        true,
+        0.2
+      ],
+      [
+        "resnet_aug_boundary",
+        true,
+        0.2
+      ],
+      [
+        "deeplab_resnet34",
+        true,
+        0.2
+      ]
+    ],
+    "threshold": 0.5,
+    "validation_dice": 0.8114011385917517
+  }
+}

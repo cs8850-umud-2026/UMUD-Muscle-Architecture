@@ -1,0 +1,7 @@
+from pathlib import Path
+import time,subprocess,sys
+R=Path(__file__).resolve().parents[1]
+while not (R/'experiments/segformer_pvtv2_b0_topology_direction/summary.json').exists():time.sleep(5)
+with (R/'logs/training.log').open('a') as f:
+ f.write('\nSTART_INVERSE_IMAGE_FREQUENCY_CONTROL\n');f.flush()
+ subprocess.run([sys.executable,'-u',str(R/'code/train.py')],stdout=f,stderr=subprocess.STDOUT,check=True)

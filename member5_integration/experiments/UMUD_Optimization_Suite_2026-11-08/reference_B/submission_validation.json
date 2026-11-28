@@ -1,0 +1,20 @@
+{
+  "variant": "B",
+  "n": 309,
+  "public_score": 0.54454,
+  "submitted": true,
+  "tam_unchanged": true,
+  "calibration_unchanged": true,
+  "sources": {
+    "tam_frozen": 300,
+    "local_fascicle_backup": 9
+  },
+  "flags": {
+    "pa_deg_frozen_baseline_fallback": 8,
+    "fl_mm_frozen_baseline_fallback": 8,
+    "mt_mm_frozen_baseline_fallback": 1
+  },
+  "changed_rows_vs_baseline": 308,
+  "sha256": "63d48a9ebb9c990ac1cebdd46577c87415728e65287f096416cde7b032ce4a14",
+  "score_source": "User confirmed in conversation"
+}

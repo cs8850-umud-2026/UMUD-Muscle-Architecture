@@ -1,0 +1,5 @@
+{
+  "finished": true,
+  "submitted": false,
+  "recovery": "Report text formatting fixed; standard ResNet comparison export added; previously exported CSV hashes unchanged, all postprocessing revalidated"
+}

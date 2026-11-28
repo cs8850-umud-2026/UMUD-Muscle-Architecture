@@ -1,0 +1,16 @@
+{
+  "spec": {
+    "name": "resnet34_imagebalanced_topology_direction",
+    "kind": "resnet",
+    "enhanced": true,
+    "seed": 42,
+    "epochs": 30,
+    "sampler": "inverse exact image hash frequency, replacement, 755 draws per epoch"
+  },
+  "actual_epochs": 20,
+  "seconds": 1065.5245433331002,
+  "best_checkpoint_metric": 0.23166308667304003,
+  "checkpoint_sha256": "418081efac857793c0f2398a6edbcc090b94f74dda731eb7a4b3e3403fbab489",
+  "device": "mps",
+  "audit_used_for_training_selection": false
+}

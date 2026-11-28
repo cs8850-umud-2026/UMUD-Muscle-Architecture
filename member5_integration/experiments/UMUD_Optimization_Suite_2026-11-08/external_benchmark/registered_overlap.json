@@ -1,0 +1,396 @@
+{
+  "method": "Top 12 original/flip perceptual candidates; SIFT ratio .7; RANSAC affine; >=15 inliers, >=.6 ratio, >=.08 source area",
+  "limitation": "Screen only; unknown subjects and crops can evade screening. Not a proof of independence.",
+  "images": [
+    {
+      "image_id": "im_01_arch",
+      "registered_matches": []
+    },
+    {
+      "image_id": "im_02_arch",
+      "registered_matches": []
+    },
+    {
+      "image_id": "im_03_arch",
+      "registered_matches": []
+    },
+    {
+      "image_id": "im_04_arch",
+      "registered_matches": [
+        {
+          "path": "apo_imgs_v1/apo_images_new_model_v1/image_0430.tif",
+          "split": "validation",
+          "task": "aponeurosis",
+          "inliers": 432,
+          "inlier_ratio": 0.9976905311778291,
+          "source_coverage": 0.5079857110977173,
+          "strong_match": true,
+          "horizontal_flip": false
+        }
+      ]
+    },
+    {
+      "image_id": "im_05_arch",
+      "registered_matches": [
+        {
+          "path": "apo_imgs_v1/apo_images_new_model_v1/image_1039.tif",
+          "split": "train",
+          "task": "aponeurosis",
+          "inliers": 162,
+          "inlier_ratio": 0.9529411764705882,
+          "source_coverage": 0.5520601868629456,
+          "strong_match": true,
+          "horizontal_flip": false
+        },
+        {
+          "path": "apo_imgs_v1/apo_images_new_model_v1/image_1040.tif",
+          "split": "train",
+          "task": "aponeurosis",
+          "inliers": 63,
+          "inlier_ratio": 0.9130434782608695,
+          "source_coverage": 0.3553999066352844,
+          "strong_match": true,
+          "horizontal_flip": false
+        }
+      ]
+    },
+    {
+      "image_id": "im_06_arch",
+      "registered_matches": [
+        {
+          "path": "fasc_imgs_v1/fasc_images_new_model_v1/image_2225.tif",
+          "split": "train",
+          "task": "fascicle",
+          "inliers": 396,
+          "inlier_ratio": 1.0,
+          "source_coverage": 0.36310282349586487,
+          "strong_match": true,
+          "horizontal_flip": false
+        }
+      ]
+    },
+    {
+      "image_id": "im_07_arch",
+      "registered_matches": [
+        {
+          "path": "apo_imgs_v1/apo_images_new_model_v1/image_0512.tif",
+          "split": "validation",
+          "task": "aponeurosis",
+          "inliers": 292,
+          "inlier_ratio": 1.0,
+          "source_coverage": 0.5878362059593201,
+          "strong_match": true,
+          "horizontal_flip": false
+        },
+        {
+          "path": "fasc_imgs_v1/fasc_images_new_model_v1/image_2135.tif",
+          "split": "validation",
+          "task": "fascicle",
+          "inliers": 292,
+          "inlier_ratio": 1.0,
+          "source_coverage": 0.5878362059593201,
+          "strong_match": true,
+          "horizontal_flip": false
+        }
+      ]
+    },
+    {
+      "image_id": "im_08_arch",
+      "registered_matches": [
+        {
+          "path": "fasc_imgs_v1/fasc_images_new_model_v1/image_2247.tif",
+          "split": "train",
+          "task": "fascicle",
+          "inliers": 389,
+          "inlier_ratio": 1.0,
+          "source_coverage": 0.44026392698287964,
+          "strong_match": true,
+          "horizontal_flip": false
+        }
+      ]
+    },
+    {
+      "image_id": "im_09_arch",
+      "registered_matches": [
+        {
+          "path": "apo_imgs_v1/apo_images_new_model_v1/image_0535.tif",
+          "split": "validation",
+          "task": "aponeurosis",
+          "inliers": 408,
+          "inlier_ratio": 1.0,
+          "source_coverage": 0.3912293612957001,
+          "strong_match": true,
+          "horizontal_flip": false
+        },
+        {
+          "path": "fasc_imgs_v1/fasc_images_new_model_v1/image_2153.tif",
+          "split": "validation",
+          "task": "fascicle",
+          "inliers": 408,
+          "inlier_ratio": 1.0,
+          "source_coverage": 0.3912293612957001,
+          "strong_match": true,
+          "horizontal_flip": false
+        }
+      ]
+    },
+    {
+      "image_id": "im_10_arch",
+      "registered_matches": [
+        {
+          "path": "apo_imgs_v1/apo_images_new_model_v1/image_0452.tif",
+          "split": "train",
+          "task": "aponeurosis",
+          "inliers": 326,
+          "inlier_ratio": 0.9939024390243902,
+          "source_coverage": 0.5314026474952698,
+          "strong_match": true,
+          "horizontal_flip": false
+        }
+      ]
+    },
+    {
+      "image_id": "im_11_arch",
+      "registered_matches": []
+    },
+    {
+      "image_id": "im_12_arch",
+      "registered_matches": [
+        {
+          "path": "fasc_imgs_v1/fasc_images_new_model_v1/image_2235.tif",
+          "split": "validation",
+          "task": "fascicle",
+          "inliers": 351,
+          "inlier_ratio": 1.0,
+          "source_coverage": 0.4334597885608673,
+          "strong_match": true,
+          "horizontal_flip": false
+        }
+      ]
+    },
+    {
+      "image_id": "im_13_arch",
+      "registered_matches": [
+        {
+          "path": "fasc_imgs_v1/fasc_images_new_model_v1/image_2216.tif",
+          "split": "train",
+          "task": "fascicle",
+          "inliers": 380,
+          "inlier_ratio": 1.0,
+          "source_coverage": 0.43462154269218445,
+          "strong_match": true,
+          "horizontal_flip": false
+        }
+      ]
+    },
+    {
+      "image_id": "im_14_arch",
+      "registered_matches": [
+        {
+          "path": "apo_imgs_v1/apo_images_new_model_v1/image_1026.tif",
+          "split": "train",
+          "task": "aponeurosis",
+          "inliers": 19,
+          "inlier_ratio": 0.8636363636363636,
+          "source_coverage": 0.5982069969177246,
+          "strong_match": true,
+          "horizontal_flip": false
+        }
+      ]
+    },
+    {
+      "image_id": "im_15_arch",
+      "registered_matches": []
+    },
+    {
+      "image_id": "im_16_arch",
+      "registered_matches": []
+    },
+    {
+      "image_id": "im_17_arch",
+      "registered_matches": [
+        {
+          "path": "apo_imgs_v1/apo_images_new_model_v1/image_1026.tif",
+          "split": "train",
+          "task": "aponeurosis",
+          "inliers": 18,
+          "inlier_ratio": 0.6923076923076923,
+          "source_coverage": 0.21199342608451843,
+          "strong_match": true,
+          "horizontal_flip": false
+        }
+      ]
+    },
+    {
+      "image_id": "im_18_arch",
+      "registered_matches": [
+        {
+          "path": "apo_imgs_v1/apo_images_new_model_v1/image_0435.tif",
+          "split": "validation",
+          "task": "aponeurosis",
+          "inliers": 406,
+          "inlier_ratio": 0.9950980392156863,
+          "source_coverage": 0.49708911776542664,
+          "strong_match": true,
+          "horizontal_flip": false
+        }
+      ]
+    },
+    {
+      "image_id": "im_19_arch",
+      "registered_matches": [
+        {
+          "path": "fasc_imgs_v1/fasc_images_new_model_v1/image_2185.tif",
+          "split": "validation",
+          "task": "fascicle",
+          "inliers": 368,
+          "inlier_ratio": 1.0,
+          "source_coverage": 0.4842085838317871,
+          "strong_match": true,
+          "horizontal_flip": false
+        }
+      ]
+    },
+    {
+      "image_id": "im_20_arch",
+      "registered_matches": []
+    },
+    {
+      "image_id": "im_21_arch",
+      "registered_matches": []
+    },
+    {
+      "image_id": "im_22_arch",
+      "registered_matches": [
+        {
+          "path": "fasc_imgs_v1/fasc_images_new_model_v1/image_2198.tif",
+          "split": "train",
+          "task": "fascicle",
+          "inliers": 404,
+          "inlier_ratio": 1.0,
+          "source_coverage": 0.43480581045150757,
+          "strong_match": true,
+          "horizontal_flip": false
+        }
+      ]
+    },
+    {
+      "image_id": "im_23_arch",
+      "registered_matches": []
+    },
+    {
+      "image_id": "im_24_arch",
+      "registered_matches": []
+    },
+    {
+      "image_id": "im_25_arch",
+      "registered_matches": [
+        {
+          "path": "fasc_imgs_v1/fasc_images_new_model_v1/image_2232.tif",
+          "split": "train",
+          "task": "fascicle",
+          "inliers": 386,
+          "inlier_ratio": 1.0,
+          "source_coverage": 0.3894948363304138,
+          "strong_match": true,
+          "horizontal_flip": false
+        }
+      ]
+    },
+    {
+      "image_id": "im_26_arch",
+      "registered_matches": [
+        {
+          "path": "fasc_imgs_v1/fasc_images_new_model_v1/image_2251.tif",
+          "split": "train",
+          "task": "fascicle",
+          "inliers": 387,
+          "inlier_ratio": 1.0,
+          "source_coverage": 0.4346218407154083,
+          "strong_match": true,
+          "horizontal_flip": false
+        }
+      ]
+    },
+    {
+      "image_id": "im_27_arch",
+      "registered_matches": []
+    },
+    {
+      "image_id": "im_28_arch",
+      "registered_matches": [
+        {
+          "path": "fasc_imgs_v1/fasc_images_new_model_v1/image_2191.tif",
+          "split": "train",
+          "task": "fascicle",
+          "inliers": 361,
+          "inlier_ratio": 1.0,
+          "source_coverage": 0.49228399991989136,
+          "strong_match": true,
+          "horizontal_flip": false
+        }
+      ]
+    },
+    {
+      "image_id": "im_29_arch",
+      "registered_matches": [
+        {
+          "path": "apo_imgs_v1/apo_images_new_model_v1/image_1042.tif",
+          "split": "train",
+          "task": "aponeurosis",
+          "inliers": 32,
+          "inlier_ratio": 0.6037735849056604,
+          "source_coverage": 0.25058791041374207,
+          "strong_match": true,
+          "horizontal_flip": false
+        }
+      ]
+    },
+    {
+      "image_id": "im_30_arch",
+      "registered_matches": [
+        {
+          "path": "fasc_imgs_v1/fasc_images_new_model_v1/image_2210.tif",
+          "split": "train",
+          "task": "fascicle",
+          "inliers": 380,
+          "inlier_ratio": 1.0,
+          "source_coverage": 0.43472614884376526,
+          "strong_match": true,
+          "horizontal_flip": false
+        }
+      ]
+    },
+    {
+      "image_id": "im_31_arch",
+      "registered_matches": []
+    },
+    {
+      "image_id": "im_32_arch",
+      "registered_matches": []
+    },
+    {
+      "image_id": "im_33_arch",
+      "registered_matches": []
+    },
+    {
+      "image_id": "im_34_arch",
+      "registered_matches": []
+    },
+    {
+      "image_id": "im_35_arch",
+      "registered_matches": [
+        {
+          "path": "apo_imgs_v1/apo_images_new_model_v1/image_1030.tif",
+          "split": "train",
+          "task": "aponeurosis",
+          "inliers": 460,
+          "inlier_ratio": 1.0,
+          "source_coverage": 0.5800461173057556,
+          "strong_match": true,
+          "horizontal_flip": false
+        }
+      ]
+    }
+  ]
+}
